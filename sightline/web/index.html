@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#070d18">
-<title>Sightline — the site, seen against the system</title>
+<meta name="theme-color" content="#f5f6f2">
+<title>Sightline — know what is actually installed</title>
 <meta name="description" content="Photograph an equipment label. Sightline tells you if it is the approved item, an approved make, ISI-listed and in the right place — with evidence for every answer.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070d18'/%3E%3Cpath d='M5 16c3-5 7-8 11-8s8 3 11 8c-3 5-7 8-11 8s-8-3-11-8z' fill='none' stroke='%2337d3a4' stroke-width='2.4'/%3E%3Ccircle cx='16' cy='16' r='3.6' fill='%2337d3a4'/%3E%3Cpath d='M3 27h26' stroke='%23f5b942' stroke-width='2.4'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -258,12 +258,14 @@ body.shot .top{position:absolute;background:rgba(7,13,24,.9)}body.shot #app{padd
 body.shot *{animation-duration:0s!important;animation-delay:0s!important;transition:none!important}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hero video{display:none}.reveal{opacity:1;transform:none}}
 </style>
+<link rel="stylesheet" href="ui-refresh.css">
 </head>
 <body>
 <div class="top" id="top">
   <a class="logo" href="#"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 16c3-5 7-8 11-8s8 3 11 8c-3 5-7 8-11 8s-8-3-11-8z" fill="none" stroke="#37d3a4" stroke-width="2.4"/><circle cx="16" cy="16" r="3.6" fill="#37d3a4"/><path d="M3 27h26" stroke="#f5b942" stroke-width="2.4"/></svg>Sightline</a>
   <nav>
-    <a href="#how">How it works</a>
+    <a href="#why">The problem</a>
+    <a href="#how">The solution</a>
     <a href="#trust">Trust</a>
     <a href="#mcp">MCP &amp; API</a>
     <a href="#app" class="cta">Run a live check</a>
@@ -274,29 +276,29 @@ body.shot *{animation-duration:0s!important;animation-delay:0s!important;transit
   <img class="poster" src="assets/hero.jpg" alt="">
   <video id="herovid" autoplay muted loop playsinline preload="auto" poster="assets/hero.jpg"><source src="assets/hero.webm" type="video/webm"></video>
   <div class="hero-in">
-    <span class="eyebrow"><i></i>Kaya AI Grand Challenge · Track 02 · Contextual Intelligence</span>
-    <h1>The site, <span class="grad">seen against the system.</span></h1>
-    <p class="lede">Point a phone at an equipment label. Sightline checks it against the purchase order, the approved submittal, the approved-makes list, the BIS licence register and the drawing. Every answer shows where it came from.</p>
+    <span class="eyebrow">Site verification, from a single photo</span>
+    <h1>Know what is <em>actually</em> installed.</h1>
+    <p class="lede">A drawing says one thing. The equipment on site can say another. Sightline compares its label with what was approved and shows the evidence behind every decision.</p>
     <div class="rotator"><span id="rot-t"></span><span class="caret"></span></div>
     <div class="btns">
-      <a class="btn" href="#app">▶&nbsp; Run a live check</a>
-      <a class="btn ghost" href="#how">How it decides</a>
+      <a class="btn" href="#app">Try a live check</a>
+      <a class="btn ghost" href="#how">See how it works</a>
     </div>
     <div class="stats">
-      <div class="stat"><b data-count="0" style="color:var(--teal)">0</b><span>false PASSes in 88 test checks</span></div>
+      <div class="stat"><b data-count="0" style="color:var(--teal)">0</b><span>false PASSes in 88 checks, held-out test included</span></div>
       <div class="stat"><b data-count="9" data-suffix="/9">0</b><span>attacks stopped: prompt injection, look-alikes, faces</span></div>
       <div class="stat"><b data-count="0.4" data-dec="1" data-suffix="¢">0</b><span>average cost per check, live</span></div>
       <div class="stat"><b data-count="5.6" data-dec="1" data-suffix=" s">0</b><span>median time from photo to verdict</span></div>
     </div>
   </div>
-  <div class="scroll-hint">scroll</div>
+  <div class="hero-note"><span class="hero-note-mark"></span><span>Photo of the label</span><span class="hero-note-line"></span><span>Approved records</span><span class="hero-note-line"></span><strong>Clear verdict</strong></div>
 </header>
 
 <section class="blk" id="why">
   <div class="wrap reveal">
-    <div class="kicker">The gap</div>
-    <h2 class="big">The paperwork says one thing. The site holds another.</h2>
-    <p class="sub">On a data-centre build, thousands of breakers, panels, chillers and cable drums arrive and get installed. A wrong rating, an unapproved brand or a unit in the wrong room is usually caught weeks later, if at all.</p>
+    <div class="kicker">The problem</div>
+    <h2 class="big">The last check happens too late.</h2>
+    <p class="sub">Equipment is approved on paper before it arrives. Once it reaches site, the only link to that approval is often a small nameplate. A mismatch can stay hidden until inspection, handover, or rework.</p>
     <div class="problems">
       <div class="pcard"><span class="n">01</span><h3>Right item?</h3><p>The 20&nbsp;A breaker in a board scheduled for 16&nbsp;A. The 82.5&nbsp;kVA genset that should be 62.5. A model suffix that changes the breaking capacity.</p><span class="tag">field by field vs approved submittal</span></div>
       <div class="pcard"><span class="n">02</span><h3>Approved make, listed licence?</h3><p>A brand that isn't on the client's approved-makes list. An MCB without a listed ISI licence when BIS certification is mandatory for it.</p><span class="tag">approved makes + BIS register</span></div>
@@ -307,9 +309,9 @@ body.shot *{animation-duration:0s!important;animation-delay:0s!important;transit
 
 <section class="blk" id="how" style="padding-top:30px">
   <div class="wrap reveal">
-    <div class="kicker">How it decides</div>
-    <h2 class="big">The model reads. Plain code decides.</h2>
-    <p class="sub">Claude reads the label into fields; Amazon Textract reads it again on its own. A value only counts if both readers saw it. The verdict comes from deterministic rules you can audit, never from the model's opinion.</p>
+    <div class="kicker">The solution</div>
+    <h2 class="big">One photo. A decision you can trace.</h2>
+    <p class="sub">Sightline reads the label, checks each value against the approved records, and points to the source. Rules make the decision. If the evidence is uncertain, a person reviews it.</p>
     <div class="pipe">
       <div class="step"><div class="ic">🛡️</div><h4>Privacy</h4><div class="svc">AMAZON REKOGNITION</div><p>Faces blurred before storage or any model call. A face filling the frame → photo refused.</p></div>
       <div class="step"><div class="ic">🔤</div><h4>OCR</h4><div class="svc">AMAZON TEXTRACT</div><p>Every word with its exact position on the photo. Contrast retry on poor photos.</p></div>

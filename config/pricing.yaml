@@ -1,0 +1,11 @@
+# USD per 1M tokens (Anthropic first-party API list prices, cached 2026-11-03 in the
+# Claude API reference; check https://www.anthropic.com/pricing before quoting).
+anthropic:
+  claude-haiku-5-5:  {input: 0.10, output: 0.50}
+  claude-sonnet-5-5: {input: 2.00, output: 10.00}
+  claude-opus-5-5:   {input: 4.00, output: 20.00}
+# USD per call (AWS list prices; Textract DetectDocumentText $1.50 / 1,000 pages,
+# Rekognition DetectFaces $1.00 / 1,000 images, first pricing tier).
+aws:
+  textract_detect_document_text: 0.0015
+  rekognition_detect_faces: 0.001

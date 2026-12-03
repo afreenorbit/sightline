@@ -1,0 +1,18 @@
+# secrets
+.env
+.env.*
+!.env.example
+# runtime state
+var/
+eval/var/
+# downloaded third-party data (re-fetch with scripts/fetch_public_data.py)
+data/external/
+__pycache__/
+*.pyc
+.pytest_cache/
+.claude/settings.local.json
+
+# deploy state (contains the CloudFront origin secret)
+deploy/aws/state.json
+.claude/
+deploy/aws/deploy_log.txt

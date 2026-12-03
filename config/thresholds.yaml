@@ -1,0 +1,10 @@
+# Decision thresholds. Tuned on the DEV split only (see eval/report.md).
+T_PASS: 0.80          # overall confidence needed for PASS
+T_FAIL: 0.70          # a critical MISMATCH at or above this confidence -> FAIL
+Q_MIN: 0.45           # image quality below this caps field confidence at 0.6
+Q_REF: 0.70           # quality at/above this does not reduce confidence
+MATCH_MIN: 0.85       # PO line match score needed for MATCHED
+MATCH_GAP: 0.10       # top - second needed, otherwise AMBIGUOUS
+ALIGN_MIN: 85         # rapidfuzz partial_ratio needed to tie a value to OCR text
+FACE_REJECT_FRAC: 0.05  # a face larger than this fraction of the frame -> reject upload
+FALLBACK_LOW_FRAC: 0.30 # > this fraction of critical fields low-confidence -> retry with fallback model

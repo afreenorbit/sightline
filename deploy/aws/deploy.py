@@ -40,6 +40,20 @@ def log(*a):
     print("·", *a, flush=True)
 
 
+def deep_merge(base, over):
+    """Overlay `over` on `base`: dicts merge key by key; equal-length lists of dicts merge item by item."""
+    if isinstance(base, dict) and isinstance(over, dict):
+        return {**base, **{k: deep_merge(base[k], v) if k in base else v for k, v in over.items()}}
+    if isinstance(base, list) and isinstance(over, list) and all(isinstance(x, dict) for x in base + over):
+        key = next((k for k in ("Id", "PathPattern") if all(k in x for x in base + over)), None)
+        if key:  # origins / cache behaviours: match by name, never by position
+            by = {b[key]: b for b in base}
+            return [deep_merge(by[o[key]], o) if o[key] in by else o for o in over]
+        if len(base) == len(over):
+            return [deep_merge(b, o) for b, o in zip(base, over)]
+    return over
+
+
 def read_key() -> str:
     for name in ("ANTHROPIC_API_KEY", "CLAUDE_API_KEY"):
         if os.getenv(name, "").strip():
@@ -237,7 +251,9 @@ def main() -> None:
     if dist_id:
         cur = cf.get_distribution_config(Id=dist_id)
         dist_cfg["CallerReference"] = cur["DistributionConfig"]["CallerReference"]
-        merged = {**cur["DistributionConfig"], **dist_cfg}
+        # deep-merge onto the live config: CloudFront fills in many defaults (SmoothStreaming, FieldLevelEncryption,
+        # ...) that an update must send back, so a shallow replace of the behaviours is rejected
+        merged = deep_merge(cur["DistributionConfig"], dist_cfg)
         d = cf.update_distribution(Id=dist_id, IfMatch=cur["ETag"], DistributionConfig=merged)["Distribution"]
         log("updated CloudFront", dist_id)
     else:

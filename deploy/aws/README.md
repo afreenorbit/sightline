@@ -22,7 +22,7 @@ Docs  https://dxxxxxxxx.cloudfront.net/docs
 
 **https://dzmiyttaowyci.cloudfront.net** (ap-south-1). MCP at `/mcp`, API docs at `/docs`. Re-running `deploy.py` from a machine with the owner's AWS access updates it in place; resource IDs are in `deploy/aws/state.json` (git-ignored).
 
-**Auto-deploy (pending setup):** `.github/workflows/deploy.yml` runs the offline tests on every push to `main`, then builds the image, updates the Lambda, syncs `sightline/web/assets` and invalidates CloudFront. It authenticates with GitHub OIDC (no stored keys) through the role created once by `python deploy/aws/github_oidc.py`, which can only touch this app's ECR repo, Lambda, web bucket and distribution.
+**Auto-deploy (active):** `.github/workflows/deploy.yml` runs the offline tests on every push to `main`, then builds the image, updates the Lambda, syncs `sightline/web/assets` and invalidates CloudFront. It authenticates with GitHub OIDC (no stored keys) through the role created once by `python deploy/aws/github_oidc.py`, which can only touch this app's ECR repo, Lambda, web bucket and distribution.
 
 ## What it creates (region default `ap-south-1`, Mumbai)
 

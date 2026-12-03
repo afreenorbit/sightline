@@ -54,6 +54,7 @@ python deploy/aws/deploy.py                       # idempotent AWS deploy (needs
 - **Synthetic data stays labelled** (`SYNTHETIC TEST LABEL`, `demo_fixture`, "(DEMO)").
 - **Git:** commit in small logical pieces with clear messages. The owner has asked for work to be pushed as each piece is completed. Never commit `.env`, `var/`, `data/external/`, `eval/var/` or `deploy/aws/state.json`.
 - **Concurrent sessions:** more than one agent session may work in this folder. Don't commit or revert files you didn't change, and stage paths explicitly (no `git add -A`).
+- **Pushing to `main` deploys to the live site** (`.github/workflows/deploy.yml`) once the offline tests pass. Only push working code to `main`; use a branch for experiments.
 - **Outward-facing actions** (AWS changes, pushing, posting anywhere) need the owner's go-ahead.
 
 ## Status (3 Dec 2026)
@@ -69,7 +70,7 @@ python deploy/aws/deploy.py                       # idempotent AWS deploy (needs
 | README, architecture diagram, build plan, build log, data notes, deploy guide | ✅ done |
 | GitHub repo (`afreenorbit/sightline`) | ✅ pushed |
 | AWS deploy (ap-south-1): **https://dzmiyttaowyci.cloudfront.net** (MCP at `/mcp`, API docs at `/docs`) | ✅ live, smoke-tested 3 Dec |
-| Auto-deploy on push to `main` (GitHub Actions + OIDC) | ⏳ see BUILD_PLAN §9 row 4 |
+| Auto-deploy on push to `main` (GitHub Actions + OIDC): tests, then build, Lambda update, CloudFront invalidation, ~5 min | ✅ active |
 | AWS console screenshots in README | ⏳ needs someone signed in to the AWS console |
 | Deploy identity: move off the root account; budget + spend alerts | ⏳ owner |
 | Team names + affiliations | ⏳ owner |

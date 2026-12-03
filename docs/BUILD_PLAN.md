@@ -99,7 +99,7 @@ See [data/README.md](../data/README.md). In short:
 | 1 | Deploy to AWS (`deploy/aws/deploy.py`), ap-south-1 → **https://dzmiyttaowyci.cloudfront.net** | Claude | ✅ 3 Dec |
 | 2 | Live smoke test (REST, MCP, UI, a never-seen photo) | Claude | ✅ 3 Dec |
 | 3 | GitHub repo [afreenorbit/sightline](https://github.com/afreenorbit/sightline) (public), pushed; a fresh clone passes all 121 tests offline | team + Claude | ✅ 3 Dec |
-| 4 | Auto-deploy: every push to `main` → tests → live (`.github/workflows/deploy.yml`, OIDC role from `deploy/aws/github_oidc.py`) | Claude | ⏳ waiting for the owner's OK to create the IAM role |
+| 4 | Auto-deploy: every push to `main` → tests → live (`.github/workflows/deploy.yml`, OIDC role from `deploy/aws/github_oidc.py`) | Claude | ✅ 3 Dec: role created, workflow live; see the Actions tab |
 | 4b | AWS console screenshots (Lambda, CloudFront, DynamoDB items, CloudWatch log) into `docs/img/` + README | team (needs console sign-in) | ⏳ |
 | 4c | Team names and affiliations in the README and Devpost | team | ⏳ |
 | 4d | Move deploys off the root account to an IAM user/SSO role; set an AWS Budget alert and an Anthropic spend limit | team | ⏳ |

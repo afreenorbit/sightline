@@ -1,0 +1,41 @@
+# Per-field comparison rules (BUILD_PLAN 7.4). critical: a mismatch here can fail the item.
+fields:
+  make:                 {rule: alias_equal,       critical: true}
+  model:                {rule: model_exact,       critical: true}
+  rated_power_kva:      {rule: numeric_equal,     critical: true}
+  rated_power_kw:       {rule: numeric_equal,     critical: true}
+  rated_current_a:      {rule: numeric_equal,     critical: true}
+  rated_voltage_v:      {rule: spec_within_label, critical: true}
+  phases:               {rule: phases_equal,      critical: true}
+  poles:                {rule: poles_equal,       critical: true}
+  trip_curve:           {rule: letter_equal,      critical: true}
+  residual_current_ma:  {rule: numeric_equal,     critical: true}
+  breaking_capacity_ka: {rule: label_gte_spec,    critical: true}
+  cooling_capacity_tr:  {rule: numeric_equal,     critical: true}
+  cable_size_sqmm:      {rule: numeric_equal,     critical: true}
+  cores:                {rule: numeric_equal,     critical: true}
+  conductor_material:   {rule: text_equal,        critical: true}
+  frequency_hz:         {rule: spec_within_label, critical: false}
+  power_factor:         {rule: numeric_equal,     critical: false}
+  ip_rating:            {rule: ip_gte,            critical: false}
+  speed_rpm:            {rule: numeric_tol_2pct,  critical: false}
+  battery_vdc:          {rule: numeric_equal,     critical: false}
+  backup_minutes:       {rule: label_gte_spec,    critical: false}
+  impedance_pct:        {rule: numeric_tol_2pct,  critical: false}
+  vector_group:         {rule: text_equal,        critical: false}
+  cooling:              {rule: text_equal,        critical: false}
+  refrigerant:          {rule: text_equal,        critical: false}
+  is_standard:          {rule: text_equal,        critical: false}
+  bee_star_rating:      {rule: label_gte_spec,    critical: false}
+  isi_mark_present:     {rule: boolean_required,  critical: false}
+  serial_no:            {rule: record_only,       critical: false}
+  year_of_mfg:          {rule: record_only,       critical: false}
+  cml_number:           {rule: certification,     critical: false}
+# Ratings used for PO-line matching (0.2 x fraction equal)
+match_ratings: [rated_power_kva, rated_power_kw, rated_current_a, rated_voltage_v, phases, poles,
+                trip_curve, residual_current_ma, breaking_capacity_ka, cooling_capacity_tr, cable_size_sqmm, cores]
+# Equipment families: a reading of one type may match a PO line of another type in the same family.
+families:
+  breakers: [mcb, rccb, mccb]
+  rotating: [dg_set, motor_pump]
+  hvac: [ac_unit, chiller]

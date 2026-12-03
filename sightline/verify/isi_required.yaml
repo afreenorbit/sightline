@@ -1,0 +1,10 @@
+# Categories where the ISI mark / BIS licence is mandatory. Only categories we could cite are
+# listed; if unsure for a category, it is NOT marked mandatory (BUILD_PLAN 7.6).
+source:
+  title: "Electrical Wires, Cables, Appliances and Protection Devices and Accessories (Quality Control) Order, 2003 (S.O. 189(E), 17 Feb 2003, as amended) - BIS Scheme-I products under compulsory certification"
+  url: "https://www.bis.gov.in/product-certification/products-under-compulsory-certification/scheme-i-mark-scheme/?lang=en"
+  retrieved_at: "2026-12-03"
+categories:
+  mcb:  {standard: "IS/IEC 60898-1", note: "Miniature circuit breakers"}
+  rccb: {standard: "IS 12640-1", note: "Residual current operated circuit breakers"}
+  cable: {standard: "IS 694", note: "PVC insulated cables up to and including 1100 V"}

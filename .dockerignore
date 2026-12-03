@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+var/
+eval/
+data/external/
+docs/
+tests/
+synth/
+scripts/
+**/__pycache__/
+.claude/
+deploy/

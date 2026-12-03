@@ -3,7 +3,7 @@
   python scripts/fetch_public_data.py
 
 Writes into data/external/<source>/ . Every source, URL and licence is listed in
-data/external/SOURCES.md (committed).
+data/README.md.
 """
 from __future__ import annotations
 

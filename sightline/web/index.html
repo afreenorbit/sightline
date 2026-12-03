@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f5f6f2">
 <title>Sightline — know what is actually installed</title>
-<meta name="description" content="Photograph an equipment label. Sightline tells you if it is the approved item, an approved make, ISI-listed and in the right place — with evidence for every answer.">
+<meta name="description" content="Know what is actually installed. Sightline compares an equipment label with approved records and shows the evidence behind every decision.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070d18'/%3E%3Cpath d='M5 16c3-5 7-8 11-8s8 3 11 8c-3 5-7 8-11 8s-8-3-11-8z' fill='none' stroke='%2337d3a4' stroke-width='2.4'/%3E%3Ccircle cx='16' cy='16' r='3.6' fill='%2337d3a4'/%3E%3Cpath d='M3 27h26' stroke='%23f5b942' stroke-width='2.4'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -279,7 +279,6 @@ body.shot *{animation-duration:0s!important;animation-delay:0s!important;transit
     <span class="eyebrow">Site verification, from a single photo</span>
     <h1>Know what is <em>actually</em> installed.</h1>
     <p class="lede">A drawing says one thing. The equipment on site can say another. Sightline compares its label with what was approved and shows the evidence behind every decision.</p>
-    <div class="rotator"><span id="rot-t"></span><span class="caret"></span></div>
     <div class="btns">
       <a class="btn" href="#app">Try a live check</a>
       <a class="btn ghost" href="#how">See how it works</a>
@@ -324,17 +323,16 @@ body.shot *{animation-duration:0s!important;animation-delay:0s!important;transit
 </section>
 
 <section class="blk" id="app">
-  <canvas id="net"></canvas>
   <div class="wrap console">
     <div class="kicker">Live console</div>
     <h2 class="big">Try it on a label.</h2>
     <p class="sub" id="proj-name" style="font-size:15px"></p>
     <div class="tabs" id="tabs">
-      <button data-tab="check" class="on">⚡ Check item</button>
-      <button data-tab="review">🧑‍⚖️ Review queue <span class="count" id="qcount" hidden></span></button>
-      <button data-tab="register">📋 Asset register</button>
-      <button data-tab="delivery">🚚 Delivery check</button>
-      <button data-tab="about">⚙️ System</button>
+      <button data-tab="check" class="on">Check item</button>
+      <button data-tab="review">Review queue <span class="count" id="qcount" hidden></span></button>
+      <button data-tab="register">Asset register</button>
+      <button data-tab="delivery">Delivery check</button>
+      <button data-tab="about">System</button>
     </div>
 
     <div class="tab on" id="tab-check">
@@ -354,8 +352,8 @@ body.shot *{animation-duration:0s!important;animation-delay:0s!important;transit
           <div class="card">
             <h3><span class="num">02</span>Photo of the label</h3>
             <div class="photo-pick">
-              <label class="drop" id="drop-cam"><span class="i">📷</span>Take photo<input type="file" accept="image/*" capture="environment" id="file-cam"></label>
-              <label class="drop" id="drop-up"><span class="i">⬆️</span>Upload<input type="file" accept="image/*" id="file-up"></label>
+              <label class="drop" id="drop-cam"><span class="i" aria-hidden="true">▣</span>Take photo<input type="file" accept="image/*" capture="environment" id="file-cam"></label>
+              <label class="drop" id="drop-up"><span class="i" aria-hidden="true">＋</span>Upload<input type="file" accept="image/*" id="file-up"></label>
             </div>
             <label for="sample">…or a demo photo (synthetic labels)</label>
             <select id="sample"><option value="">— choose a demo photo —</option></select>
@@ -507,26 +505,6 @@ setTimeout(() => $$("[data-count]").forEach(el => { const to = +el.dataset.count
   if (STILL) { el.textContent = to.toFixed(dec) + suf; return; }
   const t0 = performance.now(), d = 1400; const f = now => { const k = Math.min(1, (now - t0) / d), e = 1 - Math.pow(1 - k, 3);
     el.textContent = (to * e).toFixed(dec) + suf; if (k < 1) requestAnimationFrame(f); }; requestAnimationFrame(f); }), STILL ? 0 : 400);
-const LINES = [["Is this the ", "approved MCB", "?"], ["Is ", "Kirloskar", " on the approved-makes list?"], ["Is its ", "ISI licence", " listed?"],
-  ["Is the chiller in the ", "right plant room", "?"], ["Does it match ", "PO-1004 line 2", "?"]];
-(async () => { const el = $("#rot-t"); let i = 0;
-  const render = (a, b, c, n) => { const s = a + b + c, k = Math.min(n, s.length); const A = s.slice(0, Math.min(k, a.length)), B = s.slice(a.length, Math.min(k, a.length + b.length)), C = s.slice(a.length + b.length, k);
-    return esc(A) + (B ? "<b>" + esc(B) + "</b>" : "") + esc(C); };
-  while (true) { const [a, b, c] = LINES[i++ % LINES.length], L = (a + b + c).length;
-    for (let k = 0; k <= L; k++) { el.innerHTML = render(a, b, c, k); await sleep(34); }
-    await sleep(1900);
-    for (let k = L; k >= 0; k -= 2) { el.innerHTML = render(a, b, c, k); await sleep(12); } } })();
-(function net() { const c = $("#net"), x = c.getContext("2d"); let W, H, P; const dpr = devicePixelRatio || 1;
-  const size = () => { W = c.width = c.offsetWidth * dpr; H = c.height = c.offsetHeight * dpr;
-    P = Array.from({length: Math.min(90, Math.round(W * H / 26000 / dpr))}, () => ({x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .3 * dpr, vy: (Math.random() - .5) * .3 * dpr})); };
-  size(); addEventListener("resize", size);
-  (function draw() { x.clearRect(0, 0, W, H); const R = 140 * dpr;
-    for (const p of P) { p.x += p.vx; p.y += p.vy; if (p.x < 0 || p.x > W) p.vx *= -1; if (p.y < 0 || p.y > H) p.vy *= -1; }
-    for (let i = 0; i < P.length; i++) for (let j = i + 1; j < P.length; j++) { const a = P[i], b = P[j], d = Math.hypot(a.x - b.x, a.y - b.y);
-      if (d < R) { x.strokeStyle = `rgba(55,211,164,${.16 * (1 - d / R)})`; x.lineWidth = dpr; x.beginPath(); x.moveTo(a.x, a.y); x.lineTo(b.x, b.y); x.stroke(); } }
-    x.fillStyle = "rgba(120,220,200,.55)"; for (const p of P) { x.beginPath(); x.arc(p.x, p.y, 1.6 * dpr, 0, 7); x.fill(); }
-    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) requestAnimationFrame(draw); })();
-})();
 $("#mcp-url").textContent = location.origin + "/mcp";
 
 // ---------------------------------------------------------------- tabs

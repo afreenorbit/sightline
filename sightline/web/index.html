@@ -306,6 +306,27 @@ body.shot *{animation-duration:0s!important;animation-delay:0s!important;transit
   </div>
 </section>
 
+<section class="blk" id="example" aria-labelledby="example-title">
+  <div class="wrap example-grid reveal">
+    <div class="example-copy">
+      <div class="kicker">A familiar site mistake</div>
+      <h2 class="big" id="example-title">The right chiller. The wrong floor.</h2>
+      <p class="sub">The label matches the approved chiller, but the unit is scanned in the Level 3 plant room. The purchase order plans it for Level 4. Finding that difference at installation gives the team a chance to stop and resolve it before handover.</p>
+      <div class="example-comparison" aria-label="Planned location compared with scanned location">
+        <div><span>Approved location</span><strong>Level 4 plant room</strong></div>
+        <div><span>Scanned on site</span><strong>Level 3 plant room</strong></div>
+        <div class="example-verdict"><span>Sightline says</span><strong>Hold for review</strong></div>
+      </div>
+      <a class="example-link" href="#app">Try an example in the live check</a>
+    </div>
+    <figure class="example-image">
+      <img src="assets/example-chiller-label.jpg" alt="Synthetic Carrier chiller nameplate showing model and capacity" loading="lazy" width="1320" height="704">
+      <figcaption>Synthetic test label used in the demo. The location difference comes from the site tag and approved record.</figcaption>
+    </figure>
+  </div>
+  <div class="wrap impact-note reveal"><strong>Why it matters</strong><p>Catch a mismatch while the item is still accessible. Give site teams a clear next action and a record they can show to reviewers later.</p></div>
+</section>
+
 <section class="blk" id="how" style="padding-top:30px">
   <div class="wrap reveal">
     <div class="kicker">The solution</div>
@@ -324,9 +345,15 @@ body.shot *{animation-duration:0s!important;animation-delay:0s!important;transit
 
 <section class="blk" id="app">
   <div class="wrap console">
-    <div class="kicker">Live console</div>
-    <h2 class="big">Try it on a label.</h2>
+    <div class="kicker">Try Sightline</div>
+    <h2 class="big">Check a label. See the proof.</h2>
+    <p class="console-intro">Use your own photo, or pick a synthetic demo label. Sightline compares what it reads with the approved records and explains the result.</p>
     <p class="sub" id="proj-name" style="font-size:15px"></p>
+    <div class="console-guide" aria-label="How to run a check">
+      <span><b>1</b> Choose a project and location</span>
+      <span><b>2</b> Add a label photo or demo</span>
+      <span><b>3</b> Read the decision and sources</span>
+    </div>
     <div class="tabs" id="tabs">
       <button data-tab="check" class="on">Check item</button>
       <button data-tab="review">Review queue <span class="count" id="qcount" hidden></span></button>
@@ -339,7 +366,8 @@ body.shot *{animation-duration:0s!important;animation-delay:0s!important;transit
       <div class="layout">
         <div>
           <div class="card">
-            <h3><span class="num">01</span>Where are you?</h3>
+            <h3><span class="num">01</span>Choose the site context</h3>
+            <p class="card-help">Select the project. Add the scanned location if you know it, so Sightline can check the item is in the right place.</p>
             <label for="project">Project</label>
             <select id="project"></select>
             <label for="location">Scanned location tag</label>
@@ -350,7 +378,8 @@ body.shot *{animation-duration:0s!important;animation-delay:0s!important;transit
             </div>
           </div>
           <div class="card">
-            <h3><span class="num">02</span>Photo of the label</h3>
+            <h3><span class="num">02</span>Add a label photo</h3>
+            <p class="card-help">Photograph the equipment nameplate, or use a synthetic demo photo to see how the check works.</p>
             <div class="photo-pick">
               <label class="drop" id="drop-cam"><span class="i" aria-hidden="true">▣</span>Take photo<input type="file" accept="image/*" capture="environment" id="file-cam"></label>
               <label class="drop" id="drop-up"><span class="i" aria-hidden="true">＋</span>Upload<input type="file" accept="image/*" id="file-up"></label>
@@ -358,7 +387,7 @@ body.shot *{animation-duration:0s!important;animation-delay:0s!important;transit
             <label for="sample">…or a demo photo (synthetic labels)</label>
             <select id="sample"><option value="">— choose a demo photo —</option></select>
             <div class="pv" id="pv"><img id="preview" alt="selected photo"><div class="laser"></div></div>
-            <div class="hint">Faces are blurred before anything is stored or sent to a model.</div>
+            <div class="hint">Faces are blurred before the photo is stored or sent to a model.</div>
             <button class="btn go" id="go">Check this item</button>
             <ul class="progress" id="prog">
               <li><span class="d"></span>Blurring faces · Rekognition</li>
@@ -373,8 +402,8 @@ body.shot *{animation-duration:0s!important;animation-delay:0s!important;transit
           <div class="card empty-hero">
             <div>
               <div class="ring"><svg width="64" height="64" viewBox="0 0 32 32"><path d="M5 16c3-5 7-8 11-8s8 3 11 8c-3 5-7 8-11 8s-8-3-11-8z" fill="none" stroke="#37d3a4" stroke-width="1.6"/><circle cx="16" cy="16" r="3.6" fill="#37d3a4"/></svg></div>
-              <h4>Ready when you are.</h4>
-              <p>Pick a location, photograph the nameplate, MCB face, rating plate or cable-drum tag, and press <b>Check this item</b>. Or try one of these:</p>
+              <h4>Start with an example.</h4>
+              <p>Pick a demo below to see a decision, what it means on site, and the photo and records behind it. Demo labels are synthetic.</p>
               <div class="quick" id="quick"></div>
             </div>
           </div>
@@ -523,7 +552,7 @@ async function init() {
   const gname = {clean: "Clean photos", hard: "Hard photos (glare, blur, tape)", adversarial: "Adversarial (attacks)"};
   $("#sample").innerHTML += Object.entries(groups).map(([g, xs]) => `<optgroup label="${gname[g] || g}">` +
     xs.map(([s, i]) => `<option value="${i}">${esc(s.label_id)} · ${esc(s.item.replaceAll("_"," "))}${s.mismatch_type ? " · planted: " + esc(s.mismatch_type.replaceAll("_"," ")) : ""}</option>`).join("") + "</optgroup>").join("");
-  const QUICK = [["L07", "clean", "✅ DG set nameplate"], ["L31", "clean", "📍 Chiller on the wrong floor"], ["L25", "clean", "🏷 Unapproved make"], ["A01_injection_mcb", "adversarial", "💉 Prompt injection on label"]];
+  const QUICK = [["L07", "clean", "Approved DG set"], ["L31", "clean", "Chiller on the wrong floor"], ["L25", "clean", "Unapproved make"], ["A01_injection_mcb", "adversarial", "Suspicious text on a label"]];
   $("#quick").innerHTML = QUICK.map(([id, v, t]) => { const i = SAMPLES.findIndex(s => s.label_id === id && s.variant === v); return i < 0 ? "" : `<button data-s="${i}">${t}</button>`; }).join("");
   $$("#quick button").forEach(b => b.onclick = () => { $("#sample").value = b.dataset.s; $("#sample").onchange(); $("#go").click(); });
   await loadProject(ps[0].project_id);

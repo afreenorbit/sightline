@@ -9,7 +9,7 @@ Wrong or substituted equipment is usually caught late: at the final inspection, 
 | | |
 |---|---|
 | **Challenge** | [Kaya AI Grand Challenge](https://kaya-ai-grand-challenge.devpost.com) · **Track 02: Contextual Intelligence** · Students division |
-| **Live demo** | _AWS deployment URL goes here (see [deploy/aws/README.md](deploy/aws/README.md))_ |
+| **Live demo** | **https://dzmiyttaowyci.cloudfront.net** · MCP endpoint `https://dzmiyttaowyci.cloudfront.net/mcp` · API docs [/docs](https://dzmiyttaowyci.cloudfront.net/docs) |
 | **Demo video** | _link goes here (≤ 5 min)_ |
 | **Runs on** | AWS ap-south-1 (Mumbai): Lambda, CloudFront, S3, DynamoDB, Textract, Rekognition, SSM, ECR, CloudWatch |
 | **Models** | `claude-haiku-5-5` reads every label; `claude-sonnet-5-5` re-reads only when the first read is weak |
@@ -349,7 +349,7 @@ See [deploy/aws/README.md](deploy/aws/README.md) for what it creates, what it co
 }
 ```
 
-**Remote (streamable HTTP):** point any MCP client at `https://<your-cloudfront-domain>/mcp`, or at `http://localhost:8000/mcp` when running the API locally (`python -m sightline.mcp_server --http 8765` also works). It runs stateless with JSON responses.
+**Remote (streamable HTTP):** point any MCP client at `https://dzmiyttaowyci.cloudfront.net/mcp` (the live deployment), or at `http://localhost:8000/mcp` when running the API locally (`python -m sightline.mcp_server --http 8765` also works). It runs stateless with JSON responses.
 
 ```bash
 curl -s http://localhost:8000/mcp -H "content-type: application/json" \

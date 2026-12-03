@@ -83,7 +83,7 @@ See [data/README.md](../data/README.md). In short:
 | Replay | the whole held-out **test** split from recorded responses, asserting 0 false PASS | ✅ |
 | Eval (live) | dev, test, adversarial, public-60, hand audit → `eval/report.md` | ✅ |
 | Container | Lambda image in the runtime emulator: health, verify PASS/FAIL, MCP twice, UI | ✅ |
-| Live AWS | the same checks against the CloudFront URL + console screenshots | ⏳ after deploy |
+| Live AWS | https://dzmiyttaowyci.cloudfront.net: health, UI, hero video from S3, verify PASS (L07) and FAIL (L25 unapproved make), MCP `tools/list` + `verify_item` (L31 wrong place → FAIL), review queue, a never-seen photo checked live (Textract + Haiku, PASS, $0.003, 8.4 s), direct Lambda URL refused (403) | ✅ 3 Dec |
 | Manual QA | phone upload, camera capture, review flow, CSV export | ✅ locally (browser pane) |
 
 `OFFLINE=1 pytest -q` → **121 passed**.
@@ -96,10 +96,13 @@ See [data/README.md](../data/README.md). In short:
 
 | # | Task | Owner | Status |
 |---|---|---|---|
-| 1 | Deploy to AWS with `deploy/aws/deploy.py` (needs the team's go-ahead and a non-root IAM user) | team + Claude | ⏳ |
-| 2 | Live smoke test against the CloudFront URL; AWS console screenshots into `docs/img/` and the README | Claude | ⏳ |
-| 3 | Team names and affiliations in the README and Devpost | team | ⏳ |
-| 4 | GitHub repo (public), push | team | ⏳ |
+| 1 | Deploy to AWS (`deploy/aws/deploy.py`), ap-south-1 → **https://dzmiyttaowyci.cloudfront.net** | Claude | ✅ 3 Dec |
+| 2 | Live smoke test (REST, MCP, UI, a never-seen photo) | Claude | ✅ 3 Dec |
+| 3 | GitHub repo [afreenorbit/sightline](https://github.com/afreenorbit/sightline) (public), pushed; a fresh clone passes all 121 tests offline | team + Claude | ✅ 3 Dec |
+| 4 | Auto-deploy: every push to `main` → tests → live (`.github/workflows/deploy.yml`, OIDC role from `deploy/aws/github_oidc.py`) | Claude | ⏳ waiting for the owner's OK to create the IAM role |
+| 4b | AWS console screenshots (Lambda, CloudFront, DynamoDB items, CloudWatch log) into `docs/img/` + README | team (needs console sign-in) | ⏳ |
+| 4c | Team names and affiliations in the README and Devpost | team | ⏳ |
+| 4d | Move deploys off the root account to an IAM user/SSO role; set an AWS Budget alert and an Anthropic spend limit | team | ⏳ |
 | 5 | Demo video ≤ 5 min (script below) | team | ⏳ |
 | 6 | Deck, 8–10 slides (outline below) | team | ⏳ |
 | 7 | Devpost form: Track 02, Students, repo, video, deck | team | ⏳ |

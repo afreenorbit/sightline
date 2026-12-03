@@ -1,0 +1,90 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "BALDOR RELIANCE",
+    "unit": null,
+    "raw_text": "BALDOR·RELIANCE",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "Super E Severe Duty XEX",
+    "unit": null,
+    "raw_text": "Super E SEVERE DUTY XEX",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "serial_no",
+    "value": "A2408022002",
+    "unit": null,
+    "raw_text": "A2408022002",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "75",
+    "unit": "HP",
+    "raw_text": "HP 75",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "230/460",
+    "unit": "V",
+    "raw_text": "VOLTS 230/460",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": "PH",
+    "raw_text": "PHASE 3",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1785",
+    "unit": "RPM",
+    "raw_text": "RPM 1785",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "171/85.6",
+    "unit": "AMPS",
+    "raw_text": "AMPS 171/85.6",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "60",
+    "unit": "HZ",
+    "raw_text": "HZ 6-60",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "ip_rating",
+    "value": "IP55",
+    "unit": null,
+    "raw_text": "IP55",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [
+   "model",
+   "serial_no",
+   "frequency_hz"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2712,
+  "output_tokens": 575
+ },
+ "latency_ms": 2583
+}

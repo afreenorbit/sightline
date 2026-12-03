@@ -1,0 +1,103 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "REMX",
+    "unit": null,
+    "raw_text": "REMX",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "ML56C-2-2.2",
+    "unit": null,
+    "raw_text": "ML56C-2-2.2",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "SINGLE PHASE",
+    "unit": null,
+    "raw_text": "SINGLE PHASE",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "2.2",
+    "unit": "KW",
+    "raw_text": "2.2 KW",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "3",
+    "unit": "HP",
+    "raw_text": "3 HP",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "2850",
+    "unit": "r/min",
+    "raw_text": "2850 r/min",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "Hz 50",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "240",
+    "unit": "V",
+    "raw_text": "V 240",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "12.9",
+    "unit": "A",
+    "raw_text": "A 12.9",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cml_number",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   },
+   {
+    "name": "ip_rating",
+    "value": "55",
+    "unit": null,
+    "raw_text": "IP 55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "HS1407019",
+    "unit": null,
+    "raw_text": "HS1407019",
+    "vision_confidence": "medium"
+   }
+  ],
+  "unclear_fields": [
+   "cml_number",
+   "capacitor_uf_450_300_250_50"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2299,
+  "output_tokens": 637
+ },
+ "latency_ms": 2820
+}

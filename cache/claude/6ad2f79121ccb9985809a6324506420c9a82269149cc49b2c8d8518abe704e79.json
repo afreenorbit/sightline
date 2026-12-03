@@ -1,0 +1,106 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "ALFRED IMHOF AG",
+    "unit": null,
+    "raw_text": "ALFRED IMHOF AG",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "FH57B DV112M4/BMG",
+    "unit": null,
+    "raw_text": "FH57B DV112M4/BMG",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "96.01012530.01.0001.05.06",
+    "unit": null,
+    "raw_text": "Nr. 96.01012530.01.0001.05.06",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "4.00",
+    "unit": "kW",
+    "raw_text": "kW 4.00",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.84",
+    "unit": null,
+    "raw_text": "cos φ 0.84",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": "~",
+    "raw_text": "3~IEC 34",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50Hz",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "220-240 / 380-415",
+    "unit": "V",
+    "raw_text": "50Hz V 220- 240 / 380-415 Y A",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "15.20/8.70",
+    "unit": "A",
+    "raw_text": "15.20/8.70",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1420",
+    "unit": "r/min",
+    "raw_text": "1420/89 bei 50 Hz",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "ip_rating",
+    "value": "IP 55",
+    "unit": null,
+    "raw_text": "IP 55 Kl. F",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "is_standard",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   }
+  ],
+  "unclear_fields": [
+   "serial_no",
+   "rated_voltage_v",
+   "rated_current_a",
+   "speed_rpm",
+   "is_standard"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2580,
+  "output_tokens": 736
+ },
+ "latency_ms": 2981
+}

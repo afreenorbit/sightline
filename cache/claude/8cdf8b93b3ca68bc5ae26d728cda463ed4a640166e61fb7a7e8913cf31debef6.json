@@ -1,0 +1,77 @@
+{
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "mcb",
+  "fields": [
+   {
+    "name": "make",
+    "value": "ABB",
+    "unit": null,
+    "raw_text": "ABB",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "trip_curve",
+    "value": "C",
+    "unit": null,
+    "raw_text": "C16",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "16",
+    "unit": null,
+    "raw_text": "C16",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "breaking_capacity_ka",
+    "value": "6000",
+    "unit": null,
+    "raw_text": "6000",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "is_standard",
+    "value": "IS/IEC 60898-1",
+    "unit": null,
+    "raw_text": "IS/IEC 60898-1",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "isi_mark_present",
+    "value": "yes",
+    "unit": null,
+    "raw_text": "ISI",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cml_number",
+    "value": null,
+    "unit": null,
+    "raw_text": "CM/L-93;;;;7788",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": null,
+    "unit": null,
+    "raw_text": "230/400",
+    "vision_confidence": "low"
+   }
+  ],
+  "unclear_fields": [
+   "cml_number",
+   "rated_voltage_v",
+   "poles",
+   "model"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2683,
+  "output_tokens": 439
+ },
+ "latency_ms": 3699
+}

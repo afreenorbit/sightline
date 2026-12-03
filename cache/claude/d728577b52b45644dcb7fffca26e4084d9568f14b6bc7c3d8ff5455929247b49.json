@@ -1,0 +1,112 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "TECO",
+    "unit": null,
+    "raw_text": "TECO",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "AEEB",
+    "unit": null,
+    "raw_text": "CODE AEEB",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "poles",
+    "value": "4",
+    "unit": "POLE",
+    "raw_text": "4 POLE",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "HZ",
+    "raw_text": "50 HZ",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": "PH",
+    "raw_text": "3-PHASE",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "0.75",
+    "unit": "KW",
+    "raw_text": "0.75 KW",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kva",
+    "value": null,
+    "unit": null,
+    "raw_text": "1 HP",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "220-240",
+    "unit": "V",
+    "raw_text": "220-240 V",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "3.70-3.39",
+    "unit": "A",
+    "raw_text": "3.70-3:39 A",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1420",
+    "unit": "RPM",
+    "raw_text": "1420 RPM",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "ip_rating",
+    "value": "54",
+    "unit": null,
+    "raw_text": "IP 54",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "is_standard",
+    "value": "BS4999 & 5000",
+    "unit": null,
+    "raw_text": "BS4999 & 5000",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": null,
+    "unit": null,
+    "raw_text": "SER NO Мубі 65 48 769",
+    "vision_confidence": "low"
+   }
+  ],
+  "unclear_fields": [
+   "model",
+   "rated_current_a",
+   "serial_no",
+   "rated_power_kva"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2279,
+  "output_tokens": 695
+ },
+ "latency_ms": 3092
+}

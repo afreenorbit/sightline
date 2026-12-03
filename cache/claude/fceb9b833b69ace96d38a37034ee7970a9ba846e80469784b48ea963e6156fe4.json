@@ -1,0 +1,86 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "mcb",
+  "fields": [
+   {
+    "name": "make",
+    "value": "Hager",
+    "unit": null,
+    "raw_text": "Hager",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "MCN116",
+    "unit": null,
+    "raw_text": "MCN116",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "trip_curve",
+    "value": "C",
+    "unit": null,
+    "raw_text": "C16",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "16",
+    "unit": "A",
+    "raw_text": "C16",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "poles",
+    "value": "1P",
+    "unit": null,
+    "raw_text": "1P",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "230/400",
+    "unit": "V",
+    "raw_text": "230/400V",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "breaking_capacity_ka",
+    "value": "6000",
+    "unit": null,
+    "raw_text": "6000",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "is_standard",
+    "value": "IS/IEC 60898-1",
+    "unit": null,
+    "raw_text": "IS/IEC 60898-1",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "isi_mark_present",
+    "value": "yes",
+    "unit": null,
+    "raw_text": "ISI",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cml_number",
+    "value": "9100012034",
+    "unit": null,
+    "raw_text": "CM/L-9100012034",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2633,
+  "output_tokens": 504
+ },
+ "latency_ms": 2330
+}

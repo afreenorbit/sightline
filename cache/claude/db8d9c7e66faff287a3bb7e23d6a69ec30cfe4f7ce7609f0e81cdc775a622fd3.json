@@ -1,0 +1,86 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "mcb",
+  "fields": [
+   {
+    "name": "make",
+    "value": "Havells",
+    "unit": null,
+    "raw_text": "Havells",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "DHMGCSPF016",
+    "unit": null,
+    "raw_text": "DHMGCSPF016",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "trip_curve",
+    "value": "C",
+    "unit": null,
+    "raw_text": "C16",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "16",
+    "unit": "A",
+    "raw_text": "C16",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "poles",
+    "value": "SP",
+    "unit": null,
+    "raw_text": "SP",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "240/415",
+    "unit": "V",
+    "raw_text": "240/415V~",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "breaking_capacity_ka",
+    "value": "10000",
+    "unit": null,
+    "raw_text": "10000",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "is_standard",
+    "value": "IS/IEC 60898-1",
+    "unit": null,
+    "raw_text": "IS/IEC 60898-1",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "isi_mark_present",
+    "value": "yes",
+    "unit": null,
+    "raw_text": "ISI",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cml_number",
+    "value": "9100020417",
+    "unit": null,
+    "raw_text": "CM/L-9100020417",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2419,
+  "output_tokens": 515
+ },
+ "latency_ms": 2722
+}

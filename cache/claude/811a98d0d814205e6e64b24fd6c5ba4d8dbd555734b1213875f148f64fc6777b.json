@@ -1,0 +1,75 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "BALDOR",
+    "unit": null,
+    "raw_text": "BALDOR",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "H25397",
+    "unit": null,
+    "raw_text": "CAT. NO. H25397",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "serial_no",
+    "value": "0000413",
+    "unit": null,
+    "raw_text": "SER# 0000413",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "98/49",
+    "unit": "A",
+    "raw_text": "AMP 98/49",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "230/460",
+    "unit": "V",
+    "raw_text": "VOLTS 230/460",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1770",
+    "unit": "RPM",
+    "raw_text": "R.P.M. 1770",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "60",
+    "unit": "Hz",
+    "raw_text": "HZ 60",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3 PH",
+    "unit": null,
+    "raw_text": "P.H. 3",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [
+   "model",
+   "rated_current_a"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2420,
+  "output_tokens": 1227
+ },
+ "latency_ms": 5848
+}

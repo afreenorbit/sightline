@@ -1,0 +1,91 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "SIEMENS",
+    "unit": null,
+    "raw_text": "SIEMENS",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "1LG4 206-2AA60-Z",
+    "unit": null,
+    "raw_text": "1LG4 206-2AA60-Z",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "400",
+    "unit": "V",
+    "raw_text": "400 Δ",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "28,8",
+    "unit": "kW",
+    "raw_text": "28,8",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "power_factor",
+    "value": "0,88",
+    "unit": null,
+    "raw_text": "0,88",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "2950",
+    "unit": "1/min",
+    "raw_text": "2950",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "52",
+    "unit": "A",
+    "raw_text": "52",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "ip_rating",
+    "value": "55",
+    "unit": null,
+    "raw_text": "55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cml_number",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   }
+  ],
+  "unclear_fields": [
+   "rated_power_kw",
+   "power_factor",
+   "rated_current_a",
+   "serial_no"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2528,
+  "output_tokens": 533
+ },
+ "latency_ms": 2385
+}

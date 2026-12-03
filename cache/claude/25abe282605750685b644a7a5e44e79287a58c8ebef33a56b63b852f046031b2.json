@@ -1,0 +1,89 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "model",
+    "value": "M3 T80B4",
+    "unit": null,
+    "raw_text": "M3 T80B4",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "serial_no",
+    "value": "14054154001001",
+    "unit": null,
+    "raw_text": "14054154001001",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "ip_rating",
+    "value": "IP 55",
+    "unit": null,
+    "raw_text": "IP 55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "0,75",
+    "unit": "kW",
+    "raw_text": "0,75",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "230/400",
+    "unit": "V",
+    "raw_text": "230/400",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "power_factor",
+    "value": "0,75",
+    "unit": null,
+    "raw_text": "Cos.φ 0,75",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1430",
+    "unit": "rpm",
+    "raw_text": "1430",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "3,5/2,0",
+    "unit": "A",
+    "raw_text": "3,5/2,0",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "cooling",
+    "value": "TEFC",
+    "unit": null,
+    "raw_text": "TEFC",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [
+   "rated_current_a",
+   "make"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2467,
+  "output_tokens": 1509
+ },
+ "latency_ms": 7234
+}

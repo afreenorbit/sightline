@@ -1,0 +1,629 @@
+{
+ "blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "CG Power",
+   "Confidence": 99.76034545898438,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.13263319432735443,
+     "Height": 0.04703069478273392,
+     "Left": 0.25564223527908325,
+     "Top": 0.24755115807056427
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "DISTRIBUTION TRANSFORMER",
+   "Confidence": 99.9353256225586,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.23223918676376343,
+     "Height": 0.03571689501404762,
+     "Left": 0.4763910174369812,
+     "Top": 0.23820264637470245
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "MODE",
+   "Confidence": 93.18638610839844,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.049632277339696884,
+     "Height": 0.024653960019350052,
+     "Left": 0.24863246083259583,
+     "Top": 0.33600014448165894
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "07/1808/11",
+   "Confidence": 20.566804885864258,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.11083575338125229,
+     "Height": 0.03213318809866905,
+     "Left": 0.33149364590644836,
+     "Top": 0.3262611925601959
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "0.433",
+   "Confidence": 69.0224380493164,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.05172468721866608,
+     "Height": 0.024718059226870537,
+     "Left": 0.44868627190589905,
+     "Top": 0.3264285624027252
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "SR.",
+   "Confidence": 64.377197265625,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.025402210652828217,
+     "Height": 0.02430993691086769,
+     "Left": 0.24727731943130493,
+     "Top": 0.38331615924835205
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "037-26-11872",
+   "Confidence": 9.126574516296387,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.11829681694507599,
+     "Height": 0.030144507065415382,
+     "Left": 0.33266210556030273,
+     "Top": 0.37363913655281067
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "ATEDU",
+   "Confidence": 17.56058692932129,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.20095904171466827,
+     "Height": 0.03181932494044304,
+     "Left": 0.24095571041107178,
+     "Top": 0.4476162791252136
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "VOLTAGE",
+   "Confidence": 98.60491180419922,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07255230098962784,
+     "Height": 0.02500588446855545,
+     "Left": 0.49967122077941895,
+     "Top": 0.44533079862594604
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "11000/433 V",
+   "Confidence": 84.59612274169922,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.10771897435188293,
+     "Height": 0.03039814531803131,
+     "Left": 0.6280068755149841,
+     "Top": 0.4343852996826172
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "PHASE",
+   "Confidence": 99.7315444946289,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.04919063299894333,
+     "Height": 0.020701050758361816,
+     "Left": 0.24085520207881927,
+     "Top": 0.5095651149749756
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "FREQUENCY",
+   "Confidence": 100.0,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.09402447938919067,
+     "Height": 0.026524873450398445,
+     "Left": 0.5009208917617798,
+     "Top": 0.49857714772224426
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "50 Hz",
+   "Confidence": 93.67745208740234,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.05060797929763794,
+     "Height": 0.025408124551177025,
+     "Left": 0.6288091540336609,
+     "Top": 0.49262645840644836
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "VECTOR GROUP Dyn11",
+   "Confidence": 89.81976318359375,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.17260539531707764,
+     "Height": 0.030979197472333908,
+     "Left": 0.23740887641906738,
+     "Top": 0.5552441477775574
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "COOLING",
+   "Confidence": 99.72098541259766,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07118643820285797,
+     "Height": 0.02565964125096798,
+     "Left": 0.5002197623252869,
+     "Top": 0.5561535954475403
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "ONAN",
+   "Confidence": 97.3692626953125,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.04241079092025757,
+     "Height": 0.023026740178465843,
+     "Left": 0.6296460032463074,
+     "Top": 0.5503363609313965
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "IMPEDANCE",
+   "Confidence": 97.84757232666016,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.08767779171466827,
+     "Height": 0.0241842083632946,
+     "Left": 0.23500750958919525,
+     "Top": 0.6190590858459473
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "5.0%",
+   "Confidence": 80.224609375,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.04798491299152374,
+     "Height": 0.024112511426210403,
+     "Left": 0.3618665039539337,
+     "Top": 0.6123896837234497
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "WACE 2b. NOA 10 Schtine",
+   "Confidence": 30.833965301513672,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.27177974581718445,
+     "Height": 0.02103406935930252,
+     "Left": 0.3409809470176697,
+     "Top": 0.7383450865745544
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "CG",
+   "Confidence": 99.5703125,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.04409300163388252,
+     "Height": 0.04290435090661049,
+     "Left": 0.25564223527908325,
+     "Top": 0.2516774833202362
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "Power",
+   "Confidence": 99.95037078857422,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.08479531854391098,
+     "Height": 0.043612539768218994,
+     "Left": 0.3034530580043793,
+     "Top": 0.24871090054512024
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "DISTRIBUTION",
+   "Confidence": 99.91051483154297,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.10832013189792633,
+     "Height": 0.0293674785643816,
+     "Left": 0.476391077041626,
+     "Top": 0.24454277753829956
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "TRANSFORMER",
+   "Confidence": 99.96014404296875,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.12242954224348068,
+     "Height": 0.030824190005660057,
+     "Left": 0.5862006545066833,
+     "Top": 0.23820264637470245
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "MODE",
+   "Confidence": 93.18638610839844,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.049632277339696884,
+     "Height": 0.024653960019350052,
+     "Left": 0.24863246083259583,
+     "Top": 0.33600014448165894
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "07/1808/11",
+   "Confidence": 20.566804885864258,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.11083575338125229,
+     "Height": 0.03213318809866905,
+     "Left": 0.33149364590644836,
+     "Top": 0.3262611925601959
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "0.433",
+   "Confidence": 69.0224380493164,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.05172468721866608,
+     "Height": 0.024718059226870537,
+     "Left": 0.44868627190589905,
+     "Top": 0.3264285624027252
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "SR.",
+   "Confidence": 64.377197265625,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.025402210652828217,
+     "Height": 0.02430993691086769,
+     "Left": 0.24727731943130493,
+     "Top": 0.38331615924835205
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "037-26-11872",
+   "Confidence": 9.126574516296387,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.11829681694507599,
+     "Height": 0.030144507065415382,
+     "Left": 0.33266210556030273,
+     "Top": 0.37363913655281067
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "ATEDU",
+   "Confidence": 17.56058692932129,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.20095904171466827,
+     "Height": 0.03181932494044304,
+     "Left": 0.24095571041107178,
+     "Top": 0.4476162791252136
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "VOLTAGE",
+   "Confidence": 98.60491180419922,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07255230098962784,
+     "Height": 0.02500588446855545,
+     "Left": 0.49967122077941895,
+     "Top": 0.44533079862594604
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "11000/433",
+   "Confidence": 95.97417449951172,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.08794472366571426,
+     "Height": 0.029759539291262627,
+     "Left": 0.6280068755149841,
+     "Top": 0.4350239038467407
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "V",
+   "Confidence": 73.21807098388672,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.01585693098604679,
+     "Height": 0.0242342259734869,
+     "Left": 0.7197786569595337,
+     "Top": 0.43525049090385437
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "PHASE",
+   "Confidence": 99.7315444946289,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.04919063299894333,
+     "Height": 0.020701050758361816,
+     "Left": 0.24085520207881927,
+     "Top": 0.5095651149749756
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "FREQUENCY",
+   "Confidence": 100.0,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.09402447938919067,
+     "Height": 0.026524873450398445,
+     "Left": 0.5009208917617798,
+     "Top": 0.49857714772224426
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "50",
+   "Confidence": 96.98521423339844,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.023243242874741554,
+     "Height": 0.024499572813510895,
+     "Left": 0.628809928894043,
+     "Top": 0.4934432804584503
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "Hz",
+   "Confidence": 90.36970520019531,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.023373335599899292,
+     "Height": 0.024675041437149048,
+     "Left": 0.6560438275337219,
+     "Top": 0.49262645840644836
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "VECTOR",
+   "Confidence": 99.16294860839844,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06126208230853081,
+     "Height": 0.02306983433663845,
+     "Left": 0.23741431534290314,
+     "Top": 0.5630379915237427
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "GROUP",
+   "Confidence": 99.96014404296875,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.05169320106506348,
+     "Height": 0.022463012486696243,
+     "Left": 0.30162978172302246,
+     "Top": 0.5623063445091248
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "Dyn11",
+   "Confidence": 70.33621978759766,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.04663804545998573,
+     "Height": 0.02785312943160534,
+     "Left": 0.3633762300014496,
+     "Top": 0.5552441477775574
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "COOLING",
+   "Confidence": 99.72098541259766,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07118643820285797,
+     "Height": 0.02565964125096798,
+     "Left": 0.5002197623252869,
+     "Top": 0.5561535954475403
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "ONAN",
+   "Confidence": 97.3692626953125,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.04241079092025757,
+     "Height": 0.023026740178465843,
+     "Left": 0.6296460032463074,
+     "Top": 0.5503363609313965
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "IMPEDANCE",
+   "Confidence": 97.84757232666016,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.08767779171466827,
+     "Height": 0.0241842083632946,
+     "Left": 0.23500750958919525,
+     "Top": 0.6190590858459473
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "5.0%",
+   "Confidence": 80.224609375,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.04798491299152374,
+     "Height": 0.024112511426210403,
+     "Left": 0.3618665039539337,
+     "Top": 0.6123896837234497
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "WACE",
+   "Confidence": 31.164899826049805,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.030322730541229248,
+     "Height": 0.014424397610127926,
+     "Left": 0.34106069803237915,
+     "Top": 0.7422048449516296
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "2b.",
+   "Confidence": 31.995376586914062,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.01164999883621931,
+     "Height": 0.015561392530798912,
+     "Left": 0.3743101954460144,
+     "Top": 0.7434827089309692
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "NOA",
+   "Confidence": 52.524715423583984,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.028429942205548286,
+     "Height": 0.01799861527979374,
+     "Left": 0.38804540038108826,
+     "Top": 0.7405679225921631
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "10",
+   "Confidence": 10.487982749938965,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.008064258843660355,
+     "Height": 0.013807986862957478,
+     "Left": 0.4221838414669037,
+     "Top": 0.7430685758590698
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "Schtine",
+   "Confidence": 27.996849060058594,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.04248041287064552,
+     "Height": 0.01704484410583973,
+     "Left": 0.5702796578407288,
+     "Top": 0.7399857044219971
+    }
+   }
+  }
+ ],
+ "latency_ms": 1621
+}

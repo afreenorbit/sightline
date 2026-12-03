@@ -1,0 +1,29 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "other",
+  "fields": [],
+  "unclear_fields": [
+   "make",
+   "model",
+   "serial_no",
+   "rated_power_kw",
+   "rated_current_a",
+   "rated_voltage_v",
+   "phases",
+   "frequency_hz",
+   "power_factor",
+   "speed_rpm",
+   "cooling",
+   "ip_rating",
+   "year_of_mfg"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2352,
+  "output_tokens": 111
+ },
+ "latency_ms": 1941
+}

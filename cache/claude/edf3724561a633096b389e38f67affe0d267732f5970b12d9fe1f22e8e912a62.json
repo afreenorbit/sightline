@@ -1,0 +1,82 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "GENERAL ELECTRIC",
+    "unit": null,
+    "raw_text": "GENERAL ELECTRIC",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "TS",
+    "unit": null,
+    "raw_text": "TYPE TS",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "serial_no",
+    "value": "8374051",
+    "unit": null,
+    "raw_text": "SER NO 8374051",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "6600",
+    "unit": "VOLTS",
+    "raw_text": "VOLTS 6600",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": "PHASE",
+    "raw_text": "PHASE 3",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "60",
+    "unit": "FREQ",
+    "raw_text": "FREQ 60",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "1.0",
+    "unit": null,
+    "raw_text": "PF 1.0",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1200",
+    "unit": "RPM",
+    "raw_text": "RPM 1200",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": null,
+    "unit": "AMP",
+    "raw_text": "AMP 1404",
+    "vision_confidence": "low"
+   }
+  ],
+  "unclear_fields": [
+   "rated_current_a",
+   "rated_hp"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2250,
+  "output_tokens": 1178
+ },
+ "latency_ms": 5949
+}

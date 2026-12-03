@@ -1,0 +1,100 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "dg_set",
+  "fields": [
+   {
+    "name": "make",
+    "value": "Mahindra Powerol",
+    "unit": null,
+    "raw_text": "Mahindra Powerol",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "MPDG-62.5",
+    "unit": null,
+    "raw_text": "MPDG-62.5",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "MP-26-552190",
+    "unit": null,
+    "raw_text": "MP-26-552190",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kva",
+    "value": "62.5",
+    "unit": "kVA",
+    "raw_text": "62.5 kVA",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "50",
+    "unit": "kW",
+    "raw_text": "50 kW",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "415",
+    "unit": "V",
+    "raw_text": "415 V",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "87",
+    "unit": "A",
+    "raw_text": "87 A",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3 PH",
+    "unit": null,
+    "raw_text": "3 PH",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50 Hz",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.8",
+    "unit": null,
+    "raw_text": "0.8",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1500",
+    "unit": "RPM",
+    "raw_text": "1500 RPM",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "year_of_mfg",
+    "value": "2026",
+    "unit": null,
+    "raw_text": "2026",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 4183,
+  "output_tokens": 618
+ },
+ "latency_ms": 2611
+}

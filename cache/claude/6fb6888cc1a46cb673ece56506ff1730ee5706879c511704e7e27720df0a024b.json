@@ -1,0 +1,109 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "GRUNDFOS",
+    "unit": null,
+    "raw_text": "GRUNDFOS",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "MMG132S-2-38FF265-E",
+    "unit": null,
+    "raw_text": "MMG132S-2-38FF265-E",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "5.5",
+    "unit": "kW",
+    "raw_text": "5.5 kW",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "380-415△/660-690Y",
+    "unit": "V",
+    "raw_text": "VOLT. 380-415△/660-690Y",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "11/6.4",
+    "unit": "A",
+    "raw_text": "AMP. 11 / 6.4",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "HZ 50",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "2900-2920",
+    "unit": "rpm",
+    "raw_text": "R.P.M. 2900-2920",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.89-0.86",
+    "unit": null,
+    "raw_text": "COSφ 0.89-0.86",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "ip_rating",
+    "value": "IP55",
+    "unit": null,
+    "raw_text": "ENCL. IP55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cooling",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   },
+   {
+    "name": "serial_no",
+    "value": "0001",
+    "unit": null,
+    "raw_text": "SER.NO. 0001",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "year_of_mfg",
+    "value": "2001",
+    "unit": null,
+    "raw_text": "YEAR 2001 WEEK 28",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "340333060",
+    "unit": null,
+    "raw_text": "CAT.NO. 340333060",
+    "vision_confidence": "medium"
+   }
+  ],
+  "unclear_fields": [
+   "cooling"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2533,
+  "output_tokens": 748
+ },
+ "latency_ms": 3705
+}

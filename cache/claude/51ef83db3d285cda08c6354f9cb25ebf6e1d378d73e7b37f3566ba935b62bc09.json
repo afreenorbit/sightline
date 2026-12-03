@@ -1,0 +1,111 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "SIEMENS",
+    "unit": null,
+    "raw_text": "SIEMENS",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "1LE0001-1AB4",
+    "unit": null,
+    "raw_text": "1LE0001-1AB4",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": "~",
+    "raw_text": "3~ Mot.",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "serial_no",
+    "value": "LMH-2104 1800024481728/012",
+    "unit": null,
+    "raw_text": "LMH- 2104 1800024481728/012",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "2.2",
+    "unit": "kW",
+    "raw_text": "2.2",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "8.7/5.0",
+    "unit": "A",
+    "raw_text": "8.7/5.0",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "220V/360VY",
+    "unit": "V",
+    "raw_text": "220V/360VY",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.79",
+    "unit": null,
+    "raw_text": "0.79",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1435",
+    "unit": "r/min",
+    "raw_text": "1435",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "ip_rating",
+    "value": "IP55",
+    "unit": null,
+    "raw_text": "IP55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "is_standard",
+    "value": "IEC 60034-30",
+    "unit": null,
+    "raw_text": "IEC 60034-30",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "bee_star_rating",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   }
+  ],
+  "unclear_fields": [
+   "serial_no",
+   "rated_voltage_v",
+   "rated_current_a"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2478,
+  "output_tokens": 712
+ },
+ "latency_ms": 3608
+}

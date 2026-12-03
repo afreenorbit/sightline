@@ -1,0 +1,79 @@
+{
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "BALDOR RELIANCE",
+    "unit": null,
+    "raw_text": "BALDOR RELIANCE",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "EM3615T",
+    "unit": null,
+    "raw_text": "EM3615T",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "208-230/460",
+    "unit": "V",
+    "raw_text": "208-230/460",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "13.9-13.4/6.7",
+    "unit": "A",
+    "raw_text": "13.9 - 13.4/6.7",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1750",
+    "unit": "RPM",
+    "raw_text": "1750",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "60",
+    "unit": "Hz",
+    "raw_text": "60",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": null,
+    "raw_text": "3",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "78",
+    "unit": "%",
+    "raw_text": "78 %",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cooling",
+    "value": "TEFC",
+    "unit": null,
+    "raw_text": "TEFC",
+    "vision_confidence": "medium"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2750,
+  "output_tokens": 476
+ },
+ "latency_ms": 3794
+}

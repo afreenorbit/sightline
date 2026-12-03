@@ -1,0 +1,110 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "BALDOR ELECTRIC CO.",
+    "unit": null,
+    "raw_text": "BALDOR ELECTRIC CO.",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "Super-E Motor",
+    "unit": null,
+    "raw_text": "Super-E Motor",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "serial_no",
+    "value": "F0911183105",
+    "unit": null,
+    "raw_text": "SN F0911183105",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "is_standard",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "7.5",
+    "unit": "HP",
+    "raw_text": "7.5 IP55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "ip_rating",
+    "value": "IP55",
+    "unit": null,
+    "raw_text": "7.5 IP55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "208-230/460",
+    "unit": "VOLTS",
+    "raw_text": "208-230/460",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "21-18.8/9.4",
+    "unit": "AMPS",
+    "raw_text": "21-18.8/9.4",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1770",
+    "unit": "RPM",
+    "raw_text": "1770",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "60",
+    "unit": "HZ",
+    "raw_text": "HZ 60",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": "PH",
+    "raw_text": "PH 3",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "81",
+    "unit": "%",
+    "raw_text": "P.F. 81 %",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "bee_star_rating",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [
+   "is_standard",
+   "bee_star_rating"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2636,
+  "output_tokens": 706
+ },
+ "latency_ms": 2892
+}

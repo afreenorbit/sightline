@@ -1,0 +1,82 @@
+{
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "model",
+    "value": "NA365T-75-4",
+    "unit": null,
+    "raw_text": "NA365T-75-4",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": null,
+    "unit": null,
+    "raw_text": "HP 75",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1780",
+    "unit": "RPM",
+    "raw_text": "RPM 1780",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "208-230/460",
+    "unit": "V",
+    "raw_text": "VOLTS 208-230/460",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "188-177.2/88.6",
+    "unit": "A",
+    "raw_text": "FLA 188-177.2/88.6",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "60",
+    "unit": "HZ",
+    "raw_text": "HZ 60",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.86",
+    "unit": null,
+    "raw_text": "PF 0.86",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "ip_rating",
+    "value": "55",
+    "unit": null,
+    "raw_text": "IP 55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   }
+  ],
+  "unclear_fields": [
+   "rated_power_kw",
+   "serial_no"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2474,
+  "output_tokens": 501
+ },
+ "latency_ms": 3808
+}

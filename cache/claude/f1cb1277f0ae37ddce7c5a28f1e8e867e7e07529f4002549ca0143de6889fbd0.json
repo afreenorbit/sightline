@@ -1,0 +1,65 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "BOILERMAKER MOTOR COMPANY",
+    "unit": null,
+    "raw_text": "BOILERMAKER MOTOR COMPANY",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cooling",
+    "value": "TEFC",
+    "unit": null,
+    "raw_text": "TEFC",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1765",
+    "unit": "RPM",
+    "raw_text": "1765 RPM",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "230/460",
+    "unit": "VOLTS",
+    "raw_text": "230/460",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": null,
+    "raw_text": "3",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "60",
+    "unit": "HERTZ",
+    "raw_text": "60",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "122/61",
+    "unit": "AMPS",
+    "raw_text": "122/61",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2726,
+  "output_tokens": 803
+ },
+ "latency_ms": 4880
+}

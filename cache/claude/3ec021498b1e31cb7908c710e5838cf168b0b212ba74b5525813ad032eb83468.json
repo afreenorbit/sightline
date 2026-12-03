@@ -1,0 +1,76 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "rated_power_kw",
+    "value": "2.20",
+    "unit": "KW",
+    "raw_text": "3.00(2.20)",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "208-230/460",
+    "unit": "V",
+    "raw_text": "208-230/460",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "8.54-7.72/3.86",
+    "unit": "A",
+    "raw_text": "8.54-7.72/3.86",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": null,
+    "raw_text": "PH 3",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "60",
+    "unit": "Hz",
+    "raw_text": "HZ 60",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1765",
+    "unit": "RPM",
+    "raw_text": "RPM 1765",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.80",
+    "unit": null,
+    "raw_text": "PF 0.80",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cooling",
+    "value": "ODP",
+    "unit": null,
+    "raw_text": "ENCL ODP",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [
+   "make",
+   "model",
+   "rated_power_kw"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2492,
+  "output_tokens": 1150
+ },
+ "latency_ms": 5246
+}

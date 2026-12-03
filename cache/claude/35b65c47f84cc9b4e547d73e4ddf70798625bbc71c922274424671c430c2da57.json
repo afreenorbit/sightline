@@ -1,0 +1,79 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "ups",
+  "fields": [
+   {
+    "name": "make",
+    "value": "Vertiv",
+    "unit": null,
+    "raw_text": "Vertiv",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "ITA2-20K",
+    "unit": null,
+    "raw_text": "ITA2-20K",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "VRT-2611-30447",
+    "unit": null,
+    "raw_text": "VRT-2611-30447",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kva",
+    "value": "20",
+    "unit": "kVA",
+    "raw_text": "20 kVA",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "20",
+    "unit": "kW",
+    "raw_text": "20 kW",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "380/400/415",
+    "unit": "V",
+    "raw_text": "380/400/415 V",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3PH+N",
+    "unit": null,
+    "raw_text": "3PH+N",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50/60",
+    "unit": "Hz",
+    "raw_text": "50/60 Hz",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "battery_vdc",
+    "value": "480",
+    "unit": "VDC",
+    "raw_text": "480 VDC",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 3798,
+  "output_tokens": 485
+ },
+ "latency_ms": 2363
+}

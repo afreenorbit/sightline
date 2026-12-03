@@ -1,0 +1,1591 @@
+{
+ "blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "ABB",
+   "Confidence": 99.29049682617188,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.12222373485565186,
+     "Height": 0.07346763461828232,
+     "Left": 0.27072980999946594,
+     "Top": 0.07890946418046951
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "EFFI",
+   "Confidence": 49.65581130981445,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07806091010570526,
+     "Height": 0.03390337526798248,
+     "Left": 0.6759686470031738,
+     "Top": 0.08303261548280716
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "CE",
+   "Confidence": 95.72962951660156,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.08194300532341003,
+     "Height": 0.07227727025747299,
+     "Left": 0.7751893401145935,
+     "Top": 0.059660233557224274
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "3-Motor M3AA 200 MLA",
+   "Confidence": 90.6568374633789,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.36889180541038513,
+     "Height": 0.045570388436317444,
+     "Left": 0.20498952269554138,
+     "Top": 0.18189767003059387
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "No 3GV1010457781003",
+   "Confidence": 98.98358154296875,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.36994412541389465,
+     "Height": 0.05165025591850281,
+     "Left": 0.5598452687263489,
+     "Top": 0.26839178800582886
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "Ins.cl. F",
+   "Confidence": 89.71809387207031,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.1202719509601593,
+     "Height": 0.042058732360601425,
+     "Left": 0.584509551525116,
+     "Top": 0.3289169669151306
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "IP 55",
+   "Confidence": 98.56903839111328,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.11415733397006989,
+     "Height": 0.03851824626326561,
+     "Left": 0.7808499932289124,
+     "Top": 0.3236549198627472
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "V",
+   "Confidence": 73.904052734375,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.02455243282020092,
+     "Height": 0.03416130691766739,
+     "Left": 0.24718132615089417,
+     "Top": 0.3894246518611908
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "Hz",
+   "Confidence": 98.88392639160156,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.0420587956905365,
+     "Height": 0.036637693643569946,
+     "Left": 0.34411388635635376,
+     "Top": 0.3860589265823364
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "kw",
+   "Confidence": 76.04431915283203,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.049143269658088684,
+     "Height": 0.036253347992897034,
+     "Left": 0.4220083951950073,
+     "Top": 0.38402259349823
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "r/min",
+   "Confidence": 98.75458526611328,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07180944830179214,
+     "Height": 0.035045549273490906,
+     "Left": 0.506299614906311,
+     "Top": 0.3822644352912903
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "A",
+   "Confidence": 99.20280456542969,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.02607462741434574,
+     "Height": 0.034620292484760284,
+     "Left": 0.6287038326263428,
+     "Top": 0.3799518346786499
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "cos中 AN E/8",
+   "Confidence": 57.08964538574219,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.24068583548069,
+     "Height": 0.049073439091444016,
+     "Left": 0.6990625262260437,
+     "Top": 0.37104082107543945
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "690Y",
+   "Confidence": 55.411155700683594,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.09885884821414948,
+     "Height": 0.04074861854314804,
+     "Left": 0.2055436223745346,
+     "Top": 0.43635955452919006
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "50",
+   "Confidence": 99.7608413696289,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.038747161626815796,
+     "Height": 0.0346563421189785,
+     "Left": 0.34638911485671997,
+     "Top": 0.4370759129524231
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "30,0",
+   "Confidence": 92.70568084716797,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07047495990991592,
+     "Height": 0.040077950805425644,
+     "Left": 0.41000962257385254,
+     "Top": 0.4330615699291229
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "1480",
+   "Confidence": 99.80069732666016,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07277452200651169,
+     "Height": 0.037156034260988235,
+     "Left": 0.5069891810417175,
+     "Top": 0.43233832716941833
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "32,0",
+   "Confidence": 77.08068084716797,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.0742698386311531,
+     "Height": 0.040301550179719925,
+     "Left": 0.6085731983184814,
+     "Top": 0.4269019067287445
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "0.84",
+   "Confidence": 61.326332092285156,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06733142584562302,
+     "Height": 0.039343249052762985,
+     "Left": 0.7063937187194824,
+     "Top": 0.4247758984565735
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "400 Δ",
+   "Confidence": 67.60811614990234,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.09642502665519714,
+     "Height": 0.0371924452483654,
+     "Left": 0.2061072438955307,
+     "Top": 0.4900795519351959
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "50",
+   "Confidence": 67.11575317382812,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.0401126891374588,
+     "Height": 0.03709176555275917,
+     "Left": 0.3459049165248871,
+     "Top": 0.48635053634643555
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "30,0",
+   "Confidence": 97.92729949951172,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06605572998523712,
+     "Height": 0.040908586233854294,
+     "Left": 0.41094574332237244,
+     "Top": 0.4817430377006531
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "1480",
+   "Confidence": 99.80069732666016,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07330036908388138,
+     "Height": 0.03673349320888519,
+     "Left": 0.5072713494300842,
+     "Top": 0.48319658637046814
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "55,0",
+   "Confidence": 93.70216369628906,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06721808761358261,
+     "Height": 0.04011034592986107,
+     "Left": 0.6140937209129333,
+     "Top": 0.47723543643951416
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "0,84",
+   "Confidence": 99.20280456542969,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.0674971267580986,
+     "Height": 0.04091296344995499,
+     "Left": 0.707433819770813,
+     "Top": 0.4752231538295746
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "660 Y",
+   "Confidence": 89.98580169677734,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.09496191143989563,
+     "Height": 0.03829554468393326,
+     "Left": 0.20605836808681488,
+     "Top": 0.5386581420898438
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "50",
+   "Confidence": 99.28252410888672,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.03899950161576271,
+     "Height": 0.038300540298223495,
+     "Left": 0.346309095621109,
+     "Top": 0.5364412069320679
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "30,0",
+   "Confidence": 94.85810089111328,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.0670056939125061,
+     "Height": 0.03852582350373268,
+     "Left": 0.4115411043167114,
+     "Top": 0.5332943201065063
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "1478",
+   "Confidence": 99.68112182617188,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07262533158063889,
+     "Height": 0.03748074918985367,
+     "Left": 0.5082271695137024,
+     "Top": 0.5337865948677063
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "33,0",
+   "Confidence": 71.7394790649414,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06793735176324844,
+     "Height": 0.03890495374798775,
+     "Left": 0.6143649816513062,
+     "Top": 0.5295255184173584
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "0,85",
+   "Confidence": 93.26371002197266,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06930022686719894,
+     "Height": 0.04219997674226761,
+     "Left": 0.7087182998657227,
+     "Top": 0.5255931615829468
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "380",
+   "Confidence": 95.64891815185547,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06167900934815407,
+     "Height": 0.03770002722740173,
+     "Left": 0.20646806061267853,
+     "Top": 0.5893197655677795
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "50",
+   "Confidence": 96.13360595703125,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.03941156715154648,
+     "Height": 0.03711634874343872,
+     "Left": 0.3469191789627075,
+     "Top": 0.5862808227539062
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "30,0",
+   "Confidence": 95.65528869628906,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06731506437063217,
+     "Height": 0.03719059377908707,
+     "Left": 0.41201555728912354,
+     "Top": 0.584411084651947
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "1478",
+   "Confidence": 99.84056091308594,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07318351417779922,
+     "Height": 0.03649721294641495,
+     "Left": 0.5091053247451782,
+     "Top": 0.5840089917182922
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "57.0",
+   "Confidence": 89.43717956542969,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.0677998960018158,
+     "Height": 0.039216991513967514,
+     "Left": 0.61573725938797,
+     "Top": 0.5796411037445068
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "0,85",
+   "Confidence": 73.77232360839844,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.067799411714077,
+     "Height": 0.04187031462788582,
+     "Left": 0.7101666331291199,
+     "Top": 0.5760582089424133
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "415",
+   "Confidence": 98.54911041259766,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.05847293883562088,
+     "Height": 0.03874044120311737,
+     "Left": 0.20536386966705322,
+     "Top": 0.6396012902259827
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "50",
+   "Confidence": 99.60140228271484,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.039904773235321045,
+     "Height": 0.03859677538275719,
+     "Left": 0.3469151556491852,
+     "Top": 0.6361757516860962
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "30,0",
+   "Confidence": 86.64700317382812,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06808191537857056,
+     "Height": 0.039725299924612045,
+     "Left": 0.409695029258728,
+     "Top": 0.6336418390274048
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "1482",
+   "Confidence": 99.7608413696289,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07234745472669601,
+     "Height": 0.036462731659412384,
+     "Left": 0.510807991027832,
+     "Top": 0.6344329714775085
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "54,0",
+   "Confidence": 96.09375,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06947484612464905,
+     "Height": 0.0410814993083477,
+     "Left": 0.6163119077682495,
+     "Top": 0.6283053755760193
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "0,83",
+   "Confidence": 91.03157043457031,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06960876286029816,
+     "Height": 0.04149043187499046,
+     "Left": 0.7109613418579102,
+     "Top": 0.6269679665565491
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "440 a",
+   "Confidence": 74.08865356445312,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.0977812334895134,
+     "Height": 0.03797944262623787,
+     "Left": 0.2058134526014328,
+     "Top": 0.6896929144859314
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "60",
+   "Confidence": 95.80496215820312,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.04053301364183426,
+     "Height": 0.038431283086538315,
+     "Left": 0.34692615270614624,
+     "Top": 0.6869467496871948
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "38,0",
+   "Confidence": 62.81090545654297,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06720448285341263,
+     "Height": 0.03897634893655777,
+     "Left": 0.41308504343032837,
+     "Top": 0.6839727163314819
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "1771",
+   "Confidence": 99.00350952148438,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06787844747304916,
+     "Height": 0.03772202134132385,
+     "Left": 0.5131859183311462,
+     "Top": 0.6843935251235962
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "62,0",
+   "Confidence": 77.63871002197266,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06821602582931519,
+     "Height": 0.03936630114912987,
+     "Left": 0.6172736287117004,
+     "Top": 0.680682897567749
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "0,85",
+   "Confidence": 76.76180267333984,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06950350850820541,
+     "Height": 0.03959589824080467,
+     "Left": 0.712774932384491,
+     "Top": 0.6786195039749146
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "Prod.code 3GAA202031-ADG",
+   "Confidence": 96.95063018798828,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.44126802682876587,
+     "Height": 0.04554978013038635,
+     "Left": 0.20412267744541168,
+     "Top": 0.734741747379303
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "6312-2Z/C3",
+   "Confidence": 76.36319732666016,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.17852383852005005,
+     "Height": 0.043626826256513596,
+     "Left": 0.2036616951227188,
+     "Top": 0.8428847789764404
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "- 6210-2Z/C3",
+   "Confidence": 67.63422393798828,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.23401036858558655,
+     "Height": 0.04519536718726158,
+     "Left": 0.46878519654273987,
+     "Top": 0.838127076625824
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "218 kc",
+   "Confidence": 60.474830627441406,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.13866163790225983,
+     "Height": 0.03931849077343941,
+     "Left": 0.8122459053993225,
+     "Top": 0.8398911356925964
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "EC-60034-1",
+   "Confidence": 19.66796875,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.1303156018257141,
+     "Height": 0.037449855357408524,
+     "Left": 0.7074934840202332,
+     "Top": 0.9236631989479065
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "ABB",
+   "Confidence": 99.29049682617188,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.12222373485565186,
+     "Height": 0.07346763461828232,
+     "Left": 0.27072980999946594,
+     "Top": 0.07890946418046951
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "EFFI",
+   "Confidence": 49.65581130981445,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07806091010570526,
+     "Height": 0.03390337526798248,
+     "Left": 0.6759686470031738,
+     "Top": 0.08303261548280716
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "CE",
+   "Confidence": 95.72962951660156,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.08194300532341003,
+     "Height": 0.07227727025747299,
+     "Left": 0.7751893401145935,
+     "Top": 0.059660233557224274
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "3-Motor",
+   "Confidence": 90.63615417480469,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.12331312149763107,
+     "Height": 0.039780400693416595,
+     "Left": 0.20499175786972046,
+     "Top": 0.18768765032291412
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "M3AA",
+   "Confidence": 75.00697326660156,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.08752190321683884,
+     "Height": 0.03648177161812782,
+     "Left": 0.35187309980392456,
+     "Top": 0.1864136904478073
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "200",
+   "Confidence": 98.92996215820312,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.05661652237176895,
+     "Height": 0.03591546043753624,
+     "Left": 0.4444037675857544,
+     "Top": 0.18477798998355865
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "MLA",
+   "Confidence": 98.05424499511719,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.0668187364935875,
+     "Height": 0.036300212144851685,
+     "Left": 0.5069970488548279,
+     "Top": 0.18189767003059387
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "No",
+   "Confidence": 99.28252410888672,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.0434357114136219,
+     "Height": 0.037369921803474426,
+     "Left": 0.5599470734596252,
+     "Top": 0.2795763909816742
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "3GV1010457781003",
+   "Confidence": 98.68463134765625,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.3031260073184967,
+     "Height": 0.05038679018616676,
+     "Left": 0.6266634464263916,
+     "Top": 0.26839178800582886
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "Ins.cl.",
+   "Confidence": 81.81501007080078,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.08006227761507034,
+     "Height": 0.0382864736020565,
+     "Left": 0.5845310688018799,
+     "Top": 0.3306193947792053
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "F",
+   "Confidence": 97.62117004394531,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.023648696020245552,
+     "Height": 0.040331851691007614,
+     "Left": 0.6811328530311584,
+     "Top": 0.3289169669151306
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "IP",
+   "Confidence": 97.46672058105469,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.03129425644874573,
+     "Height": 0.03372632712125778,
+     "Left": 0.7809032797813416,
+     "Top": 0.32687100768089294
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "55",
+   "Confidence": 99.67135620117188,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.04171579331159592,
+     "Height": 0.037216074764728546,
+     "Left": 0.8532915115356445,
+     "Top": 0.3236549198627472
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "V",
+   "Confidence": 73.904052734375,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.02455243282020092,
+     "Height": 0.03416130691766739,
+     "Left": 0.24718132615089417,
+     "Top": 0.3894246518611908
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "Hz",
+   "Confidence": 98.88392639160156,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.0420587956905365,
+     "Height": 0.036637693643569946,
+     "Left": 0.34411388635635376,
+     "Top": 0.3860589265823364
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "kw",
+   "Confidence": 76.04431915283203,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.049143269658088684,
+     "Height": 0.036253347992897034,
+     "Left": 0.4220083951950073,
+     "Top": 0.38402259349823
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "r/min",
+   "Confidence": 98.75458526611328,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07180944830179214,
+     "Height": 0.035045549273490906,
+     "Left": 0.506299614906311,
+     "Top": 0.3822644352912903
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "A",
+   "Confidence": 99.20280456542969,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.02607462741434574,
+     "Height": 0.034620292484760284,
+     "Left": 0.6287038326263428,
+     "Top": 0.3799518346786499
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "cos中",
+   "Confidence": 33.54751205444336,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.08087825030088425,
+     "Height": 0.03930770233273506,
+     "Left": 0.6991194486618042,
+     "Top": 0.37590086460113525
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "AN",
+   "Confidence": 73.9150161743164,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07241663336753845,
+     "Height": 0.04394220933318138,
+     "Left": 0.7887845039367676,
+     "Top": 0.3746614158153534
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "E/8",
+   "Confidence": 63.80640411376953,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07278978079557419,
+     "Height": 0.04461352527141571,
+     "Left": 0.8668944835662842,
+     "Top": 0.37104082107543945
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "690Y",
+   "Confidence": 55.411155700683594,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.09885884821414948,
+     "Height": 0.04074861854314804,
+     "Left": 0.2055436223745346,
+     "Top": 0.43635955452919006
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "50",
+   "Confidence": 99.7608413696289,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.038747161626815796,
+     "Height": 0.0346563421189785,
+     "Left": 0.34638911485671997,
+     "Top": 0.4370759129524231
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "30,0",
+   "Confidence": 92.70568084716797,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07047495990991592,
+     "Height": 0.040077950805425644,
+     "Left": 0.41000962257385254,
+     "Top": 0.4330615699291229
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "1480",
+   "Confidence": 99.80069732666016,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07277452200651169,
+     "Height": 0.037156034260988235,
+     "Left": 0.5069891810417175,
+     "Top": 0.43233832716941833
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "32,0",
+   "Confidence": 77.08068084716797,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.0742698386311531,
+     "Height": 0.040301550179719925,
+     "Left": 0.6085731983184814,
+     "Top": 0.4269019067287445
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "0.84",
+   "Confidence": 61.326332092285156,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06733142584562302,
+     "Height": 0.039343249052762985,
+     "Left": 0.7063937187194824,
+     "Top": 0.4247758984565735
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "400",
+   "Confidence": 98.75577545166016,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.057514481246471405,
+     "Height": 0.036474719643592834,
+     "Left": 0.20610776543617249,
+     "Top": 0.4907972812652588
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "Δ",
+   "Confidence": 36.4604606628418,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.026061203330755234,
+     "Height": 0.034259770065546036,
+     "Left": 0.2764538824558258,
+     "Top": 0.4900795519351959
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "50",
+   "Confidence": 67.11575317382812,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.0401126891374588,
+     "Height": 0.03709176555275917,
+     "Left": 0.3459049165248871,
+     "Top": 0.48635053634643555
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "30,0",
+   "Confidence": 97.92729949951172,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06605572998523712,
+     "Height": 0.040908586233854294,
+     "Left": 0.41094574332237244,
+     "Top": 0.4817430377006531
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "1480",
+   "Confidence": 99.80069732666016,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07330036908388138,
+     "Height": 0.03673349320888519,
+     "Left": 0.5072713494300842,
+     "Top": 0.48319658637046814
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "55,0",
+   "Confidence": 93.70216369628906,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06721808761358261,
+     "Height": 0.04011034592986107,
+     "Left": 0.6140937209129333,
+     "Top": 0.47723543643951416
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "0,84",
+   "Confidence": 99.20280456542969,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.0674971267580986,
+     "Height": 0.04091296344995499,
+     "Left": 0.707433819770813,
+     "Top": 0.4752231538295746
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "660",
+   "Confidence": 91.25558471679688,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.057026397436857224,
+     "Height": 0.036170314997434616,
+     "Left": 0.20606553554534912,
+     "Top": 0.5407834053039551
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "Y",
+   "Confidence": 88.71601867675781,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.024488013237714767,
+     "Height": 0.035549648106098175,
+     "Left": 0.27651628851890564,
+     "Top": 0.5386581420898438
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "50",
+   "Confidence": 99.28252410888672,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.03899950161576271,
+     "Height": 0.038300540298223495,
+     "Left": 0.346309095621109,
+     "Top": 0.5364412069320679
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "30,0",
+   "Confidence": 94.85810089111328,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.0670056939125061,
+     "Height": 0.03852582350373268,
+     "Left": 0.4115411043167114,
+     "Top": 0.5332943201065063
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "1478",
+   "Confidence": 99.68112182617188,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07262533158063889,
+     "Height": 0.03748074918985367,
+     "Left": 0.5082271695137024,
+     "Top": 0.5337865948677063
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "33,0",
+   "Confidence": 71.7394790649414,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06793735176324844,
+     "Height": 0.03890495374798775,
+     "Left": 0.6143649816513062,
+     "Top": 0.5295255184173584
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "0,85",
+   "Confidence": 93.26371002197266,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06930022686719894,
+     "Height": 0.04219997674226761,
+     "Left": 0.7087182998657227,
+     "Top": 0.5255931615829468
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "380",
+   "Confidence": 95.64891815185547,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06167900934815407,
+     "Height": 0.03770002722740173,
+     "Left": 0.20646806061267853,
+     "Top": 0.5893197655677795
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "50",
+   "Confidence": 96.13360595703125,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.03941156715154648,
+     "Height": 0.03711634874343872,
+     "Left": 0.3469191789627075,
+     "Top": 0.5862808227539062
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "30,0",
+   "Confidence": 95.65528869628906,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06731506437063217,
+     "Height": 0.03719059377908707,
+     "Left": 0.41201555728912354,
+     "Top": 0.584411084651947
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "1478",
+   "Confidence": 99.84056091308594,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07318351417779922,
+     "Height": 0.03649721294641495,
+     "Left": 0.5091053247451782,
+     "Top": 0.5840089917182922
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "57.0",
+   "Confidence": 89.43717956542969,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.0677998960018158,
+     "Height": 0.039216991513967514,
+     "Left": 0.61573725938797,
+     "Top": 0.5796411037445068
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "0,85",
+   "Confidence": 73.77232360839844,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.067799411714077,
+     "Height": 0.04187031462788582,
+     "Left": 0.7101666331291199,
+     "Top": 0.5760582089424133
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "415",
+   "Confidence": 98.54911041259766,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.05847293883562088,
+     "Height": 0.03874044120311737,
+     "Left": 0.20536386966705322,
+     "Top": 0.6396012902259827
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "50",
+   "Confidence": 99.60140228271484,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.039904773235321045,
+     "Height": 0.03859677538275719,
+     "Left": 0.3469151556491852,
+     "Top": 0.6361757516860962
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "30,0",
+   "Confidence": 86.64700317382812,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06808191537857056,
+     "Height": 0.039725299924612045,
+     "Left": 0.409695029258728,
+     "Top": 0.6336418390274048
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "1482",
+   "Confidence": 99.7608413696289,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07234745472669601,
+     "Height": 0.036462731659412384,
+     "Left": 0.510807991027832,
+     "Top": 0.6344329714775085
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "54,0",
+   "Confidence": 96.09375,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06947484612464905,
+     "Height": 0.0410814993083477,
+     "Left": 0.6163119077682495,
+     "Top": 0.6283053755760193
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "0,83",
+   "Confidence": 91.03157043457031,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06960876286029816,
+     "Height": 0.04149043187499046,
+     "Left": 0.7109613418579102,
+     "Top": 0.6269679665565491
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "440",
+   "Confidence": 98.87655639648438,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.056885600090026855,
+     "Height": 0.03625153750181198,
+     "Left": 0.20581912994384766,
+     "Top": 0.6914207935333252
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "a",
+   "Confidence": 49.300758361816406,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.027097487822175026,
+     "Height": 0.036513593047857285,
+     "Left": 0.27649080753326416,
+     "Top": 0.6896929144859314
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "60",
+   "Confidence": 95.80496215820312,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.04053301364183426,
+     "Height": 0.038431283086538315,
+     "Left": 0.34692615270614624,
+     "Top": 0.6869467496871948
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "38,0",
+   "Confidence": 62.81090545654297,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06720448285341263,
+     "Height": 0.03897634893655777,
+     "Left": 0.41308504343032837,
+     "Top": 0.6839727163314819
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "1771",
+   "Confidence": 99.00350952148438,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06787844747304916,
+     "Height": 0.03772202134132385,
+     "Left": 0.5131859183311462,
+     "Top": 0.6843935251235962
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "62,0",
+   "Confidence": 77.63871002197266,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06821602582931519,
+     "Height": 0.03936630114912987,
+     "Left": 0.6172736287117004,
+     "Top": 0.680682897567749
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "0,85",
+   "Confidence": 76.76180267333984,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06950350850820541,
+     "Height": 0.03959589824080467,
+     "Left": 0.712774932384491,
+     "Top": 0.6786195039749146
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "Prod.code",
+   "Confidence": 94.17789459228516,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.14884425699710846,
+     "Height": 0.039772264659404755,
+     "Left": 0.20413461327552795,
+     "Top": 0.7405192852020264
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "3GAA202031-ADG",
+   "Confidence": 99.72337341308594,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.27917879819869995,
+     "Height": 0.042890433222055435,
+     "Left": 0.3661847710609436,
+     "Top": 0.734741747379303
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "6312-2Z/C3",
+   "Confidence": 76.36319732666016,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.17852383852005005,
+     "Height": 0.043626826256513596,
+     "Left": 0.2036616951227188,
+     "Top": 0.8428847789764404
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "-",
+   "Confidence": 47.22636413574219,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.05235001817345619,
+     "Height": 0.043663084506988525,
+     "Left": 0.46878519654273987,
+     "Top": 0.8396593332290649
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "6210-2Z/C3",
+   "Confidence": 88.0420913696289,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.1805332899093628,
+     "Height": 0.0414326973259449,
+     "Left": 0.522221565246582,
+     "Top": 0.8400058150291443
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "218",
+   "Confidence": 98.3958511352539,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06225895881652832,
+     "Height": 0.03827662393450737,
+     "Left": 0.8122459053993225,
+     "Top": 0.84052973985672
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "kc",
+   "Confidence": 22.553810119628906,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.04172135889530182,
+     "Height": 0.03754642233252525,
+     "Left": 0.9091861844062805,
+     "Top": 0.8409241437911987
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "EC-60034-1",
+   "Confidence": 19.66796875,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.1303156018257141,
+     "Height": 0.037449855357408524,
+     "Left": 0.7074934840202332,
+     "Top": 0.9236631989479065
+    }
+   }
+  }
+ ],
+ "latency_ms": 1361
+}

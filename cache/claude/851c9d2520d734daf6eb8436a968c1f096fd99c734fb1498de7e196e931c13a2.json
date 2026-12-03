@@ -1,0 +1,89 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "model",
+    "value": "T-DA160LA",
+    "unit": null,
+    "raw_text": "TYP T-DA160LA",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "15",
+    "unit": "kW",
+    "raw_text": "kW 15",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1460",
+    "unit": "r/min",
+    "raw_text": "r/min 1460",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "380-415",
+    "unit": "V",
+    "raw_text": "V 380-415 Δ / 660-720 Y",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "29.63-27.13/17.06-15.64",
+    "unit": "A",
+    "raw_text": "A 29.63-27.13/17.06-15.64",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50 Hz",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.87",
+    "unit": null,
+    "raw_text": "COSΦ 0.87",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "ip_rating",
+    "value": "IP 55",
+    "unit": null,
+    "raw_text": "IP 55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": null,
+    "raw_text": "3-MOT",
+    "vision_confidence": "medium"
+   }
+  ],
+  "unclear_fields": [
+   "serial_no",
+   "rated_power_kw: second rating 18 kW at 1750 r/min and 60 Hz is not recorded"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2321,
+  "output_tokens": 1426
+ },
+ "latency_ms": 7033
+}

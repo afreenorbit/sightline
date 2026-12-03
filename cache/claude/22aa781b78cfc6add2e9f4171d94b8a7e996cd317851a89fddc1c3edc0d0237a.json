@@ -1,0 +1,81 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "model",
+    "value": "DI0034PCI",
+    "unit": null,
+    "raw_text": "MODEL NO. DI0034PCI",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "230/460",
+    "unit": "V",
+    "raw_text": "VOLTS 230/460",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "7.8/3.9",
+    "unit": "A",
+    "raw_text": "AMP. 7.8/3.9",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "3",
+    "unit": "HP",
+    "raw_text": "HP 3",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": "PH",
+    "raw_text": "3-PHASE",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "60",
+    "unit": "Hz",
+    "raw_text": "Hz 60",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1760",
+    "unit": "RPM",
+    "raw_text": "F/L RPM 1760",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "ip_rating",
+    "value": "IP65",
+    "unit": null,
+    "raw_text": "TEFC (IP65)",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cooling",
+    "value": "TEFC",
+    "unit": null,
+    "raw_text": "ENCL. TEFC (IP65)",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [
+   "model"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2694,
+  "output_tokens": 512
+ },
+ "latency_ms": 2860
+}

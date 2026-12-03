@@ -1,0 +1,89 @@
+{
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "North American Electric, Inc.",
+    "unit": null,
+    "raw_text": "North American Electric, Inc.",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "PE587UZ-400-4C",
+    "unit": null,
+    "raw_text": "PE587UZ-400-4C",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": null,
+    "raw_text": "3",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "460",
+    "unit": "V",
+    "raw_text": "460",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "434.9",
+    "unit": "A",
+    "raw_text": "434.9",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "60",
+    "unit": "Hz",
+    "raw_text": "60 HERTZ DATA",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1789",
+    "unit": "RPM",
+    "raw_text": "1789",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.887",
+    "unit": null,
+    "raw_text": "NOM. P.F. 0.887",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "ip_rating",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   }
+  ],
+  "unclear_fields": [
+   "rated_power_kw",
+   "ip_rating"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2701,
+  "output_tokens": 532
+ },
+ "latency_ms": 3788
+}

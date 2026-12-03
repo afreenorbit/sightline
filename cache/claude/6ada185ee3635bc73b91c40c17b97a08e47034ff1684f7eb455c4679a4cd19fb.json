@@ -1,0 +1,113 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "SIEMENS",
+    "unit": null,
+    "raw_text": "SIEMENS",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "2148",
+    "unit": null,
+    "raw_text": "SL.NO 2148",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": null,
+    "unit": null,
+    "raw_text": "30 / 40 HP",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "52",
+    "unit": "A",
+    "raw_text": "AMP 52",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "415",
+    "unit": "V",
+    "raw_text": "VOLT 415 Δ",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": null,
+    "raw_text": "PH 3",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "Hz 50",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.82",
+    "unit": null,
+    "raw_text": "PF 0.82",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1500",
+    "unit": "RPM",
+    "raw_text": "RPM 1500",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cooling",
+    "value": "IC411",
+    "unit": null,
+    "raw_text": "COOLING IC411",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "ip_rating",
+    "value": "55",
+    "unit": null,
+    "raw_text": "IP 55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "year_of_mfg",
+    "value": "2019",
+    "unit": null,
+    "raw_text": "DATE 2019",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "1LA02864SE41",
+    "unit": null,
+    "raw_text": "ORD. NO. 1LA02864SE41",
+    "vision_confidence": "low"
+   }
+  ],
+  "unclear_fields": [
+   "rated_power_kw",
+   "power_factor",
+   "is_standard",
+   "model",
+   "serial_no"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2731,
+  "output_tokens": 1539
+ },
+ "latency_ms": 7427
+}

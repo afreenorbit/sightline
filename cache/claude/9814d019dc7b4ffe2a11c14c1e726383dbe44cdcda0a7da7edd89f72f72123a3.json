@@ -1,0 +1,95 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "WEG",
+    "unit": null,
+    "raw_text": "WEG",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "W22 Premium",
+    "unit": null,
+    "raw_text": "W22 Premium",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "0000000000",
+    "unit": null,
+    "raw_text": "0000000000",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "ip_rating",
+    "value": "IP55",
+    "unit": null,
+    "raw_text": "IP55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": null,
+    "raw_text": "3~",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "7.5 / 8.5",
+    "unit": "kW",
+    "raw_text": "7.5 (50 Hz) / 8.5 (60 Hz) kW",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "380/660, 400/690, 415/-, 440/-, 460/-",
+    "unit": "V",
+    "raw_text": "380/660, 400/690, 415/-, 440/-, 460/- V",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50 / 60",
+    "unit": "Hz",
+    "raw_text": "50 / 60 Hz",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "14.4/8.29, 13.9/8.06, 13.5/-, 13.9/-, 13.5/-",
+    "unit": "A",
+    "raw_text": "14.4/8.29, 13.9/8.06, 13.5/-, 13.9/-, 13.5/- A",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.87, 0.85, 0.84, 0.87, 0.86",
+    "unit": null,
+    "raw_text": "0.87, 0.85, 0.84, 0.87, 0.86",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1460, 1465, 1470, 1760, 1765",
+    "unit": "min-1",
+    "raw_text": "1460, 1465, 1470, 1760, 1765 min⁻¹",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [
+   "serial_no"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2712,
+  "output_tokens": 1438
+ },
+ "latency_ms": 6399
+}

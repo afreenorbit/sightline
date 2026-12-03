@@ -1,0 +1,65 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "rccb",
+  "fields": [
+   {
+    "name": "make",
+    "value": "ABB",
+    "unit": null,
+    "raw_text": "ABB",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "F204 AC-40/0.03",
+    "unit": null,
+    "raw_text": "F204 AC-40/0.03",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "40",
+    "unit": "A",
+    "raw_text": "40A",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "poles",
+    "value": "4P",
+    "unit": null,
+    "raw_text": "4P",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "residual_current_ma",
+    "value": "30",
+    "unit": "mA",
+    "raw_text": "IΔn 30mA",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "230/400",
+    "unit": "V",
+    "raw_text": "230/400V~",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "is_standard",
+    "value": "IS 12640-1",
+    "unit": null,
+    "raw_text": "IS 12640-1",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 3530,
+  "output_tokens": 374
+ },
+ "latency_ms": 2189
+}

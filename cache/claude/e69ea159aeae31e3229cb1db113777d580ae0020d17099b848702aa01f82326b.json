@@ -1,0 +1,57 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "TMEIC",
+    "unit": null,
+    "raw_text": "TMEIC",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": null,
+    "unit": null,
+    "raw_text": "TMEIC model text partly unreadable",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": null,
+    "unit": "V",
+    "raw_text": "415V/ 3 PHASE",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "frequency_hz",
+    "value": null,
+    "unit": "Hz",
+    "raw_text": "50Hz",
+    "vision_confidence": "low"
+   }
+  ],
+  "unclear_fields": [
+   "model",
+   "rated_voltage_v",
+   "frequency_hz",
+   "rated_power_kw",
+   "rated_current_a",
+   "serial_no",
+   "speed_rpm",
+   "power_factor",
+   "ip_rating",
+   "cooling",
+   "is_standard",
+   "year_of_mfg"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2338,
+  "output_tokens": 310
+ },
+ "latency_ms": 2083
+}

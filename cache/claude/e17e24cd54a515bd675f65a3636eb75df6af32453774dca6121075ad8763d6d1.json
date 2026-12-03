@@ -1,0 +1,72 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "chiller",
+  "fields": [
+   {
+    "name": "make",
+    "value": "Carrier",
+    "unit": null,
+    "raw_text": "Carrier",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "30XW-352",
+    "unit": null,
+    "raw_text": "30XW-352",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "CAR-30XW-2609-0413",
+    "unit": null,
+    "raw_text": "CAR-30XW-2609-0413",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "415",
+    "unit": "V",
+    "raw_text": "415 V",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3 PH",
+    "unit": null,
+    "raw_text": "3 PH",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50 Hz",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cooling_capacity_tr",
+    "value": "100",
+    "unit": "TR",
+    "raw_text": "100 TR",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "refrigerant",
+    "value": "R-134a",
+    "unit": null,
+    "raw_text": "R-134a",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 3262,
+  "output_tokens": 427
+ },
+ "latency_ms": 2226
+}

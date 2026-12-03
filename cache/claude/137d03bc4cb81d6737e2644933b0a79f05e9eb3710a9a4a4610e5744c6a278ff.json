@@ -1,0 +1,65 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "PANYCOM",
+    "unit": null,
+    "raw_text": "PANYCOM",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "1 PHASE",
+    "unit": null,
+    "raw_text": "1 PHASE",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "240",
+    "unit": "VOLT",
+    "raw_text": "240 VOLT",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "poles",
+    "value": "2",
+    "unit": "POLE",
+    "raw_text": "2-POLE",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50 Hz",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cooling",
+    "value": "TEFC",
+    "unit": null,
+    "raw_text": "TEFC",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "2800",
+    "unit": "RPM",
+    "raw_text": "SPEED: 2800 RPM.",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2444,
+  "output_tokens": 762
+ },
+ "latency_ms": 4329
+}

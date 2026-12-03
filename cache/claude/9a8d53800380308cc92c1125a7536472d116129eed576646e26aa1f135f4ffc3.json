@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "mccb",
+  "fields": [
+   {
+    "name": "make",
+    "value": "Schneider Electric",
+    "unit": null,
+    "raw_text": "Schneider Electric",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": null,
+    "unit": null,
+    "raw_text": "CVS100F TM100D 3P",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "100",
+    "unit": "A",
+    "raw_text": "In 100 A",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "breaking_capacity_ka",
+    "value": "36",
+    "unit": "kA",
+    "raw_text": "36 kA @ 415V",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   },
+   {
+    "name": "frequency_hz",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   },
+   {
+    "name": "poles",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   }
+  ],
+  "unclear_fields": [
+   "model",
+   "rated_voltage_v",
+   "frequency_hz",
+   "poles"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 3742,
+  "output_tokens": 385
+ },
+ "latency_ms": 3274
+}

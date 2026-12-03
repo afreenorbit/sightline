@@ -1,0 +1,65 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "mccb",
+  "fields": [
+   {
+    "name": "make",
+    "value": "Schneider Electric",
+    "unit": null,
+    "raw_text": "Schneider Electric",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "CVS100F TM100D 3P",
+    "unit": null,
+    "raw_text": "CVS100F TM100D 3P",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "415",
+    "unit": "V",
+    "raw_text": "415 V",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "100",
+    "unit": "A",
+    "raw_text": "In 100 A",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50 Hz",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "breaking_capacity_ka",
+    "value": "36",
+    "unit": "kA",
+    "raw_text": "36 kA @ 415V",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "poles",
+    "value": "3P",
+    "unit": null,
+    "raw_text": "3P",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 3240,
+  "output_tokens": 383
+ },
+ "latency_ms": 1946
+}

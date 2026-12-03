@@ -1,0 +1,67 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "North American Electric, Inc.",
+    "unit": null,
+    "raw_text": "North American Electric, Inc.",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "PE587UZ-400-4C",
+    "unit": null,
+    "raw_text": "CAT NO: PE587UZ-400-4C",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": null,
+    "raw_text": "PHASE 3",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "460 / 380",
+    "unit": "V",
+    "raw_text": "VOLTS 460 / VOLTS 380",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "434.9 / 526.5",
+    "unit": "A",
+    "raw_text": "F.L. AMPS 434.9 / F.L. AMPS 526.5",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1789 / 990",
+    "unit": "RPM",
+    "raw_text": "RPM 1789 / RPM 990",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.887",
+    "unit": null,
+    "raw_text": "NOM. P.F. 0.887",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [
+   "serial_no"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2701,
+  "output_tokens": 994
+ },
+ "latency_ms": 5301
+}

@@ -1,0 +1,121 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "SIEMENS",
+    "unit": null,
+    "raw_text": "SIEMENS",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "1LA02864SE41",
+    "unit": null,
+    "raw_text": "1LA02864SE41",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "is_standard",
+    "value": "IEC 60034-1 IS:REF 325",
+    "unit": null,
+    "raw_text": "IEC 60034- 1 IS:REF 325",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "serial_no",
+    "value": "2148",
+    "unit": null,
+    "raw_text": "SL.NO 2148",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "year_of_mfg",
+    "value": "2019",
+    "unit": null,
+    "raw_text": "2019",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "30 / 40",
+    "unit": "Kw / HP",
+    "raw_text": "30 / 40",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "415",
+    "unit": "V",
+    "raw_text": "VOLT 415 △",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "52",
+    "unit": "AMP",
+    "raw_text": "52",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": "PH",
+    "raw_text": "3",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "Hz 50",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1500",
+    "unit": "RPM",
+    "raw_text": "1500",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.82",
+    "unit": null,
+    "raw_text": "P.F 0.82",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "ip_rating",
+    "value": "55",
+    "unit": null,
+    "raw_text": "IP 55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cooling",
+    "value": "IC611",
+    "unit": null,
+    "raw_text": "IC611",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "poles",
+    "value": "4",
+    "unit": null,
+    "raw_text": "POLE 4",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2644,
+  "output_tokens": 766
+ },
+ "latency_ms": 3074
+}

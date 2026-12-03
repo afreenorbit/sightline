@@ -1,0 +1,79 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "rccb",
+  "fields": [
+   {
+    "name": "make",
+    "value": "Havells",
+    "unit": null,
+    "raw_text": "Havells",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "DHRCCFDF040030",
+    "unit": null,
+    "raw_text": "DHRCCFDF040030",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "40",
+    "unit": "A",
+    "raw_text": "40A",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "poles",
+    "value": "4P",
+    "unit": null,
+    "raw_text": "4P",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "residual_current_ma",
+    "value": "30",
+    "unit": "mA",
+    "raw_text": "IΔn 30mA",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "240/415",
+    "unit": "V",
+    "raw_text": "240/415V",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "is_standard",
+    "value": "IS 12640-1",
+    "unit": null,
+    "raw_text": "IS 12640-1",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "isi_mark_present",
+    "value": "yes",
+    "unit": null,
+    "raw_text": "ISI",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cml_number",
+    "value": "9100020419",
+    "unit": null,
+    "raw_text": "CM/L-9100020419",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 3544,
+  "output_tokens": 468
+ },
+ "latency_ms": 2222
+}

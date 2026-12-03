@@ -1,0 +1,95 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "GRUNDFOS",
+    "unit": null,
+    "raw_text": "GRUNDFOS",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "MG 90SA2-24FF165-C2",
+    "unit": null,
+    "raw_text": "3~MOT MG 90SA2-24FF165-C2",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "85807906",
+    "unit": null,
+    "raw_text": "No85807906",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "1,50",
+    "unit": "kW",
+    "raw_text": "P2 1,50 kW",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "220-240D/380-415Y",
+    "unit": "V",
+    "raw_text": "U 220-240D/380-415Y",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "5.90/3.40",
+    "unit": "A",
+    "raw_text": "1/1 5.90/3.40 A",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "2860-2890",
+    "unit": "min-1",
+    "raw_text": "n 2860-2890 min-1",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.85-0.79",
+    "unit": null,
+    "raw_text": "cosφ 0.85-0.79",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50 Hz",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "ip_rating",
+    "value": "55",
+    "unit": null,
+    "raw_text": "IP 55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "year_of_mfg",
+    "value": null,
+    "unit": null,
+    "raw_text": "0346",
+    "vision_confidence": "low"
+   }
+  ],
+  "unclear_fields": [
+   "year_of_mfg"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2182,
+  "output_tokens": 646
+ },
+ "latency_ms": 2741
+}

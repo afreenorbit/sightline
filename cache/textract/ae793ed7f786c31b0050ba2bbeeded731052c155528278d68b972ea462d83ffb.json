@@ -1,0 +1,356 @@
+{
+ "blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "ABB",
+   "Confidence": 99.84056091308594,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07588887214660645,
+     "Height": 0.028924202546477318,
+     "Left": 0.47199109196662903,
+     "Top": 0.21350644528865814
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "F204 AC-400.03",
+   "Confidence": 69.30863189697266,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.16738423705101013,
+     "Height": 0.03050324134528637,
+     "Left": 0.4289981424808502,
+     "Top": 0.24992620944976807
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "40A",
+   "Confidence": 98.88931274414062,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07788124680519104,
+     "Height": 0.034242622554302216,
+     "Left": 0.44328558444976807,
+     "Top": 0.2950182855129242
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "4P",
+   "Confidence": 93.97142028808594,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.041849467903375626,
+     "Height": 0.02463817596435547,
+     "Left": 0.5818560719490051,
+     "Top": 0.2919868528842926
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "مد 30mA",
+   "Confidence": 60.9776611328125,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.1168249249458313,
+     "Height": 0.02724725939333439,
+     "Left": 0.45831063389778137,
+     "Top": 0.3481718599796295
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "100-400V-",
+   "Confidence": 32.806522369384766,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.11413560807704926,
+     "Height": 0.025088390335440636,
+     "Left": 0.4576745927333832,
+     "Top": 0.37869688868522644
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "-3%",
+   "Confidence": 20.929128646850586,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.03534480556845665,
+     "Height": 0.015188973397016525,
+     "Left": 0.497387558221817,
+     "Top": 0.40880709886550903
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "0-OFF",
+   "Confidence": 62.2943229675293,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.055828407406806946,
+     "Height": 0.018324868753552437,
+     "Left": 0.4884462058544159,
+     "Top": 0.5294872522354126
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "IS 12540-1",
+   "Confidence": 83.3311767578125,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.09533301740884781,
+     "Height": 0.021721160039305687,
+     "Left": 0.4699946939945221,
+     "Top": 0.5634195804595947
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "ISI",
+   "Confidence": 97.05297088623047,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.0399911068379879,
+     "Height": 0.029697127640247345,
+     "Left": 0.4984780251979828,
+     "Top": 0.6030920743942261
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "CF/L-9288887798",
+   "Confidence": 24.690689086914062,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.17637968063354492,
+     "Height": 0.028647715225815773,
+     "Left": 0.431270956993103,
+     "Top": 0.646636962890625
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "—",
+   "Confidence": 27.757492065429688,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.18889930844306946,
+     "Height": 0.02329110912978649,
+     "Left": 0.4260382056236267,
+     "Top": 0.7550896406173706
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "ABB",
+   "Confidence": 99.84056091308594,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07588887214660645,
+     "Height": 0.028924202546477318,
+     "Left": 0.47199109196662903,
+     "Top": 0.21350644528865814
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "F204",
+   "Confidence": 90.34419250488281,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.0482817143201828,
+     "Height": 0.01994996704161167,
+     "Left": 0.4290194809436798,
+     "Top": 0.2593955397605896
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "AC-400.03",
+   "Confidence": 48.27307891845703,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.11453678458929062,
+     "Height": 0.027402842417359352,
+     "Left": 0.48184558749198914,
+     "Top": 0.24992620944976807
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "40A",
+   "Confidence": 98.88931274414062,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07788124680519104,
+     "Height": 0.034242622554302216,
+     "Left": 0.44328558444976807,
+     "Top": 0.2950182855129242
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "4P",
+   "Confidence": 93.97142028808594,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.041849467903375626,
+     "Height": 0.02463817596435547,
+     "Left": 0.5818560719490051,
+     "Top": 0.2919868528842926
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "مد",
+   "Confidence": 23.123804092407227,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.03588517755270004,
+     "Height": 0.020236939191818237,
+     "Left": 0.4583398401737213,
+     "Top": 0.3551821708679199
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "30mA",
+   "Confidence": 98.83151245117188,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.0737466886639595,
+     "Height": 0.02428971230983734,
+     "Left": 0.5013754963874817,
+     "Top": 0.3481718599796295
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "100-400V-",
+   "Confidence": 32.806522369384766,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.11413560807704926,
+     "Height": 0.025088390335440636,
+     "Left": 0.4576745927333832,
+     "Top": 0.37869688868522644
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "-3%",
+   "Confidence": 20.929128646850586,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.03534480556845665,
+     "Height": 0.015188973397016525,
+     "Left": 0.497387558221817,
+     "Top": 0.40880709886550903
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "0-OFF",
+   "Confidence": 62.2943229675293,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.055828407406806946,
+     "Height": 0.018324868753552437,
+     "Left": 0.4884462058544159,
+     "Top": 0.5294872522354126
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "IS",
+   "Confidence": 86.42318725585938,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.021505972370505333,
+     "Height": 0.0165412500500679,
+     "Left": 0.47000646591186523,
+     "Top": 0.5683592557907104
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "12540-1",
+   "Confidence": 80.2391586303711,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07117106765508652,
+     "Height": 0.02038651891052723,
+     "Left": 0.4941566586494446,
+     "Top": 0.5634195804595947
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "ISI",
+   "Confidence": 97.05297088623047,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.0399911068379879,
+     "Height": 0.029697127640247345,
+     "Left": 0.4984780251979828,
+     "Top": 0.6030920743942261
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "CF/L-9288887798",
+   "Confidence": 24.690689086914062,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.17637968063354492,
+     "Height": 0.028647715225815773,
+     "Left": 0.431270956993103,
+     "Top": 0.646636962890625
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "—",
+   "Confidence": 27.757492065429688,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.18889930844306946,
+     "Height": 0.02329110912978649,
+     "Left": 0.4260382056236267,
+     "Top": 0.7550896406173706
+    }
+   }
+  }
+ ],
+ "latency_ms": 1631
+}

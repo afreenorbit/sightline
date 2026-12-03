@@ -1,0 +1,72 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "Grundfos",
+    "unit": null,
+    "raw_text": "Grundfos",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "CR 10-6",
+    "unit": null,
+    "raw_text": "CR 10-6",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "GF-96501002-P1",
+    "unit": null,
+    "raw_text": "GF-96501002-P1",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "3.0",
+    "unit": "kW",
+    "raw_text": "3.0 kW",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "380-415",
+    "unit": "V",
+    "raw_text": "380-415 V",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3~",
+    "unit": null,
+    "raw_text": "3~",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50 Hz",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "2900",
+    "unit": "min-1",
+    "raw_text": "2900 min-1",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 3769,
+  "output_tokens": 429
+ },
+ "latency_ms": 2144
+}

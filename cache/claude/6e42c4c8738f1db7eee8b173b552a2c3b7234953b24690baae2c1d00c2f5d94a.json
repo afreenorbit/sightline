@@ -1,0 +1,95 @@
+{
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "WEG",
+    "unit": null,
+    "raw_text": "WEG",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "W22 Premium",
+    "unit": null,
+    "raw_text": "W22 Premium",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": null,
+    "raw_text": "3",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "7.5",
+    "unit": "kW",
+    "raw_text": "7.5",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "415",
+    "unit": "V",
+    "raw_text": "415/ –",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "13.5",
+    "unit": "A",
+    "raw_text": "13.5/ –",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.84",
+    "unit": null,
+    "raw_text": "0.84",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1470",
+    "unit": "min⁻¹",
+    "raw_text": "1470",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "ip_rating",
+    "value": "IP55",
+    "unit": null,
+    "raw_text": "IP55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cooling",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   }
+  ],
+  "unclear_fields": [
+   "cooling"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2712,
+  "output_tokens": 542
+ },
+ "latency_ms": 3759
+}

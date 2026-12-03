@@ -1,0 +1,74 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "model",
+    "value": null,
+    "unit": null,
+    "raw_text": "12B4/6",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "serial_no",
+    "value": "18003765001001",
+    "unit": null,
+    "raw_text": "SN 18003765001001",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "ip_rating",
+    "value": "55",
+    "unit": null,
+    "raw_text": "IP 55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "400",
+    "unit": null,
+    "raw_text": "400",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "2.6",
+    "unit": "kW",
+    "raw_text": "2.6",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1440",
+    "unit": "rpm",
+    "raw_text": "1440",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "11.8",
+    "unit": "A",
+    "raw_text": "11,8",
+    "vision_confidence": "medium"
+   }
+  ],
+  "unclear_fields": [
+   "model"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2187,
+  "output_tokens": 1283
+ },
+ "latency_ms": 6763
+}

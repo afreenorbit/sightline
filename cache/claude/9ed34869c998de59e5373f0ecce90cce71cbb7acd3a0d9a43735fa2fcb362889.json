@@ -1,0 +1,96 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": null,
+    "unit": null,
+    "raw_text": "MADE IN CHINA",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "model",
+    "value": "FM 140156",
+    "unit": null,
+    "raw_text": "MODEL: FM 140156",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "FM 14015624040001",
+    "unit": null,
+    "raw_text": "Ser No.: FM 14015624040001",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "1",
+    "unit": "HP",
+    "raw_text": "HP:1",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "60",
+    "unit": "HZ",
+    "raw_text": "HZ: 60",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "115/230",
+    "unit": "V",
+    "raw_text": "VOLT-115/230V",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "1",
+    "unit": null,
+    "raw_text": "PH-1",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1725",
+    "unit": "RPM",
+    "raw_text": "RPM- 1725",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "13.6/6.8",
+    "unit": "A",
+    "raw_text": "FLA-13.6/6.8A",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cooling",
+    "value": "TEFC",
+    "unit": null,
+    "raw_text": "ENC-TEFC",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "is_standard",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   }
+  ],
+  "unclear_fields": [
+   "make",
+   "is_standard"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2691,
+  "output_tokens": 594
+ },
+ "latency_ms": 2835
+}

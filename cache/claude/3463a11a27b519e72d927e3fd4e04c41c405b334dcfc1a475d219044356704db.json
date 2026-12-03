@@ -1,0 +1,86 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "MALMBERGS",
+    "unit": null,
+    "raw_text": "MALMBERGS",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "MS 711-2",
+    "unit": null,
+    "raw_text": "FRAME MS 711-2",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "1212073091",
+    "unit": null,
+    "raw_text": "NO. 1212073091",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "0.37",
+    "unit": "kW",
+    "raw_text": "kW 0.37",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "2730",
+    "unit": "RPM",
+    "raw_text": "RPM 2730",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "Hz 50",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "230/400",
+    "unit": "V",
+    "raw_text": "V 230/400",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "1.67/0.97",
+    "unit": "A",
+    "raw_text": "A 1.67/0.97",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "ip_rating",
+    "value": "55",
+    "unit": null,
+    "raw_text": "IP 55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "THREE-PHASE",
+    "unit": null,
+    "raw_text": "THREE - PHASE INDUCTION MOTOR",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2365,
+  "output_tokens": 554
+ },
+ "latency_ms": 3254
+}

@@ -1,0 +1,88 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "other",
+  "fields": [
+   {
+    "name": "make",
+    "value": "DWM COPELAND",
+    "unit": null,
+    "raw_text": "DWM COPELAND",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "D8SJ1-6000-BWM/D",
+    "unit": null,
+    "raw_text": "MODEL D8SJ1-6000-BWM/D",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "03D 87250",
+    "unit": null,
+    "raw_text": "SERIAL NO 03D 87250",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "ip_rating",
+    "value": "54",
+    "unit": null,
+    "raw_text": "IP 54",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "year_of_mfg",
+    "value": "03 18",
+    "unit": null,
+    "raw_text": "DATE 03 18",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "phases",
+    "value": "~3",
+    "unit": null,
+    "raw_text": "~3",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "HZ",
+    "raw_text": "50 HZ",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1450",
+    "unit": "RPM",
+    "raw_text": "1450 RPM",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "380/420",
+    "unit": null,
+    "raw_text": "380/420 Δ/Δ",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "106,0",
+    "unit": "A",
+    "raw_text": "106,0 A",
+    "vision_confidence": "medium"
+   }
+  ],
+  "unclear_fields": [
+   "serial_no"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2566,
+  "output_tokens": 1304
+ },
+ "latency_ms": 5789
+}

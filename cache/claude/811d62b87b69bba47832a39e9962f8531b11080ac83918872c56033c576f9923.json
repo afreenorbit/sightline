@@ -1,0 +1,70 @@
+{
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "RELIANCE ELECTRIC",
+    "unit": null,
+    "raw_text": "RELIANCE ELECTRIC",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "model",
+    "value": "254T",
+    "unit": null,
+    "raw_text": "254T",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "460",
+    "unit": "VOLTS",
+    "raw_text": "VOLTS 460",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": null,
+    "raw_text": "PHASE 3",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "60",
+    "unit": "HZ",
+    "raw_text": "HZ 60",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "cooling",
+    "value": "TEFC",
+    "unit": null,
+    "raw_text": "TEFC",
+    "vision_confidence": "medium"
+   }
+  ],
+  "unclear_fields": [
+   "rated_power_kw",
+   "rated_current_a",
+   "speed_rpm",
+   "serial_no"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2379,
+  "output_tokens": 407
+ },
+ "latency_ms": 3524
+}

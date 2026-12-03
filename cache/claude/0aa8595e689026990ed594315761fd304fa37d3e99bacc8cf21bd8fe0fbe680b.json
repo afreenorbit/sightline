@@ -1,0 +1,65 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "SIEMENS",
+    "unit": null,
+    "raw_text": "SIEMENS",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "RGZESD",
+    "unit": null,
+    "raw_text": "RGZESD",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "34.9",
+    "unit": "AMPS",
+    "raw_text": "34.9",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "460",
+    "unit": "VOLTS",
+    "raw_text": "460",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "60",
+    "unit": "HERTZ",
+    "raw_text": "60",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3 PH",
+    "unit": null,
+    "raw_text": "3 PH",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1765",
+    "unit": "R.P.M.",
+    "raw_text": "1765",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2547,
+  "output_tokens": 785
+ },
+ "latency_ms": 3860
+}

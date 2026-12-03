@@ -1,0 +1,52 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "Hernando",
+    "unit": null,
+    "raw_text": "Hernando.MS38632",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "model",
+    "value": "NA365T-75-4",
+    "unit": null,
+    "raw_text": "CAT No: NA365T-75-4",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "ip_rating",
+    "value": "55",
+    "unit": null,
+    "raw_text": "IP 55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   }
+  ],
+  "unclear_fields": [
+   "serial_no",
+   "rated_power_kw",
+   "speed_rpm",
+   "frequency_hz",
+   "rated_voltage_v",
+   "power_factor",
+   "rated_current_a"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2474,
+  "output_tokens": 899
+ },
+ "latency_ms": 5144
+}

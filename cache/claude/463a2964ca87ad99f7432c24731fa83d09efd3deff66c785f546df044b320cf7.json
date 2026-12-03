@@ -1,0 +1,72 @@
+{
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "cable",
+  "fields": [
+   {
+    "name": "make",
+    "value": "Finolex",
+    "unit": null,
+    "raw_text": "Finolex",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "1.1",
+    "unit": "kV",
+    "raw_text": "1.1 kV",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cable_size_sqmm",
+    "value": "16",
+    "unit": "sq mm",
+    "raw_text": "16 sq mm",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cores",
+    "value": "4",
+    "unit": null,
+    "raw_text": "4",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "conductor_material",
+    "value": "COPPER",
+    "unit": null,
+    "raw_text": "COPPER",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "is_standard",
+    "value": "IS 694",
+    "unit": null,
+    "raw_text": "IS 694",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "isi_mark_present",
+    "value": "yes",
+    "unit": null,
+    "raw_text": "ISI",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cml_number",
+    "value": "CM/L-9100031188",
+    "unit": null,
+    "raw_text": "CM/L-9100031188",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 3311,
+  "output_tokens": 420
+ },
+ "latency_ms": 3470
+}

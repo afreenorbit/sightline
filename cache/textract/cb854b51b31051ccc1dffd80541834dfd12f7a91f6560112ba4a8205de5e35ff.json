@@ -1,0 +1,239 @@
+{
+ "blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "Siemens",
+   "Confidence": 98.20631408691406,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.3420369029045105,
+     "Height": 0.029112305492162704,
+     "Left": 0.3042856752872467,
+     "Top": 0.20334503054618835
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "C16",
+   "Confidence": 99.41266632080078,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.2224431037902832,
+     "Height": 0.03769661858677864,
+     "Left": 0.2909352779388428,
+     "Top": 0.2867266833782196
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "-0%",
+   "Confidence": 18.644472122192383,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.08181585371494293,
+     "Height": 0.013975203037261963,
+     "Left": 0.44684290885925293,
+     "Top": 0.40120163559913635
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "O-OFF",
+   "Confidence": 53.37671661376953,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.13849841058254242,
+     "Height": 0.018142519518733025,
+     "Left": 0.41903260350227356,
+     "Top": 0.5184276700019836
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "6000",
+   "Confidence": 96.84969329833984,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.15775230526924133,
+     "Height": 0.025531603023409843,
+     "Left": 0.41298621892929077,
+     "Top": 0.5565601587295532
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "ISIIEC 60898-1",
+   "Confidence": 27.728595733642578,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.33413568139076233,
+     "Height": 0.02989986725151539,
+     "Left": 0.3196144104003906,
+     "Top": 0.5972625017166138
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "ISI",
+   "Confidence": 99.04077911376953,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.1014915257692337,
+     "Height": 0.03180066496133804,
+     "Left": 0.443744957447052,
+     "Top": 0.6382302045822144
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "CN/L-9288004521",
+   "Confidence": 20.710948944091797,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.40271756052970886,
+     "Height": 0.035035036504268646,
+     "Left": 0.28761208057403564,
+     "Top": 0.6772658228874207
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "Signature:",
+   "Confidence": 34.298667907714844,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.10389988869428635,
+     "Height": 0.015270136296749115,
+     "Left": 0.6130599975585938,
+     "Top": 0.729106068611145
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "Siemens",
+   "Confidence": 98.20631408691406,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.3420369029045105,
+     "Height": 0.029112305492162704,
+     "Left": 0.3042856752872467,
+     "Top": 0.20334503054618835
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "C16",
+   "Confidence": 99.41266632080078,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.2224431037902832,
+     "Height": 0.03769661858677864,
+     "Left": 0.2909352779388428,
+     "Top": 0.2867266833782196
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "-0%",
+   "Confidence": 18.644472122192383,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.08181585371494293,
+     "Height": 0.013975203037261963,
+     "Left": 0.44684290885925293,
+     "Top": 0.40120163559913635
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "O-OFF",
+   "Confidence": 53.37671661376953,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.13849841058254242,
+     "Height": 0.018142519518733025,
+     "Left": 0.41903260350227356,
+     "Top": 0.5184276700019836
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "6000",
+   "Confidence": 96.84969329833984,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.15775230526924133,
+     "Height": 0.025531603023409843,
+     "Left": 0.41298621892929077,
+     "Top": 0.5565601587295532
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "ISIIEC 60898-1",
+   "Confidence": 27.728595733642578,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.33413568139076233,
+     "Height": 0.02989986725151539,
+     "Left": 0.3196144104003906,
+     "Top": 0.5972625017166138
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "ISI",
+   "Confidence": 99.04077911376953,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.1014915257692337,
+     "Height": 0.03180066496133804,
+     "Left": 0.443744957447052,
+     "Top": 0.6382302045822144
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "CN/L-9288004521",
+   "Confidence": 20.710948944091797,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.40271756052970886,
+     "Height": 0.035035036504268646,
+     "Left": 0.28761208057403564,
+     "Top": 0.6772658228874207
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "Signature:",
+   "Confidence": 34.298667907714844,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.10389988869428635,
+     "Height": 0.015270136296749115,
+     "Left": 0.6130599975585938,
+     "Top": 0.729106068611145
+    }
+   }
+  }
+ ],
+ "latency_ms": 1554
+}

@@ -1,0 +1,68 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "Grower SELECT",
+    "unit": null,
+    "raw_text": "Grower SELECT",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "T63KZDPA-1861",
+    "unit": null,
+    "raw_text": "MODEL T63KZDPA-1861",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "1",
+    "unit": "PH",
+    "raw_text": "PH 1",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1725",
+    "unit": "RPM",
+    "raw_text": "1725",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "10.8/5.4",
+    "unit": null,
+    "raw_text": "F.L.A. 10.8/5.4",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "115/208-230",
+    "unit": "V",
+    "raw_text": "115/208-230 VOLTS",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "60",
+    "unit": "Hz",
+    "raw_text": "60 HZ",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [
+   "horsepower (1 1/2 HP) has no matching schema field",
+   "service factor 1.5 and locked-rotor S.F.A. 16.0/8.0 have no matching schema field"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2451,
+  "output_tokens": 1214
+ },
+ "latency_ms": 5729
+}

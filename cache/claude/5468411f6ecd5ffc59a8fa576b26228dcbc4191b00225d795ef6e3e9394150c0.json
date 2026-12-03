@@ -1,0 +1,103 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "ABB",
+    "unit": null,
+    "raw_text": "ABB",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "M2BAX160MLC2",
+    "unit": null,
+    "raw_text": "M2BAX160MLC2",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "3G1J25370002459890",
+    "unit": null,
+    "raw_text": "3G1J25370002459890",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "is_standard",
+    "value": "IS 12615",
+    "unit": null,
+    "raw_text": "IS:12615",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cml_number",
+    "value": "9512389024",
+    "unit": null,
+    "raw_text": "CM/L-9512389024",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3 ~",
+    "unit": null,
+    "raw_text": "3 ~ Motor",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "415",
+    "unit": "V",
+    "raw_text": "415 D",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "2945",
+    "unit": "r/min",
+    "raw_text": "2945",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "18.5",
+    "unit": "kW",
+    "raw_text": "18.5",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "31.10",
+    "unit": "A",
+    "raw_text": "31.10",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.89",
+    "unit": null,
+    "raw_text": "0.89",
+    "vision_confidence": "medium"
+   }
+  ],
+  "unclear_fields": [
+   "efficiency_eff",
+   "duty_s1"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2505,
+  "output_tokens": 1437
+ },
+ "latency_ms": 6733
+}

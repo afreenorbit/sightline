@@ -1,0 +1,65 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "ac_unit",
+  "fields": [
+   {
+    "name": "make",
+    "value": "Daikin",
+    "unit": null,
+    "raw_text": "Daikin",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "RZF100CVM",
+    "unit": null,
+    "raw_text": "MODEL : RZF100CVM",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "DK-2610-77812",
+    "unit": null,
+    "raw_text": "SR. NO : DK-2610-77812",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "220-240",
+    "unit": "V",
+    "raw_text": "220-240 V",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "1 PH",
+    "unit": null,
+    "raw_text": "1 PH",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50 Hz",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "refrigerant",
+    "value": "R-32",
+    "unit": null,
+    "raw_text": "REFRIGERANT R-32",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 3097,
+  "output_tokens": 394
+ },
+ "latency_ms": 2086
+}

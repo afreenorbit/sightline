@@ -1,0 +1,72 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "ups",
+  "fields": [
+   {
+    "name": "make",
+    "value": "Eaton",
+    "unit": null,
+    "raw_text": "Eaton",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "93PS-20(20)",
+    "unit": null,
+    "raw_text": "93PS-20(20)",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "EA-PS-2610-0091",
+    "unit": null,
+    "raw_text": "EA-PS-2610-0091",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kva",
+    "value": "20",
+    "unit": "kVA",
+    "raw_text": "20 kVA",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "20",
+    "unit": "kW",
+    "raw_text": "20 kW",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "400",
+    "unit": "V",
+    "raw_text": "400 V",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3 PH",
+    "unit": null,
+    "raw_text": "3 PH",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50 Hz",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 3772,
+  "output_tokens": 427
+ },
+ "latency_ms": 2100
+}

@@ -1,0 +1,96 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "ibbons",
+    "unit": null,
+    "raw_text": "ibbons",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "model",
+    "value": "MY8024",
+    "unit": null,
+    "raw_text": "MY8024",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "0.75",
+    "unit": "kW",
+    "raw_text": "0.75 kW",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "230",
+    "unit": "V",
+    "raw_text": "230 V",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "5.21",
+    "unit": "A",
+    "raw_text": "5.21 A",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50 Hz",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1400",
+    "unit": "r/min",
+    "raw_text": "1400 r/min",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "1 Phase",
+    "unit": null,
+    "raw_text": "SINGLE PHASE",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "ip_rating",
+    "value": "55",
+    "unit": null,
+    "raw_text": "55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": null,
+    "unit": null,
+    "raw_text": "K6060129",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "isi_mark_present",
+    "value": "no",
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [
+   "serial_no",
+   "make"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2269,
+  "output_tokens": 556
+ },
+ "latency_ms": 2679
+}

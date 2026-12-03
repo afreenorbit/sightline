@@ -1,0 +1,35 @@
+{
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "TMEIC",
+    "unit": null,
+    "raw_text": "TMEIC",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [
+   "model",
+   "serial_no",
+   "rated_power_kw",
+   "rated_voltage_v",
+   "rated_current_a",
+   "frequency_hz",
+   "speed_rpm",
+   "phases",
+   "poles",
+   "ip_rating",
+   "year_of_mfg"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2338,
+  "output_tokens": 152
+ },
+ "latency_ms": 2407
+}

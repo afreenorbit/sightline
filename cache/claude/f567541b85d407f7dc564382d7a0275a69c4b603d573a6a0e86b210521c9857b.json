@@ -1,0 +1,123 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "CG Power and Industrial Solutions Ltd",
+    "unit": null,
+    "raw_text": "CG Power and Industrial Solutions Ltd",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "0.75KNE4FLG",
+    "unit": null,
+    "raw_text": "MACHINE NO : 0.75KNE4FLG",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "model",
+    "value": "XEGM27571",
+    "unit": null,
+    "raw_text": "REF: XEGM27571",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "is_standard",
+    "value": "IS 12615",
+    "unit": null,
+    "raw_text": "IS 12615",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cml_number",
+    "value": "7800028417",
+    "unit": null,
+    "raw_text": "CM/L-7800028417",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "isi_mark_present",
+    "value": "yes",
+    "unit": null,
+    "raw_text": "ISI",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3 PHASE",
+    "unit": null,
+    "raw_text": "3 PHASE INDUCTION MOTOR",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "0.75",
+    "unit": "kW",
+    "raw_text": "kW(HP): 0.75(1.00)",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1410",
+    "unit": "RPM",
+    "raw_text": "RPM : 1410",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.72",
+    "unit": null,
+    "raw_text": "PF: 0.72",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "415±10%",
+    "unit": "V",
+    "raw_text": "VOLT: 415±10%",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "1.82Y",
+    "unit": "A",
+    "raw_text": "AMP: 1.82Y",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50±5%",
+    "unit": "Hz",
+    "raw_text": "Hz: 50±5%",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "ip_rating",
+    "value": "IP55",
+    "unit": null,
+    "raw_text": "IP55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cooling",
+    "value": "IC411",
+    "unit": null,
+    "raw_text": "IC411",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [
+   "rated_current_a"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2559,
+  "output_tokens": 1556
+ },
+ "latency_ms": 6365
+}

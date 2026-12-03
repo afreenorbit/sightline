@@ -1,0 +1,99 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "italvibras g.silingardi",
+    "unit": null,
+    "raw_text": "italvibras g.silingardi",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "HVSI 3/100-502",
+    "unit": null,
+    "raw_text": "HVSI 3/100-502",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "serial_no",
+    "value": "151278896",
+    "unit": null,
+    "raw_text": "S. No. 151278896",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "230/400",
+    "unit": "V",
+    "raw_text": "230/400",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "0.6/0.35",
+    "unit": "A",
+    "raw_text": "0.6/0.35",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "3000",
+    "unit": "RPM",
+    "raw_text": "3000",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "0.18",
+    "unit": "kW",
+    "raw_text": "0.18",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.78",
+    "unit": null,
+    "raw_text": "COS 0.78",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "ip_rating",
+    "value": "IP66",
+    "unit": null,
+    "raw_text": "IP661K08",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": "PH",
+    "raw_text": "PH. 3",
+    "vision_confidence": "low"
+   }
+  ],
+  "unclear_fields": [
+   "phases",
+   "power_factor",
+   "ip_rating",
+   "serial_no",
+   "model"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2607,
+  "output_tokens": 605
+ },
+ "latency_ms": 2632
+}

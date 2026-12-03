@@ -1,0 +1,109 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "ABB",
+    "unit": null,
+    "raw_text": "ABB",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "M3AA 80MC 2 IMB34/IM2101",
+    "unit": null,
+    "raw_text": "M3AA 80MC 2 IMB34/IM2101",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "3G3C2120397154",
+    "unit": null,
+    "raw_text": "No. 3G3C2120397154",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": null,
+    "raw_text": "3~ Motor",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "1,1",
+    "unit": "kW",
+    "raw_text": "1,1",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "690Y",
+    "unit": "V",
+    "raw_text": "690Y",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "2883",
+    "unit": "r/min",
+    "raw_text": "2883",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "1,330",
+    "unit": "A",
+    "raw_text": "1,330",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "0,81",
+    "unit": null,
+    "raw_text": "0,81",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "ip_rating",
+    "value": "IP 55",
+    "unit": null,
+    "raw_text": "IP 55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "year_of_mfg",
+    "value": "2021",
+    "unit": null,
+    "raw_text": "2021",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cooling",
+    "value": "IC411",
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   }
+  ],
+  "unclear_fields": [
+   "cooling"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2652,
+  "output_tokens": 671
+ },
+ "latency_ms": 2929
+}

@@ -1,0 +1,89 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "Motors & Drives International",
+    "unit": null,
+    "raw_text": "Motors & Drives International",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "EPT0754",
+    "unit": null,
+    "raw_text": "MODEL EPT0754",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "0133",
+    "unit": null,
+    "raw_text": "S/N: 0133",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1780",
+    "unit": "RPM",
+    "raw_text": "RPM 1780",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "208-230/460",
+    "unit": "V",
+    "raw_text": "VOLTS 208-230/460",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "180-166/83",
+    "unit": "AMPS",
+    "raw_text": "AMPS 180-166/83",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": null,
+    "raw_text": "3/60CYCLE",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "60",
+    "unit": "CYCLE",
+    "raw_text": "3/60CYCLE",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.90",
+    "unit": null,
+    "raw_text": "P.F. 0.90",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "ip_rating",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   }
+  ],
+  "unclear_fields": [
+   "frequency_hz",
+   "rated_voltage_v"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2695,
+  "output_tokens": 1307
+ },
+ "latency_ms": 6717
+}

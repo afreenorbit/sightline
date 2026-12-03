@@ -1,0 +1,125 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "Crown Triton",
+    "unit": null,
+    "raw_text": "Crown Triton",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "HLS447SR0608",
+    "unit": null,
+    "raw_text": "Model HLS447SR0608",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "2W057K40-006",
+    "unit": null,
+    "raw_text": "No. 2W057K40-006",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "150",
+    "unit": "HP",
+    "raw_text": "150HP",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "460",
+    "unit": "V",
+    "raw_text": "460V",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "169.5",
+    "unit": "A",
+    "raw_text": "Amps 169.5A",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "60",
+    "unit": "Hz",
+    "raw_text": "Hertz 60Hz",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1185",
+    "unit": "RPM",
+    "raw_text": "RPM 1185",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "poles",
+    "value": "6",
+    "unit": "P",
+    "raw_text": "6P",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   },
+   {
+    "name": "ip_rating",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   },
+   {
+    "name": "cooling",
+    "value": "TEFC",
+    "unit": null,
+    "raw_text": "Encl. TEFC",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "year_of_mfg",
+    "value": "2013.03",
+    "unit": null,
+    "raw_text": "Date 2013.03",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "is_standard",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": "Phase",
+    "raw_text": "AC 3 Phase Motor",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [
+   "power_factor",
+   "ip_rating",
+   "is_standard"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2861,
+  "output_tokens": 769
+ },
+ "latency_ms": 3859
+}

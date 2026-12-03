@@ -1,0 +1,88 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "Westinghouse",
+    "unit": null,
+    "raw_text": "Westinghouse",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "TBFC",
+    "unit": null,
+    "raw_text": "TBFC",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "Y296N",
+    "unit": null,
+    "raw_text": "Y296N",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "5",
+    "unit": "HP",
+    "raw_text": "5",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1735",
+    "unit": "RPM",
+    "raw_text": "1735",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "460",
+    "unit": "VOLTS",
+    "raw_text": "460",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "7.2",
+    "unit": "AMPS",
+    "raw_text": "7.2",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": "PHASE",
+    "raw_text": "3",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "60",
+    "unit": "HERTZ",
+    "raw_text": "60",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cml_number",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   }
+  ],
+  "unclear_fields": [
+   "serial_no"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2681,
+  "output_tokens": 499
+ },
+ "latency_ms": 2925
+}

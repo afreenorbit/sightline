@@ -1,0 +1,382 @@
+{
+ "blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "Siemens",
+   "Confidence": 100.0,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.49080222845077515,
+     "Height": 0.03518335148692131,
+     "Left": 0.2539825439453125,
+     "Top": 0.11732571572065353
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "5SL6132-7",
+   "Confidence": 99.80069732666016,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.39069822430610657,
+     "Height": 0.027794688940048218,
+     "Left": 0.3052953779697418,
+     "Top": 0.17744746804237366
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "C32 1P",
+   "Confidence": 99.26498413085938,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.5500776171684265,
+     "Height": 0.05133625492453575,
+     "Left": 0.23163928091526031,
+     "Top": 0.2359055131673813
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "230/400V~",
+   "Confidence": 94.18048095703125,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.4132072925567627,
+     "Height": 0.025633567944169044,
+     "Left": 0.2946578860282898,
+     "Top": 0.31999218463897705
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "I-ON",
+   "Confidence": 97.84757232666016,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.12652678787708282,
+     "Height": 0.018091734498739243,
+     "Left": 0.43862879276275635,
+     "Top": 0.4050828218460083
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "O-OFF",
+   "Confidence": 95.69515228271484,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.18790210783481598,
+     "Height": 0.018395869061350822,
+     "Left": 0.406899631023407,
+     "Top": 0.5776048898696899
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "6000",
+   "Confidence": 99.88042449951172,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.2081005573272705,
+     "Height": 0.027440357953310013,
+     "Left": 0.39695218205451965,
+     "Top": 0.633694589138031
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "IS/IEC 60898-1",
+   "Confidence": 99.56153869628906,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.44220975041389465,
+     "Height": 0.020062411203980446,
+     "Left": 0.2762487530708313,
+     "Top": 0.6973631978034973
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "ISI",
+   "Confidence": 100.0,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.12259609997272491,
+     "Height": 0.03635836020112038,
+     "Left": 0.43938353657722473,
+     "Top": 0.7488844394683838
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "CM/L- 9100004521",
+   "Confidence": 98.99652862548828,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.5398246645927429,
+     "Height": 0.020411446690559387,
+     "Left": 0.2293504774570465,
+     "Top": 0.814706027507782
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "SYNTHETIC TEST LABEL - Sightline",
+   "Confidence": 97.54605865478516,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.6087907552719116,
+     "Height": 0.01575118862092495,
+     "Left": 0.1960611790418625,
+     "Top": 0.8882429599761963
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "Siemens",
+   "Confidence": 100.0,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.49080222845077515,
+     "Height": 0.03518335148692131,
+     "Left": 0.2539825439453125,
+     "Top": 0.11732571572065353
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "5SL6132-7",
+   "Confidence": 99.80069732666016,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.39069822430610657,
+     "Height": 0.027794688940048218,
+     "Left": 0.3052953779697418,
+     "Top": 0.17744746804237366
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "C32",
+   "Confidence": 99.55416870117188,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.31849926710128784,
+     "Height": 0.051266103982925415,
+     "Left": 0.23163928091526031,
+     "Top": 0.23597566783428192
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "1P",
+   "Confidence": 98.9758071899414,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.11420263350009918,
+     "Height": 0.02854488603770733,
+     "Left": 0.6675044894218445,
+     "Top": 0.2444477677345276
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "230/400V~",
+   "Confidence": 94.18048095703125,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.4132072925567627,
+     "Height": 0.025633567944169044,
+     "Left": 0.2946578860282898,
+     "Top": 0.31999218463897705
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "I-ON",
+   "Confidence": 97.84757232666016,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.12652678787708282,
+     "Height": 0.018091734498739243,
+     "Left": 0.43862879276275635,
+     "Top": 0.4050828218460083
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "O-OFF",
+   "Confidence": 95.69515228271484,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.18790210783481598,
+     "Height": 0.018395869061350822,
+     "Left": 0.406899631023407,
+     "Top": 0.5776048898696899
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "6000",
+   "Confidence": 99.88042449951172,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.2081005573272705,
+     "Height": 0.027440357953310013,
+     "Left": 0.39695218205451965,
+     "Top": 0.633694589138031
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "IS/IEC",
+   "Confidence": 99.80069732666016,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.1908016800880432,
+     "Height": 0.019065167754888535,
+     "Left": 0.2762487530708313,
+     "Top": 0.6975922584533691
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "60898-1",
+   "Confidence": 99.3223876953125,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.23159681260585785,
+     "Height": 0.019668785855174065,
+     "Left": 0.4868616759777069,
+     "Top": 0.6975595355033875
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "ISI",
+   "Confidence": 100.0,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.12259609997272491,
+     "Height": 0.03635836020112038,
+     "Left": 0.43938353657722473,
+     "Top": 0.7488844394683838
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "CM/L-",
+   "Confidence": 98.0028305053711,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.17386767268180847,
+     "Height": 0.02002144046127796,
+     "Left": 0.2293504774570465,
+     "Top": 0.8150960206985474
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "9100004521",
+   "Confidence": 99.990234375,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.3604133725166321,
+     "Height": 0.01783767156302929,
+     "Left": 0.4087603688240051,
+     "Top": 0.8150201439857483
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "SYNTHETIC",
+   "Confidence": 100.0,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.2064843475818634,
+     "Height": 0.011973674409091473,
+     "Left": 0.19606119394302368,
+     "Top": 0.888769268989563
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "TEST",
+   "Confidence": 99.96014404296875,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.09719940274953842,
+     "Height": 0.01238027960062027,
+     "Left": 0.4112151861190796,
+     "Top": 0.8885876536369324
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "LABEL",
+   "Confidence": 99.931640625,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.11841630935668945,
+     "Height": 0.011802194640040398,
+     "Left": 0.5178554654121399,
+     "Top": 0.8888940811157227
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "-",
+   "Confidence": 87.87837219238281,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.014277152717113495,
+     "Height": 0.002587256720289588,
+     "Left": 0.6415218710899353,
+     "Top": 0.895060658454895
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "Sightline",
+   "Confidence": 99.96014404296875,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.13979966938495636,
+     "Height": 0.014866199344396591,
+     "Left": 0.6650522351264954,
+     "Top": 0.8885733485221863
+    }
+   }
+  }
+ ],
+ "latency_ms": 1596
+}

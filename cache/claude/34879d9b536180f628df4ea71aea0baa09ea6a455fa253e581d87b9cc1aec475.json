@@ -1,0 +1,25 @@
+{
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [],
+  "unclear_fields": [
+   "make",
+   "model",
+   "serial_no",
+   "rated_voltage_v",
+   "rated_current_a",
+   "frequency_hz",
+   "phases",
+   "speed_rpm",
+   "rated_power_kw"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2670,
+  "output_tokens": 414
+ },
+ "latency_ms": 4766
+}

@@ -1,0 +1,96 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "North America Phase Converter Co.",
+    "unit": null,
+    "raw_text": "North America Phase Converter Co.",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "model",
+    "value": "F4300L1ECKP",
+    "unit": null,
+    "raw_text": "F4300L1ECKP",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "serial_no",
+    "value": "071001470",
+    "unit": null,
+    "raw_text": "SERIAL NO: 071001470",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "460",
+    "unit": "V",
+    "raw_text": "VOLT 460",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "330",
+    "unit": "A",
+    "raw_text": "AMP 330",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1730",
+    "unit": "RPM",
+    "raw_text": "RPM 1730",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "60",
+    "unit": "Hz",
+    "raw_text": "Hz 60",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "poles",
+    "value": "4",
+    "unit": null,
+    "raw_text": "POLE 4",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "88.0",
+    "unit": null,
+    "raw_text": "P.F. 88.0",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": "Ø",
+    "raw_text": "3Ø INDUCTION MOTOR",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "ip_rating",
+    "value": "44",
+    "unit": null,
+    "raw_text": "IP: 44",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [
+   "model",
+   "rated_current_a"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2486,
+  "output_tokens": 1450
+ },
+ "latency_ms": 6966
+}

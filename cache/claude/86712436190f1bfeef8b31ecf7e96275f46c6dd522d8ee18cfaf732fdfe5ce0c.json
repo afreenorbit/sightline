@@ -1,0 +1,98 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "EMERSON",
+    "unit": null,
+    "raw_text": "EMERSON",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "ELT",
+    "unit": null,
+    "raw_text": "ELT",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "serial_no",
+    "value": "R111ACS1824010J",
+    "unit": null,
+    "raw_text": "R111ACS1824010J",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "2.2",
+    "unit": "kW",
+    "raw_text": "2.2 kW",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1740",
+    "unit": "RPM",
+    "raw_text": "1740",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "60",
+    "unit": "Hz",
+    "raw_text": "60",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": null,
+    "raw_text": "PH 3",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "208-230/460",
+    "unit": "V",
+    "raw_text": "208-230/460",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "9.6-8.8/4.4",
+    "unit": "A",
+    "raw_text": "9.6-8.8/4.4",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.75",
+    "unit": null,
+    "raw_text": "nom PF 0.75 0.80",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "ip_rating",
+    "value": "IP55",
+    "unit": null,
+    "raw_text": "TE-IP55",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [
+   "model",
+   "rated_power_kw",
+   "rated_voltage_v",
+   "power_factor"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2568,
+  "output_tokens": 609
+ },
+ "latency_ms": 2687
+}

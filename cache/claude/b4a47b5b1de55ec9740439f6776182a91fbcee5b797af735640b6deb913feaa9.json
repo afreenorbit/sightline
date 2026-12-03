@@ -1,0 +1,77 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "mcb",
+  "fields": [
+   {
+    "name": "make",
+    "value": "L&T",
+    "unit": null,
+    "raw_text": "L&T",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "trip_curve",
+    "value": "C",
+    "unit": null,
+    "raw_text": "C16",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "16",
+    "unit": "A",
+    "raw_text": "C16",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "poles",
+    "value": "SP",
+    "unit": null,
+    "raw_text": "SP",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "breaking_capacity_ka",
+    "value": "10000",
+    "unit": null,
+    "raw_text": "10000",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "is_standard",
+    "value": "IS/IEC 60898-1",
+    "unit": null,
+    "raw_text": "IS/IEC 60898-1",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "isi_mark_present",
+    "value": "yes",
+    "unit": null,
+    "raw_text": "ISI",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cml_number",
+    "value": "CM/L-9088805568",
+    "unit": null,
+    "raw_text": "CM/L-9088805568",
+    "vision_confidence": "medium"
+   }
+  ],
+  "unclear_fields": [
+   "model",
+   "rated_voltage_v",
+   "breaking_capacity_ka",
+   "cml_number"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2702,
+  "output_tokens": 1278
+ },
+ "latency_ms": 6137
+}

@@ -1,0 +1,109 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "dg_set",
+  "fields": [
+   {
+    "name": "make",
+    "value": "Kirloskar",
+    "unit": null,
+    "raw_text": "Kirloskar",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "model",
+    "value": "KG1-62.5mS",
+    "unit": null,
+    "raw_text": "KG1-62.5mS",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "serial_no",
+    "value": "KDEL-DG-24-184671",
+    "unit": null,
+    "raw_text": "KDEL-DG-24-184671",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "rated_power_kva",
+    "value": "62.5",
+    "unit": "KVA",
+    "raw_text": "62.5 KVA",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "415",
+    "unit": "V",
+    "raw_text": "415 V",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "phases",
+    "value": "3 PH",
+    "unit": null,
+    "raw_text": "3 PH",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.8 lag",
+    "unit": null,
+    "raw_text": "0.8 lag",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "year_of_mfg",
+    "value": "2024",
+    "unit": null,
+    "raw_text": "2024",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "50",
+    "unit": "KW",
+    "raw_text": "50 KW",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "87",
+    "unit": "A",
+    "raw_text": "87 A",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50 Hz",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1500",
+    "unit": "RPM",
+    "raw_text": "1500 RPM",
+    "vision_confidence": "low"
+   }
+  ],
+  "unclear_fields": [
+   "model",
+   "serial_no",
+   "rated_power_kva",
+   "rated_voltage_v",
+   "year_of_mfg",
+   "rated_power_kw",
+   "rated_current_a",
+   "speed_rpm"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 3435,
+  "output_tokens": 685
+ },
+ "latency_ms": 3503
+}

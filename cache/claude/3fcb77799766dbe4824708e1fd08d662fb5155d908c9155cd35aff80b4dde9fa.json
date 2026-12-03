@@ -1,0 +1,100 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "MOTOVARIO",
+    "unit": null,
+    "raw_text": "MOTOVARIO",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "TH80B4",
+    "unit": null,
+    "raw_text": "3 ~mot. TH80B4",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "14-6252567",
+    "unit": null,
+    "raw_text": "14-6252567",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "230/400",
+    "unit": "V",
+    "raw_text": "230/400",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "0,75",
+    "unit": "kW",
+    "raw_text": "0,75",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1410",
+    "unit": "min-1",
+    "raw_text": "1410",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "0,77",
+    "unit": null,
+    "raw_text": "0,77",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "3,10/1,77",
+    "unit": "A",
+    "raw_text": "3,10/1,77",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "ip_rating",
+    "value": "IP 55",
+    "unit": null,
+    "raw_text": "IP 55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cooling",
+    "value": "IC41",
+    "unit": null,
+    "raw_text": "IC41 1",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "is_standard",
+    "value": "EN60034-1",
+    "unit": null,
+    "raw_text": "EN60034-1",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2594,
+  "output_tokens": 620
+ },
+ "latency_ms": 2988
+}

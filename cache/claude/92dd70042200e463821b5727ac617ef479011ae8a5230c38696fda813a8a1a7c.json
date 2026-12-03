@@ -1,0 +1,110 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "CROMPTON GREAVES LTD.",
+    "unit": null,
+    "raw_text": "MFG. BY: CROMPTON GREAVES LTD.",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "NG80",
+    "unit": null,
+    "raw_text": "FRAME NG80",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "serial_no",
+    "value": "IRG9200",
+    "unit": null,
+    "raw_text": "IRG9200",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "0.75",
+    "unit": "kW",
+    "raw_text": "kW 0.75",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "415±10%",
+    "unit": "V",
+    "raw_text": "V 415±10%",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "1.86",
+    "unit": "A",
+    "raw_text": "A 1.86",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "425",
+    "unit": "RPM",
+    "raw_text": "RPM 425",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": "PH",
+    "raw_text": "3 PH TEFC INDUCTION MOTOR",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "Hz 50",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "ip_rating",
+    "value": "55",
+    "unit": null,
+    "raw_text": "IP 55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "is_standard",
+    "value": "IEC 60034",
+    "unit": null,
+    "raw_text": "IEC 60034",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "year_of_mfg",
+    "value": "2014",
+    "unit": null,
+    "raw_text": "MFG. YR 2014",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "bee_star_rating",
+    "value": "EFF 1",
+    "unit": null,
+    "raw_text": "EFF 1",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [
+   "model",
+   "rated_current_a"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2502,
+  "output_tokens": 719
+ },
+ "latency_ms": 3091
+}

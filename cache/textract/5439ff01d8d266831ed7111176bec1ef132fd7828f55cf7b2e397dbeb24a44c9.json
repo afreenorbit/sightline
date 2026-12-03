@@ -1,0 +1,707 @@
+{
+ "blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "Kirloskar",
+   "Confidence": 100.0,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.11569900810718536,
+     "Height": 0.03588825836777687,
+     "Left": 0.28118908405303955,
+     "Top": 0.28300026059150696
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "DIESEL GENERATING SET",
+   "Confidence": 99.76947784423828,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.18875756859779358,
+     "Height": 0.028084449470043182,
+     "Left": 0.5295107960700989,
+     "Top": 0.27522513270378113
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "MODEL: KG1-62.5WS",
+   "Confidence": 80.58832550048828,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.18307524919509888,
+     "Height": 0.026450827717781067,
+     "Left": 0.27391186356544495,
+     "Top": 0.3520069420337677
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "SR. NO: KOEL-DG-26-104871",
+   "Confidence": 76.59485626220703,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.24345126748085022,
+     "Height": 0.030050260946154594,
+     "Left": 0.27288252115249634,
+     "Top": 0.3891882002353668
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "RATED OUTPUT 62.5 kwa",
+   "Confidence": 84.34021759033203,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.18862801790237427,
+     "Height": 0.025684664025902748,
+     "Left": 0.2711164653301239,
+     "Top": 0.45023947954177856
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "OUTPUT",
+   "Confidence": 99.44196319580078,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.05639257654547691,
+     "Height": 0.017341939732432365,
+     "Left": 0.51666659116745,
+     "Top": 0.4521579444408417
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "50 kW",
+   "Confidence": 31.43096351623535,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.0473422147333622,
+     "Height": 0.02063772827386856,
+     "Left": 0.6372791528701782,
+     "Top": 0.44543689489364624
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "VOLTAGE",
+   "Confidence": 99.92028045654297,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06676943600177765,
+     "Height": 0.018114956095814705,
+     "Left": 0.268999308347702,
+     "Top": 0.503167986869812
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "415 V",
+   "Confidence": 83.08773040771484,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.046359121799468994,
+     "Height": 0.0191673394292593,
+     "Left": 0.38755351305007935,
+     "Top": 0.4979124963283539
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "CURRENT",
+   "Confidence": 100.0,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06784664839506149,
+     "Height": 0.018836574628949165,
+     "Left": 0.5158587694168091,
+     "Top": 0.49785515666007996
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "87A",
+   "Confidence": 78.24796295166016,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.039020080119371414,
+     "Height": 0.019002791494131088,
+     "Left": 0.636866569519043,
+     "Top": 0.49264684319496155
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "PHASE",
+   "Confidence": 99.96014404296875,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.048029933124780655,
+     "Height": 0.016696525737643242,
+     "Left": 0.26879197359085083,
+     "Top": 0.5493112206459045
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "3 PH",
+   "Confidence": 48.8775520324707,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.038083165884017944,
+     "Height": 0.018677465617656708,
+     "Left": 0.38648560643196106,
+     "Top": 0.5439837574958801
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "FREQUENCY",
+   "Confidence": 99.96014404296875,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.08881472796201706,
+     "Height": 0.018971193581819534,
+     "Left": 0.5150587558746338,
+     "Top": 0.5443254113197327
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "50 Hz",
+   "Confidence": 46.856666564941406,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.04606500267982483,
+     "Height": 0.019626937806606293,
+     "Left": 0.6368384957313538,
+     "Top": 0.5392423868179321
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "POWER FACTOR 0.8 lag",
+   "Confidence": 89.31037902832031,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.18122598528862,
+     "Height": 0.02651326358318329,
+     "Left": 0.2673204243183136,
+     "Top": 0.5878756642341614
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "SPEED",
+   "Confidence": 99.96014404296875,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.048682693392038345,
+     "Height": 0.01776079274713993,
+     "Left": 0.5151326656341553,
+     "Top": 0.5914992690086365
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "1500 RPM",
+   "Confidence": 95.45499420166016,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07410169392824173,
+     "Height": 0.019530408084392548,
+     "Left": 0.636938750743866,
+     "Top": 0.5863032937049866
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "YEAR OF WFG",
+   "Confidence": 92.43343353271484,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.09476123005151749,
+     "Height": 0.019230931997299194,
+     "Left": 0.265925794839859,
+     "Top": 0.6404449939727783
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "2026",
+   "Confidence": 63.48851776123047,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.03732232004404068,
+     "Height": 0.01980545185506344,
+     "Left": 0.3840365707874298,
+     "Top": 0.6359337568283081
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "Kirloskar",
+   "Confidence": 100.0,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.11569900810718536,
+     "Height": 0.03588825836777687,
+     "Left": 0.28118908405303955,
+     "Top": 0.28300026059150696
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "DIESEL",
+   "Confidence": 99.47525024414062,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.054953135550022125,
+     "Height": 0.023840125650167465,
+     "Left": 0.5295107960700989,
+     "Top": 0.27946946024894714
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "GENERATING",
+   "Confidence": 100.0,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.0994512066245079,
+     "Height": 0.024575646966695786,
+     "Left": 0.585925281047821,
+     "Top": 0.27649134397506714
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "SET",
+   "Confidence": 99.83318328857422,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.031190169975161552,
+     "Height": 0.021460141986608505,
+     "Left": 0.687056303024292,
+     "Top": 0.27522513270378113
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "MODEL:",
+   "Confidence": 98.76435089111328,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06881574541330338,
+     "Height": 0.0222280565649271,
+     "Left": 0.27391186356544495,
+     "Top": 0.3562297224998474
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "KG1-62.5WS",
+   "Confidence": 62.41230773925781,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.10001968592405319,
+     "Height": 0.02249397337436676,
+     "Left": 0.35696741938591003,
+     "Top": 0.3520069420337677
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "SR.",
+   "Confidence": 97.27918243408203,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.02814609184861183,
+     "Height": 0.020849833264946938,
+     "Left": 0.27290108799934387,
+     "Top": 0.397352397441864
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "NO:",
+   "Confidence": 94.14839935302734,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.03590242192149162,
+     "Height": 0.0223770160228014,
+     "Left": 0.30344200134277344,
+     "Top": 0.39633187651634216
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "KOEL-DG-26-104871",
+   "Confidence": 38.35698318481445,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.16017258167266846,
+     "Height": 0.02479482628405094,
+     "Left": 0.3561612367630005,
+     "Top": 0.3891882002353668
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "RATED",
+   "Confidence": 99.84056091308594,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.046914923936128616,
+     "Height": 0.018245913088321686,
+     "Left": 0.2711164653301239,
+     "Top": 0.4576782286167145
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "OUTPUT",
+   "Confidence": 99.28252410888672,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.05654554069042206,
+     "Height": 0.018924959003925323,
+     "Left": 0.31999117136001587,
+     "Top": 0.45605453848838806
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "62.5",
+   "Confidence": 98.59513854980469,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.03632673993706703,
+     "Height": 0.01936132274568081,
+     "Left": 0.3876357972621918,
+     "Top": 0.45230790972709656
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "kwa",
+   "Confidence": 39.64265823364258,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.030248992145061493,
+     "Height": 0.01985982432961464,
+     "Left": 0.4294954836368561,
+     "Top": 0.45023947954177856
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "OUTPUT",
+   "Confidence": 99.44196319580078,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.05639257654547691,
+     "Height": 0.017341939732432365,
+     "Left": 0.51666659116745,
+     "Top": 0.4521579444408417
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "50 kW",
+   "Confidence": 31.43096351623535,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.0473422147333622,
+     "Height": 0.02063772827386856,
+     "Left": 0.6372791528701782,
+     "Top": 0.44543689489364624
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "VOLTAGE",
+   "Confidence": 99.92028045654297,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06676943600177765,
+     "Height": 0.018114956095814705,
+     "Left": 0.268999308347702,
+     "Top": 0.503167986869812
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "415 V",
+   "Confidence": 83.08773040771484,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.046359121799468994,
+     "Height": 0.0191673394292593,
+     "Left": 0.38755351305007935,
+     "Top": 0.4979124963283539
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "CURRENT",
+   "Confidence": 100.0,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.06784664839506149,
+     "Height": 0.018836574628949165,
+     "Left": 0.5158587694168091,
+     "Top": 0.49785515666007996
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "87A",
+   "Confidence": 78.24796295166016,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.039020080119371414,
+     "Height": 0.019002791494131088,
+     "Left": 0.636866569519043,
+     "Top": 0.49264684319496155
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "PHASE",
+   "Confidence": 99.96014404296875,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.048029933124780655,
+     "Height": 0.016696525737643242,
+     "Left": 0.26879197359085083,
+     "Top": 0.5493112206459045
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "3 PH",
+   "Confidence": 48.8775520324707,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.038083165884017944,
+     "Height": 0.018677465617656708,
+     "Left": 0.38648560643196106,
+     "Top": 0.5439837574958801
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "FREQUENCY",
+   "Confidence": 99.96014404296875,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.08881472796201706,
+     "Height": 0.018971193581819534,
+     "Left": 0.5150587558746338,
+     "Top": 0.5443254113197327
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "50 Hz",
+   "Confidence": 46.856666564941406,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.04606500267982483,
+     "Height": 0.019626937806606293,
+     "Left": 0.6368384957313538,
+     "Top": 0.5392423868179321
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "POWER",
+   "Confidence": 99.970703125,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.05283297598361969,
+     "Height": 0.01917044259607792,
+     "Left": 0.2673383057117462,
+     "Top": 0.5942272543907166
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "FACTOR",
+   "Confidence": 99.91051483154297,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.05778920650482178,
+     "Height": 0.018827220425009727,
+     "Left": 0.32139191031455994,
+     "Top": 0.5937819480895996
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "0.8",
+   "Confidence": 58.31692123413086,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.02845962531864643,
+     "Height": 0.018619632348418236,
+     "Left": 0.3850151300430298,
+     "Top": 0.5908234715461731
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "lag",
+   "Confidence": 99.04336547851562,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.028533916920423508,
+     "Height": 0.025370599702000618,
+     "Left": 0.420012503862381,
+     "Top": 0.5878756642341614
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "SPEED",
+   "Confidence": 99.96014404296875,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.048682693392038345,
+     "Height": 0.01776079274713993,
+     "Left": 0.5151326656341553,
+     "Top": 0.5914992690086365
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "1500",
+   "Confidence": 96.70340728759766,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.038431160151958466,
+     "Height": 0.019072365015745163,
+     "Left": 0.6369391083717346,
+     "Top": 0.5867612957954407
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "RPM",
+   "Confidence": 94.20659637451172,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.030390547588467598,
+     "Height": 0.01879119873046875,
+     "Left": 0.6806471943855286,
+     "Top": 0.5863032937049866
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "YEAR",
+   "Confidence": 99.95037078857422,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.03975621610879898,
+     "Height": 0.017539551481604576,
+     "Left": 0.26593542098999023,
+     "Top": 0.6416023373603821
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "OF",
+   "Confidence": 99.91051483154297,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.020872928202152252,
+     "Height": 0.01783427782356739,
+     "Left": 0.3066868782043457,
+     "Top": 0.6407564282417297
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "WFG",
+   "Confidence": 77.43941497802734,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.03149593621492386,
+     "Height": 0.018902083858847618,
+     "Left": 0.32919108867645264,
+     "Top": 0.6404449939727783
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "2026",
+   "Confidence": 63.48851776123047,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.03732232004404068,
+     "Height": 0.01980545185506344,
+     "Left": 0.3840365707874298,
+     "Top": 0.6359337568283081
+    }
+   }
+  }
+ ],
+ "latency_ms": 2337
+}

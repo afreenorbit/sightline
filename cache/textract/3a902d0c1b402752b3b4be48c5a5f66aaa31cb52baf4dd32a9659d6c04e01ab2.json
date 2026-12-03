@@ -1,0 +1,330 @@
+{
+ "blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "Schneider Electric",
+   "Confidence": 99.98007202148438,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.2467481642961502,
+     "Height": 0.052731096744537354,
+     "Left": 0.28958311676979065,
+     "Top": 0.2537602186203003
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "MCCB",
+   "Confidence": 84.76383209228516,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.04958171397447586,
+     "Height": 0.030237765982747078,
+     "Left": 0.696264386177063,
+     "Top": 0.2513591945171356
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "MODEL: CVS100F TM100D3P",
+   "Confidence": 66.03482055664062,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.2708594799041748,
+     "Height": 0.04191268980503082,
+     "Left": 0.2789590060710907,
+     "Top": 0.34214484691619873
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "VOLTAGE",
+   "Confidence": 99.69328308105469,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07171893119812012,
+     "Height": 0.025119364261627197,
+     "Left": 0.26817774772644043,
+     "Top": 0.4836589992046356
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "CURRENT",
+   "Confidence": 100.0,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07187487930059433,
+     "Height": 0.025316985324025154,
+     "Left": 0.5287020802497864,
+     "Top": 0.4716051518917084
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "In 100 A",
+   "Confidence": 65.94307708740234,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07686031609773636,
+     "Height": 0.028298240154981613,
+     "Left": 0.6504859924316406,
+     "Top": 0.46172410249710083
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "FREQUENCY",
+   "Confidence": 98.24617767333984,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.08757458627223969,
+     "Height": 0.02573440410196781,
+     "Left": 0.26590338349342346,
+     "Top": 0.5411418080329895
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "icu",
+   "Confidence": 57.62336730957031,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.02427079528570175,
+     "Height": 0.02028481662273407,
+     "Left": 0.5245890617370605,
+     "Top": 0.5352563261985779
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "36kA@415V",
+   "Confidence": 70.02132415771484,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.11244630068540573,
+     "Height": 0.03540901839733124,
+     "Left": 0.6468715071678162,
+     "Top": 0.5163091421127319
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "POLES",
+   "Confidence": 99.59163665771484,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.05090595409274101,
+     "Height": 0.024719130247831345,
+     "Left": 0.26169919967651367,
+     "Top": 0.6002060770988464
+    }
+   }
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "-",
+   "Confidence": 37.96845245361328,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.10718260705471039,
+     "Height": 0.024934034794569016,
+     "Left": 0.5134146809577942,
+     "Top": 0.7107994556427002
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "Schneider",
+   "Confidence": 99.96014404296875,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.13942641019821167,
+     "Height": 0.047383639961481094,
+     "Left": 0.28965631127357483,
+     "Top": 0.2581007778644562
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "Electric",
+   "Confidence": 100.0,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.10486201196908951,
+     "Height": 0.047795578837394714,
+     "Left": 0.43146929144859314,
+     "Top": 0.2537602186203003
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "MCCB",
+   "Confidence": 84.76383209228516,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.04958171397447586,
+     "Height": 0.030237765982747078,
+     "Left": 0.696264386177063,
+     "Top": 0.2513591945171356
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "MODEL:",
+   "Confidence": 73.01498413085938,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07469536364078522,
+     "Height": 0.03170545771718025,
+     "Left": 0.2789590060710907,
+     "Top": 0.3523520529270172
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "CVS100F",
+   "Confidence": 87.96237182617188,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07450719177722931,
+     "Height": 0.0283474400639534,
+     "Left": 0.3692946434020996,
+     "Top": 0.34799066185951233
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "TM100D3P",
+   "Confidence": 37.127113342285156,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.09728129208087921,
+     "Height": 0.03277481347322464,
+     "Left": 0.4525372087955475,
+     "Top": 0.34214484691619873
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "VOLTAGE",
+   "Confidence": 99.69328308105469,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07171893119812012,
+     "Height": 0.025119364261627197,
+     "Left": 0.26817774772644043,
+     "Top": 0.4836589992046356
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "CURRENT",
+   "Confidence": 100.0,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07187487930059433,
+     "Height": 0.025316985324025154,
+     "Left": 0.5287020802497864,
+     "Top": 0.4716051518917084
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "In 100 A",
+   "Confidence": 65.94307708740234,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.07686031609773636,
+     "Height": 0.028298240154981613,
+     "Left": 0.6504859924316406,
+     "Top": 0.46172410249710083
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "FREQUENCY",
+   "Confidence": 98.24617767333984,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.08757458627223969,
+     "Height": 0.02573440410196781,
+     "Left": 0.26590338349342346,
+     "Top": 0.5411418080329895
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "icu",
+   "Confidence": 57.62336730957031,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.02427079528570175,
+     "Height": 0.02028481662273407,
+     "Left": 0.5245890617370605,
+     "Top": 0.5352563261985779
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "36kA@415V",
+   "Confidence": 70.02132415771484,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.11244630068540573,
+     "Height": 0.03540901839733124,
+     "Left": 0.6468715071678162,
+     "Top": 0.5163091421127319
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "POLES",
+   "Confidence": 99.59163665771484,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.05090595409274101,
+     "Height": 0.024719130247831345,
+     "Left": 0.26169919967651367,
+     "Top": 0.6002060770988464
+    }
+   }
+  },
+  {
+   "BlockType": "WORD",
+   "Text": "-",
+   "Confidence": 37.96845245361328,
+   "Geometry": {
+    "BoundingBox": {
+     "Width": 0.10718260705471039,
+     "Height": 0.024934034794569016,
+     "Left": 0.5134146809577942,
+     "Top": 0.7107994556427002
+    }
+   }
+  }
+ ],
+ "latency_ms": 1673
+}

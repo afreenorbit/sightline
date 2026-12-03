@@ -1,0 +1,104 @@
+{
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "dg_set",
+  "fields": [
+   {
+    "name": "make",
+    "value": "Kirloskar",
+    "unit": null,
+    "raw_text": "Kirloskar",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "model",
+    "value": null,
+    "unit": null,
+    "raw_text": "KGI-62.5x5",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "serial_no",
+    "value": null,
+    "unit": null,
+    "raw_text": "KOEL-06-26-1046T1",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "rated_power_kva",
+    "value": null,
+    "unit": "KVA",
+    "raw_text": "62.5 KVA",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": null,
+    "unit": "V",
+    "raw_text": "415 V",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "rated_current_a",
+    "value": null,
+    "unit": "A",
+    "raw_text": "87 A",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "phases",
+    "value": null,
+    "unit": null,
+    "raw_text": "3 PH",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "frequency_hz",
+    "value": null,
+    "unit": "Hz",
+    "raw_text": "50 Hz",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "power_factor",
+    "value": null,
+    "unit": null,
+    "raw_text": "0.8 lag",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "speed_rpm",
+    "value": null,
+    "unit": "RPM",
+    "raw_text": "1500 RPM",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "year_of_mfg",
+    "value": null,
+    "unit": null,
+    "raw_text": "2026",
+    "vision_confidence": "low"
+   }
+  ],
+  "unclear_fields": [
+   "model",
+   "serial_no",
+   "rated_power_kva",
+   "rated_voltage_v",
+   "rated_current_a",
+   "phases",
+   "frequency_hz",
+   "power_factor",
+   "speed_rpm",
+   "year_of_mfg"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 3435,
+  "output_tokens": 615
+ },
+ "latency_ms": 3884
+}

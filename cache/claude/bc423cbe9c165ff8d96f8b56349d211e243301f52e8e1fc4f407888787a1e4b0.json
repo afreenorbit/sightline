@@ -1,0 +1,86 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "Kirloskar Brothers",
+    "unit": null,
+    "raw_text": "Kirloskar Brothers",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "KDS-153",
+    "unit": null,
+    "raw_text": "KDS-153",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "KBL-26-50311",
+    "unit": null,
+    "raw_text": "KBL-26-50311",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "1.5",
+    "unit": "kW",
+    "raw_text": "1.5 kW (2 HP)",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "3.4",
+    "unit": "A",
+    "raw_text": "3.4 A",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "415",
+    "unit": "V",
+    "raw_text": "415 V",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3 PH",
+    "unit": null,
+    "raw_text": "3 PH",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50 Hz",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "2880",
+    "unit": "RPM",
+    "raw_text": "2880 RPM",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "ip_rating",
+    "value": "IP55",
+    "unit": null,
+    "raw_text": "IP55",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 3390,
+  "output_tokens": 534
+ },
+ "latency_ms": 2477
+}

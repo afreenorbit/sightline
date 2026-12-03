@@ -1,0 +1,67 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "BALDO",
+    "unit": null,
+    "raw_text": "BALDO",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "JMM4110T",
+    "unit": null,
+    "raw_text": "JMM4110T",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "230/460",
+    "unit": "V",
+    "raw_text": "230/460 VOLTS",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "94/47",
+    "unit": "A",
+    "raw_text": "94/47 AMPS",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1770",
+    "unit": "RPM",
+    "raw_text": "1770",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "60",
+    "unit": "Hz",
+    "raw_text": "60",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": null,
+    "raw_text": "3 PH",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [
+   "serial_no"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2670,
+  "output_tokens": 1086
+ },
+ "latency_ms": 5540
+}

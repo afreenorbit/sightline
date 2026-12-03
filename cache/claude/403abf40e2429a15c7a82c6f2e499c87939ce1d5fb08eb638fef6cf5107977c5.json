@@ -1,0 +1,86 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "mcb",
+  "fields": [
+   {
+    "name": "make",
+    "value": "ABB",
+    "unit": null,
+    "raw_text": "ABB",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "S203-C63",
+    "unit": null,
+    "raw_text": "S203-C63",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "trip_curve",
+    "value": "C",
+    "unit": null,
+    "raw_text": "C63",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "63",
+    "unit": "A",
+    "raw_text": "C63",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "poles",
+    "value": "3P",
+    "unit": null,
+    "raw_text": "3P",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "400",
+    "unit": "V",
+    "raw_text": "400V~",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "breaking_capacity_ka",
+    "value": "6000",
+    "unit": null,
+    "raw_text": "6000",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "is_standard",
+    "value": "IS/IEC 60898-1",
+    "unit": null,
+    "raw_text": "IS/IEC 60898-1",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "isi_mark_present",
+    "value": "yes",
+    "unit": null,
+    "raw_text": "ISI",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cml_number",
+    "value": "9100007788",
+    "unit": null,
+    "raw_text": "CM/L-9100007788",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 3062,
+  "output_tokens": 503
+ },
+ "latency_ms": 2417
+}

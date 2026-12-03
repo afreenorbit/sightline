@@ -1,0 +1,86 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "transformer",
+  "fields": [
+   {
+    "name": "make",
+    "value": "CG Power",
+    "unit": null,
+    "raw_text": "CG Power",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "DT-1000/11/0.433",
+    "unit": null,
+    "raw_text": "DT-1000/11/0.433",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "CGT-26-11872",
+    "unit": null,
+    "raw_text": "CGT-26-11872",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kva",
+    "value": "1000",
+    "unit": "kVA",
+    "raw_text": "1000 kVA",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "11000/433",
+    "unit": "V",
+    "raw_text": "11000/433 V",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": null,
+    "raw_text": "3",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50 Hz",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "vector_group",
+    "value": "Dyn11",
+    "unit": null,
+    "raw_text": "Dyn11",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cooling",
+    "value": "ONAN",
+    "unit": null,
+    "raw_text": "ONAN",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "impedance_pct",
+    "value": "5.0",
+    "unit": "%",
+    "raw_text": "5.0 %",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 3988,
+  "output_tokens": 524
+ },
+ "latency_ms": 2531
+}

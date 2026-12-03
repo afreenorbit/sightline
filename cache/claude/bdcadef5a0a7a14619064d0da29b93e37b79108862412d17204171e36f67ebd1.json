@@ -1,0 +1,114 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "SIEMENS",
+    "unit": null,
+    "raw_text": "SIEMENS",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "1LA0256ET51",
+    "unit": null,
+    "raw_text": "ORD NO. 1LA0256ET51",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "5687",
+    "unit": null,
+    "raw_text": "SL NO. 5687",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "37",
+    "unit": "KW",
+    "raw_text": "KW 37",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "69",
+    "unit": "A",
+    "raw_text": "AMP 69",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "380-440",
+    "unit": "V",
+    "raw_text": "VOLT 380-440",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": "PH",
+    "raw_text": "PH 3",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "HZ",
+    "raw_text": "HZ 50",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.85",
+    "unit": null,
+    "raw_text": "P.F. 0.85",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "poles",
+    "value": "4",
+    "unit": null,
+    "raw_text": "POLE 4",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1440",
+    "unit": "RPM",
+    "raw_text": "RPM 1440",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "ip_rating",
+    "value": "55",
+    "unit": null,
+    "raw_text": "IP 55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cooling",
+    "value": "IC610",
+    "unit": null,
+    "raw_text": "COOLING IC610",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "is_standard",
+    "value": "IS:REF 325",
+    "unit": null,
+    "raw_text": "IS:REF 325",
+    "vision_confidence": "medium"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2511,
+  "output_tokens": 1478
+ },
+ "latency_ms": 6507
+}

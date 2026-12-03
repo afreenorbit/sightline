@@ -1,0 +1,123 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "ABB",
+    "unit": null,
+    "raw_text": "ABB",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "model",
+    "value": "M2BAX160MLC2",
+    "unit": null,
+    "raw_text": "M2BAX160MLC2",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "is_standard",
+    "value": "IS 12615",
+    "unit": null,
+    "raw_text": "IS:12615",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cml_number",
+    "value": "9512389024",
+    "unit": null,
+    "raw_text": "CM/L-9512389024",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "isi_mark_present",
+    "value": "yes",
+    "unit": null,
+    "raw_text": "ISI mark",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "year_of_mfg",
+    "value": "2019",
+    "unit": null,
+    "raw_text": "2019",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "3G1J19190001717202",
+    "unit": null,
+    "raw_text": "3G1J19190001717202",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.90",
+    "unit": null,
+    "raw_text": "0.90",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "400",
+    "unit": "V",
+    "raw_text": "400 D",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "2950",
+    "unit": "r/min",
+    "raw_text": "2950",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "18.5",
+    "unit": "kW",
+    "raw_text": "18.5",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "34.20",
+    "unit": "A",
+    "raw_text": "34.20",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "ip_rating",
+    "value": "IP55",
+    "unit": null,
+    "raw_text": "IP55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "phases",
+    "value": "3",
+    "unit": null,
+    "raw_text": "3 ~ Motor",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [
+   "make"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2568,
+  "output_tokens": 753
+ },
+ "latency_ms": 3037
+}

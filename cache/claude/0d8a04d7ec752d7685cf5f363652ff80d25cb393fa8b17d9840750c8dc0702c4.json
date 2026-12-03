@@ -1,0 +1,82 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "AMTECS",
+    "unit": null,
+    "raw_text": "AmTecs",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "MOT AMA 71G6",
+    "unit": null,
+    "raw_text": "MOT AMA 71G6",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "380 - 420",
+    "unit": "V",
+    "raw_text": "Y 380 - 420",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "900",
+    "unit": "min⁻¹",
+    "raw_text": "900",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "0.25",
+    "unit": "KW",
+    "raw_text": "0.25",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "0.9",
+    "unit": "A",
+    "raw_text": "0.9",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.68",
+    "unit": null,
+    "raw_text": "0.68",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "ip_rating",
+    "value": "55",
+    "unit": null,
+    "raw_text": "IP 55",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [
+   "Label has multiple voltage rows (380-420 Y, 220-240 delta, 440-480 Y, 250-280 Y); only the first row is transcribed in the rating fields",
+   "Insulation class (Is.cl. F) and efficiency class (IE1) have no matching schema field and are not reported"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2716,
+  "output_tokens": 1168
+ },
+ "latency_ms": 5488
+}

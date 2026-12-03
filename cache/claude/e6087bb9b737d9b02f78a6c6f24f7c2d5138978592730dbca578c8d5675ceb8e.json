@@ -1,0 +1,97 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "Gibbons Drive Systems",
+    "unit": null,
+    "raw_text": "Gibbons Drive Systems",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "MY90L-4",
+    "unit": null,
+    "raw_text": "TYPE MY90L-4",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": "0600005",
+    "unit": null,
+    "raw_text": "No. 0600005",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "phases",
+    "value": "1",
+    "unit": null,
+    "raw_text": "SINGLE PHASE",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "1.5",
+    "unit": "KW",
+    "raw_text": "1.5 KW",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "230",
+    "unit": "V",
+    "raw_text": "230 V",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "5.40",
+    "unit": "A",
+    "raw_text": "5.40 A",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50 Hz",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1400",
+    "unit": "r/min",
+    "raw_text": "1400 r/min",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "ip_rating",
+    "value": "55",
+    "unit": null,
+    "raw_text": "IP 55",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "is_standard",
+    "value": null,
+    "unit": null,
+    "raw_text": null,
+    "vision_confidence": "low"
+   }
+  ],
+  "unclear_fields": [
+   "is_standard",
+   "serial_no",
+   "rated_current_a"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2261,
+  "output_tokens": 589
+ },
+ "latency_ms": 2531
+}

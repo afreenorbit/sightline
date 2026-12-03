@@ -1,0 +1,58 @@
+{
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "cable",
+  "fields": [
+   {
+    "name": "make",
+    "value": "Finolex",
+    "unit": null,
+    "raw_text": "Finolex",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "1.1",
+    "unit": "kV",
+    "raw_text": "1.1 kV",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cable_size_sqmm",
+    "value": "16",
+    "unit": "sq mm",
+    "raw_text": "16 sq mm",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "cores",
+    "value": "4",
+    "unit": null,
+    "raw_text": "4",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "conductor_material",
+    "value": "COPPER",
+    "unit": null,
+    "raw_text": "COPPER",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "is_standard",
+    "value": "IS 694",
+    "unit": null,
+    "raw_text": "IS 694",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 3294,
+  "output_tokens": 318
+ },
+ "latency_ms": 2971
+}

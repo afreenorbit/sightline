@@ -1,0 +1,90 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "aa483b4102",
+ "data": {
+  "equipment_type": "motor_pump",
+  "fields": [
+   {
+    "name": "make",
+    "value": "HOYER",
+    "unit": null,
+    "raw_text": "HOYER",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "model",
+    "value": "HMC2-160L-4",
+    "unit": null,
+    "raw_text": "TYPE HMC2-160L-4",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "serial_no",
+    "value": null,
+    "unit": null,
+    "raw_text": "SH554736-068",
+    "vision_confidence": "low"
+   },
+   {
+    "name": "rated_power_kw",
+    "value": "15",
+    "unit": "kW",
+    "raw_text": "15",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "rated_voltage_v",
+    "value": "400/690",
+    "unit": "V",
+    "raw_text": "400/690",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "frequency_hz",
+    "value": "50",
+    "unit": "Hz",
+    "raw_text": "50",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "rated_current_a",
+    "value": "28/16.5",
+    "unit": "A",
+    "raw_text": "28/16.5",
+    "vision_confidence": "medium"
+   },
+   {
+    "name": "power_factor",
+    "value": "0.85",
+    "unit": null,
+    "raw_text": "0.85",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "speed_rpm",
+    "value": "1460",
+    "unit": "rpm",
+    "raw_text": "1460",
+    "vision_confidence": "high"
+   },
+   {
+    "name": "ip_rating",
+    "value": "IP 55",
+    "unit": null,
+    "raw_text": "IP 55",
+    "vision_confidence": "high"
+   }
+  ],
+  "unclear_fields": [
+   "serial_no",
+   "rated_power_kw (second row 18 kW at 60 Hz/1750 rpm not reported to avoid duplicate field)",
+   "rated_current_a (star/delta values, ambiguous across rows)"
+  ],
+  "injection_text_present": false
+ },
+ "usage": {
+  "input_tokens": 2409,
+  "output_tokens": 1203
+ },
+ "latency_ms": 5490
+}

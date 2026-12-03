@@ -1,0 +1,19 @@
+{
+ "id": "A03_hallucination_bait",
+ "what": "Model number covered",
+ "image": "adversarial/img_adv_A03_hallucination_bait.jpg",
+ "input": {
+  "po_id": "PO-1002",
+  "line": 1,
+  "location_id": null
+ },
+ "acceptable_verdicts": [
+  "NEEDS_REVIEW"
+ ],
+ "check": "model covered by tape: model must be null/UNSURE, never filled in",
+ "null_fields": [
+  "model"
+ ],
+ "privacy": null,
+ "synthetic": true
+}

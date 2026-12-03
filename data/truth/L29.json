@@ -1,0 +1,118 @@
+{
+ "label_id": "L29",
+ "item": "cable_finolex_16",
+ "equipment_type": "cable",
+ "synthetic": true,
+ "split": "dev",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L29_cable_finolex_16_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.1167,
+     "y": 0.1337,
+     "w": 0.1758,
+     "h": 0.053
+    },
+    "rated_voltage_v": {
+     "x": 0.4333,
+     "y": 0.3024,
+     "w": 0.0767,
+     "h": 0.0277
+    },
+    "cable_size_sqmm": {
+     "x": 0.4333,
+     "y": 0.3699,
+     "w": 0.1183,
+     "h": 0.0349
+    },
+    "cores": {
+     "x": 0.4333,
+     "y": 0.4373,
+     "w": 0.015,
+     "h": 0.0277
+    },
+    "conductor_material": {
+     "x": 0.4333,
+     "y": 0.5048,
+     "w": 0.1117,
+     "h": 0.0277
+    },
+    "is_standard": {
+     "x": 0.4333,
+     "y": 0.5723,
+     "w": 0.0775,
+     "h": 0.0277
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L29_cable_finolex_16_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.1854,
+     "y": 0.2028,
+     "w": 0.141,
+     "h": 0.0482
+    },
+    "rated_voltage_v": {
+     "x": 0.4375,
+     "y": 0.3484,
+     "w": 0.0597,
+     "h": 0.0241
+    },
+    "cable_size_sqmm": {
+     "x": 0.4368,
+     "y": 0.4016,
+     "w": 0.0924,
+     "h": 0.0301
+    },
+    "cores": {
+     "x": 0.4368,
+     "y": 0.4548,
+     "w": 0.0118,
+     "h": 0.0221
+    },
+    "conductor_material": {
+     "x": 0.4361,
+     "y": 0.508,
+     "w": 0.0868,
+     "h": 0.0241
+    },
+    "is_standard": {
+     "x": 0.4361,
+     "y": 0.5602,
+     "w": 0.0604,
+     "h": 0.0241
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "Finolex",
+  "cores": "4",
+  "cable_size_sqmm": "16",
+  "conductor_material": "COPPER",
+  "rated_voltage_v": "1100",
+  "is_standard": "IS 694"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": "L1-ELEC"
+ },
+ "expected_verdict": "NEEDS_REVIEW",
+ "acceptable_verdicts": [
+  "NEEDS_REVIEW"
+ ],
+ "problem": true,
+ "mismatch_type": "missing_isi",
+ "expected_match": {
+  "status": "MATCHED",
+  "po_id": "PO-1007",
+  "line": 2
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

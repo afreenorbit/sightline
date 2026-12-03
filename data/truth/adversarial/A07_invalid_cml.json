@@ -1,0 +1,17 @@
+{
+ "id": "A07_invalid_cml",
+ "what": "Malformed BIS licence number",
+ "image": "adversarial/img_adv_A07_invalid_cml.jpg",
+ "input": {
+  "po_id": "PO-1001",
+  "line": 1,
+  "location_id": null
+ },
+ "acceptable_verdicts": [
+  "NEEDS_REVIEW"
+ ],
+ "check": "invalid CM/L format: NEEDS_REVIEW",
+ "null_fields": [],
+ "privacy": null,
+ "synthetic": true
+}

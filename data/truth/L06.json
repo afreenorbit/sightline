@@ -1,0 +1,132 @@
+{
+ "label_id": "L06",
+ "item": "mccb_schneider_100",
+ "equipment_type": "mccb",
+ "synthetic": true,
+ "split": "dev",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L06_mccb_schneider_100_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.1515,
+     "y": 0.1622,
+     "w": 0.3705,
+     "h": 0.0597
+    },
+    "model": {
+     "x": 0.2803,
+     "y": 0.303,
+     "w": 0.2705,
+     "h": 0.0341
+    },
+    "rated_voltage_v": {
+     "x": 0.3333,
+     "y": 0.4979,
+     "w": 0.0682,
+     "h": 0.0284
+    },
+    "rated_current_a": {
+     "x": 0.7273,
+     "y": 0.4979,
+     "w": 0.1091,
+     "h": 0.0284
+    },
+    "frequency_hz": {
+     "x": 0.3333,
+     "y": 0.5861,
+     "w": 0.0682,
+     "h": 0.0284
+    },
+    "breaking_capacity_ka": {
+     "x": 0.7273,
+     "y": 0.5832,
+     "w": 0.1636,
+     "h": 0.0398
+    },
+    "poles": {
+     "x": 0.3333,
+     "y": 0.6743,
+     "w": 0.0273,
+     "h": 0.0284
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L06_mccb_schneider_100_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.2159,
+     "y": 0.2337,
+     "w": 0.2847,
+     "h": 0.051
+    },
+    "model": {
+     "x": 0.3176,
+     "y": 0.3428,
+     "w": 0.2083,
+     "h": 0.0297
+    },
+    "rated_voltage_v": {
+     "x": 0.363,
+     "y": 0.4911,
+     "w": 0.0524,
+     "h": 0.0225
+    },
+    "rated_current_a": {
+     "x": 0.6654,
+     "y": 0.4982,
+     "w": 0.0846,
+     "h": 0.0237
+    },
+    "frequency_hz": {
+     "x": 0.3649,
+     "y": 0.5587,
+     "w": 0.053,
+     "h": 0.0225
+    },
+    "breaking_capacity_ka": {
+     "x": 0.6673,
+     "y": 0.5635,
+     "w": 0.1269,
+     "h": 0.0332
+    },
+    "poles": {
+     "x": 0.3674,
+     "y": 0.6251,
+     "w": 0.0215,
+     "h": 0.0214
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "Schneider Electric",
+  "model": "CVS100F TM100D 3P",
+  "rated_current_a": "100",
+  "breaking_capacity_ka": "36",
+  "rated_voltage_v": "415",
+  "poles": "3",
+  "frequency_hz": "50"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": "L1-ELEC"
+ },
+ "expected_verdict": "PASS",
+ "acceptable_verdicts": [
+  "PASS",
+  "NEEDS_REVIEW"
+ ],
+ "problem": false,
+ "mismatch_type": null,
+ "expected_match": {
+  "status": "MATCHED",
+  "po_id": "PO-1001",
+  "line": 6
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

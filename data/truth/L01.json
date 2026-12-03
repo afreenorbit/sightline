@@ -1,0 +1,237 @@
+{
+ "label_id": "L01",
+ "item": "mcb_siemens_c16",
+ "equipment_type": "mcb",
+ "synthetic": true,
+ "split": "dev",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L01_mcb_siemens_c16_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.25,
+     "y": 0.1179,
+     "w": 0.4972,
+     "h": 0.0325
+    },
+    "model": {
+     "x": 0.3056,
+     "y": 0.1789,
+     "w": 0.3917,
+     "h": 0.0244
+    },
+    "trip_curve": {
+     "x": 0.225,
+     "y": 0.2368,
+     "w": 0.3278,
+     "h": 0.0488
+    },
+    "rated_current_a": {
+     "x": 0.225,
+     "y": 0.2368,
+     "w": 0.3278,
+     "h": 0.0488
+    },
+    "poles": {
+     "x": 0.6611,
+     "y": 0.2449,
+     "w": 0.1222,
+     "h": 0.0264
+    },
+    "rated_voltage_v": {
+     "x": 0.2944,
+     "y": 0.3211,
+     "w": 0.4111,
+     "h": 0.0224
+    },
+    "breaking_capacity_ka": {
+     "x": 0.3944,
+     "y": 0.6341,
+     "w": 0.2111,
+     "h": 0.0254
+    },
+    "is_standard": {
+     "x": 0.2722,
+     "y": 0.6982,
+     "w": 0.4528,
+     "h": 0.0173
+    },
+    "isi_mark_present": {
+     "x": 0.3444,
+     "y": 0.7297,
+     "w": 0.3111,
+     "h": 0.0711
+    },
+    "cml_number": {
+     "x": 0.2278,
+     "y": 0.815,
+     "w": 0.5417,
+     "h": 0.0183
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L01_mcb_siemens_c16_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.3102,
+     "y": 0.2008,
+     "w": 0.3773,
+     "h": 0.0297
+    },
+    "model": {
+     "x": 0.3542,
+     "y": 0.2492,
+     "w": 0.2963,
+     "h": 0.022
+    },
+    "trip_curve": {
+     "x": 0.294,
+     "y": 0.2941,
+     "w": 0.25,
+     "h": 0.0407
+    },
+    "rated_current_a": {
+     "x": 0.294,
+     "y": 0.2941,
+     "w": 0.25,
+     "h": 0.0407
+    },
+    "poles": {
+     "x": 0.625,
+     "y": 0.3034,
+     "w": 0.0903,
+     "h": 0.0212
+    },
+    "rated_voltage_v": {
+     "x": 0.3495,
+     "y": 0.361,
+     "w": 0.3102,
+     "h": 0.0195
+    },
+    "breaking_capacity_ka": {
+     "x": 0.4306,
+     "y": 0.6076,
+     "w": 0.1597,
+     "h": 0.0212
+    },
+    "is_standard": {
+     "x": 0.338,
+     "y": 0.6576,
+     "w": 0.3449,
+     "h": 0.0161
+    },
+    "isi_mark_present": {
+     "x": 0.3935,
+     "y": 0.6831,
+     "w": 0.2384,
+     "h": 0.0585
+    },
+    "cml_number": {
+     "x": 0.3056,
+     "y": 0.7492,
+     "w": 0.412,
+     "h": 0.0195
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L01_mcb_siemens_c16_hard.jpg",
+   "variant": "hard",
+   "field_boxes": {
+    "make": {
+     "x": 0.3333,
+     "y": 0.2244,
+     "w": 0.3141,
+     "h": 0.0446
+    },
+    "model": {
+     "x": 0.3675,
+     "y": 0.2729,
+     "w": 0.2479,
+     "h": 0.0336
+    },
+    "trip_curve": {
+     "x": 0.3184,
+     "y": 0.3127,
+     "w": 0.2051,
+     "h": 0.0493
+    },
+    "rated_current_a": {
+     "x": 0.3184,
+     "y": 0.3127,
+     "w": 0.2051,
+     "h": 0.0493
+    },
+    "poles": {
+     "x": 0.5919,
+     "y": 0.3362,
+     "w": 0.0769,
+     "h": 0.0242
+    },
+    "rated_voltage_v": {
+     "x": 0.3632,
+     "y": 0.3784,
+     "w": 0.2564,
+     "h": 0.0328
+    },
+    "breaking_capacity_ka": {
+     "x": 0.4252,
+     "y": 0.6099,
+     "w": 0.1303,
+     "h": 0.0266
+    },
+    "is_standard": {
+     "x": 0.3526,
+     "y": 0.6505,
+     "w": 0.2756,
+     "h": 0.0305
+    },
+    "isi_mark_present": {
+     "x": 0.3953,
+     "y": 0.6755,
+     "w": 0.1902,
+     "h": 0.0625
+    },
+    "cml_number": {
+     "x": 0.3269,
+     "y": 0.731,
+     "w": 0.3269,
+     "h": 0.0344
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "Siemens",
+  "model": "5SL6116-7",
+  "rated_current_a": "16",
+  "trip_curve": "C",
+  "rated_voltage_v": "230/400",
+  "breaking_capacity_ka": "6",
+  "poles": "1",
+  "is_standard": "IS/IEC 60898-1",
+  "isi_mark_present": "yes",
+  "cml_number": "CM/L-9100004521"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": "DB-L1-01"
+ },
+ "expected_verdict": "PASS",
+ "acceptable_verdicts": [
+  "PASS",
+  "NEEDS_REVIEW"
+ ],
+ "problem": false,
+ "mismatch_type": null,
+ "expected_match": {
+  "status": "MATCHED",
+  "po_id": "PO-1001",
+  "line": 1
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

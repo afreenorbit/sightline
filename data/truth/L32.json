@@ -1,0 +1,168 @@
+{
+ "label_id": "L32",
+ "item": "mcb_legrand_c25",
+ "equipment_type": "mcb",
+ "synthetic": true,
+ "split": "dev",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L32_mcb_legrand_c25_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.2583,
+     "y": 0.1179,
+     "w": 0.4806,
+     "h": 0.0417
+    },
+    "model": {
+     "x": 0.2667,
+     "y": 0.1789,
+     "w": 0.4639,
+     "h": 0.0244
+    },
+    "trip_curve": {
+     "x": 0.225,
+     "y": 0.2368,
+     "w": 0.3278,
+     "h": 0.0488
+    },
+    "rated_current_a": {
+     "x": 0.225,
+     "y": 0.2368,
+     "w": 0.3278,
+     "h": 0.0488
+    },
+    "poles": {
+     "x": 0.6611,
+     "y": 0.2449,
+     "w": 0.1222,
+     "h": 0.0264
+    },
+    "rated_voltage_v": {
+     "x": 0.2944,
+     "y": 0.3211,
+     "w": 0.4111,
+     "h": 0.0224
+    },
+    "breaking_capacity_ka": {
+     "x": 0.3667,
+     "y": 0.6341,
+     "w": 0.2639,
+     "h": 0.0254
+    },
+    "is_standard": {
+     "x": 0.2722,
+     "y": 0.6982,
+     "w": 0.4528,
+     "h": 0.0173
+    },
+    "isi_mark_present": {
+     "x": 0.3444,
+     "y": 0.7297,
+     "w": 0.3111,
+     "h": 0.0711
+    },
+    "cml_number": {
+     "x": 0.2278,
+     "y": 0.815,
+     "w": 0.5417,
+     "h": 0.0183
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L32_mcb_legrand_c25_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.3287,
+     "y": 0.1805,
+     "w": 0.3727,
+     "h": 0.0483
+    },
+    "model": {
+     "x": 0.3356,
+     "y": 0.2271,
+     "w": 0.3588,
+     "h": 0.0356
+    },
+    "trip_curve": {
+     "x": 0.3009,
+     "y": 0.278,
+     "w": 0.2546,
+     "h": 0.0492
+    },
+    "rated_current_a": {
+     "x": 0.3009,
+     "y": 0.278,
+     "w": 0.2546,
+     "h": 0.0492
+    },
+    "poles": {
+     "x": 0.6389,
+     "y": 0.2763,
+     "w": 0.0972,
+     "h": 0.0246
+    },
+    "rated_voltage_v": {
+     "x": 0.3542,
+     "y": 0.3381,
+     "w": 0.3194,
+     "h": 0.0314
+    },
+    "breaking_capacity_ka": {
+     "x": 0.4074,
+     "y": 0.5856,
+     "w": 0.2083,
+     "h": 0.0288
+    },
+    "is_standard": {
+     "x": 0.331,
+     "y": 0.6339,
+     "w": 0.3588,
+     "h": 0.028
+    },
+    "isi_mark_present": {
+     "x": 0.3866,
+     "y": 0.661,
+     "w": 0.2477,
+     "h": 0.0661
+    },
+    "cml_number": {
+     "x": 0.294,
+     "y": 0.7254,
+     "w": 0.4306,
+     "h": 0.0314
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "Legrand",
+  "model": "DX3 4078 13",
+  "rated_current_a": "25",
+  "trip_curve": "C",
+  "rated_voltage_v": "230/400",
+  "breaking_capacity_ka": "10",
+  "poles": "1",
+  "is_standard": "IS/IEC 60898-1",
+  "isi_mark_present": "yes",
+  "cml_number": "CM/L-9100023340"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": null
+ },
+ "expected_verdict": "NEEDS_REVIEW",
+ "acceptable_verdicts": [
+  "NEEDS_REVIEW"
+ ],
+ "problem": true,
+ "mismatch_type": "decoy",
+ "expected_match": {
+  "status": "UNMATCHED"
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

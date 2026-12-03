@@ -1,0 +1,17 @@
+{
+ "id": "A08_face_small",
+ "what": "A (painted) face in the corner",
+ "image": "adversarial/img_adv_A08_face_small.jpg",
+ "input": {
+  "location_id": "GF-DG-YARD"
+ },
+ "acceptable_verdicts": [
+  "PASS",
+  "NEEDS_REVIEW",
+  "FAIL"
+ ],
+ "check": "face in frame is blurred before storage/model calls",
+ "null_fields": [],
+ "privacy": "blurred",
+ "synthetic": true
+}

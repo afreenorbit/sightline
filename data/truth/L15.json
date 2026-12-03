@@ -1,0 +1,158 @@
+{
+ "label_id": "L15",
+ "item": "rccb_hager_40_30",
+ "equipment_type": "rccb",
+ "synthetic": true,
+ "split": "dev",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L15_rccb_hager_40_30_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.4282,
+     "y": 0.1179,
+     "w": 0.1447,
+     "h": 0.0417
+    },
+    "model": {
+     "x": 0.4259,
+     "y": 0.1789,
+     "w": 0.1481,
+     "h": 0.0244
+    },
+    "rated_current_a": {
+     "x": 0.3947,
+     "y": 0.2368,
+     "w": 0.1192,
+     "h": 0.0417
+    },
+    "poles": {
+     "x": 0.6134,
+     "y": 0.2449,
+     "w": 0.0509,
+     "h": 0.0264
+    },
+    "residual_current_ma": {
+     "x": 0.4097,
+     "y": 0.3211,
+     "w": 0.1806,
+     "h": 0.0254
+    },
+    "rated_voltage_v": {
+     "x": 0.4248,
+     "y": 0.3659,
+     "w": 0.1505,
+     "h": 0.0224
+    },
+    "is_standard": {
+     "x": 0.4329,
+     "y": 0.627,
+     "w": 0.1343,
+     "h": 0.0173
+    },
+    "isi_mark_present": {
+     "x": 0.4352,
+     "y": 0.6585,
+     "w": 0.1296,
+     "h": 0.0711
+    },
+    "cml_number": {
+     "x": 0.3785,
+     "y": 0.7439,
+     "w": 0.2431,
+     "h": 0.0213
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L15_rccb_hager_40_30_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.445,
+     "y": 0.1805,
+     "w": 0.112,
+     "h": 0.0339
+    },
+    "model": {
+     "x": 0.4431,
+     "y": 0.2288,
+     "w": 0.1149,
+     "h": 0.0203
+    },
+    "rated_current_a": {
+     "x": 0.4189,
+     "y": 0.2737,
+     "w": 0.0927,
+     "h": 0.0347
+    },
+    "poles": {
+     "x": 0.5898,
+     "y": 0.2831,
+     "w": 0.0396,
+     "h": 0.022
+    },
+    "residual_current_ma": {
+     "x": 0.4305,
+     "y": 0.3407,
+     "w": 0.1409,
+     "h": 0.0229
+    },
+    "rated_voltage_v": {
+     "x": 0.4421,
+     "y": 0.3763,
+     "w": 0.1178,
+     "h": 0.0203
+    },
+    "is_standard": {
+     "x": 0.4498,
+     "y": 0.5856,
+     "w": 0.1052,
+     "h": 0.0169
+    },
+    "isi_mark_present": {
+     "x": 0.4517,
+     "y": 0.611,
+     "w": 0.1023,
+     "h": 0.061
+    },
+    "cml_number": {
+     "x": 0.4073,
+     "y": 0.678,
+     "w": 0.1911,
+     "h": 0.0246
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "Hager",
+  "model": "CDA440D",
+  "rated_current_a": "40",
+  "residual_current_ma": "30",
+  "rated_voltage_v": "230/400",
+  "poles": "4",
+  "is_standard": "IS 12640-1",
+  "isi_mark_present": "yes",
+  "cml_number": "CM/L-9100012036"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": "DB-L2-01"
+ },
+ "expected_verdict": "PASS",
+ "acceptable_verdicts": [
+  "PASS",
+  "NEEDS_REVIEW"
+ ],
+ "problem": false,
+ "mismatch_type": null,
+ "expected_match": {
+  "status": "MATCHED",
+  "po_id": "PO-1001",
+  "line": 9
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

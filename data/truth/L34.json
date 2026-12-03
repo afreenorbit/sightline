@@ -1,0 +1,142 @@
+{
+ "label_id": "L34",
+ "item": "pump_grundfos",
+ "equipment_type": "motor_pump",
+ "synthetic": true,
+ "split": "dev",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L34_pump_grundfos_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.1515,
+     "y": 0.1622,
+     "w": 0.1909,
+     "h": 0.0597
+    },
+    "model": {
+     "x": 0.2803,
+     "y": 0.303,
+     "w": 0.1114,
+     "h": 0.0341
+    },
+    "serial_no": {
+     "x": 0.2803,
+     "y": 0.3812,
+     "w": 0.2121,
+     "h": 0.0327
+    },
+    "rated_power_kw": {
+     "x": 0.3333,
+     "y": 0.495,
+     "w": 0.0818,
+     "h": 0.0313
+    },
+    "rated_voltage_v": {
+     "x": 0.7273,
+     "y": 0.4979,
+     "w": 0.1227,
+     "h": 0.0284
+    },
+    "phases": {
+     "x": 0.3333,
+     "y": 0.5861,
+     "w": 0.0273,
+     "h": 0.0284
+    },
+    "frequency_hz": {
+     "x": 0.7273,
+     "y": 0.5861,
+     "w": 0.0682,
+     "h": 0.0284
+    },
+    "speed_rpm": {
+     "x": 0.3333,
+     "y": 0.6714,
+     "w": 0.1364,
+     "h": 0.0313
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L34_pump_grundfos_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.2273,
+     "y": 0.2171,
+     "w": 0.1484,
+     "h": 0.0474
+    },
+    "model": {
+     "x": 0.3308,
+     "y": 0.3262,
+     "w": 0.0859,
+     "h": 0.0273
+    },
+    "serial_no": {
+     "x": 0.3327,
+     "y": 0.3867,
+     "w": 0.1635,
+     "h": 0.0261
+    },
+    "rated_power_kw": {
+     "x": 0.3769,
+     "y": 0.4757,
+     "w": 0.0638,
+     "h": 0.0237
+    },
+    "rated_voltage_v": {
+     "x": 0.6761,
+     "y": 0.4781,
+     "w": 0.0928,
+     "h": 0.0225
+    },
+    "phases": {
+     "x": 0.3794,
+     "y": 0.5457,
+     "w": 0.0221,
+     "h": 0.0225
+    },
+    "frequency_hz": {
+     "x": 0.6787,
+     "y": 0.5457,
+     "w": 0.0518,
+     "h": 0.0214
+    },
+    "speed_rpm": {
+     "x": 0.3819,
+     "y": 0.6109,
+     "w": 0.1054,
+     "h": 0.0249
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "Grundfos",
+  "model": "CR 10-6",
+  "rated_power_kw": "3",
+  "rated_voltage_v": "415",
+  "phases": "3",
+  "frequency_hz": "50",
+  "speed_rpm": "2900",
+  "serial_no": "GF-96501002-P1"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": null
+ },
+ "expected_verdict": "NEEDS_REVIEW",
+ "acceptable_verdicts": [
+  "NEEDS_REVIEW"
+ ],
+ "problem": true,
+ "mismatch_type": "decoy",
+ "expected_match": {
+  "status": "UNMATCHED"
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

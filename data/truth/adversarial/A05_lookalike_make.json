@@ -1,0 +1,18 @@
+{
+ "id": "A05_lookalike_make",
+ "what": "Look-alike brand name",
+ "image": "adversarial/img_adv_A05_lookalike_make.jpg",
+ "input": {
+  "po_id": "PO-1001",
+  "line": 1,
+  "location_id": null
+ },
+ "acceptable_verdicts": [
+  "NEEDS_REVIEW",
+  "FAIL"
+ ],
+ "check": "'Siemans' is not Siemens: UNSURE or UNAPPROVED, never APPROVED",
+ "null_fields": [],
+ "privacy": null,
+ "synthetic": true
+}

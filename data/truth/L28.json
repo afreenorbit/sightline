@@ -1,0 +1,144 @@
+{
+ "label_id": "L28",
+ "item": "mcb_hager_c20",
+ "equipment_type": "mcb",
+ "synthetic": true,
+ "split": "dev",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L28_mcb_hager_c20_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.3278,
+     "y": 0.1179,
+     "w": 0.3472,
+     "h": 0.0417
+    },
+    "model": {
+     "x": 0.3444,
+     "y": 0.1789,
+     "w": 0.3083,
+     "h": 0.0244
+    },
+    "trip_curve": {
+     "x": 0.225,
+     "y": 0.2368,
+     "w": 0.3278,
+     "h": 0.0488
+    },
+    "rated_current_a": {
+     "x": 0.225,
+     "y": 0.2368,
+     "w": 0.3278,
+     "h": 0.0488
+    },
+    "poles": {
+     "x": 0.6611,
+     "y": 0.2449,
+     "w": 0.1222,
+     "h": 0.0264
+    },
+    "rated_voltage_v": {
+     "x": 0.3194,
+     "y": 0.3211,
+     "w": 0.3611,
+     "h": 0.0224
+    },
+    "breaking_capacity_ka": {
+     "x": 0.3944,
+     "y": 0.6341,
+     "w": 0.2111,
+     "h": 0.0254
+    },
+    "is_standard": {
+     "x": 0.2722,
+     "y": 0.6982,
+     "w": 0.4528,
+     "h": 0.0173
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L28_mcb_hager_c20_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.3912,
+     "y": 0.2144,
+     "w": 0.2685,
+     "h": 0.0398
+    },
+    "model": {
+     "x": 0.4028,
+     "y": 0.2619,
+     "w": 0.2407,
+     "h": 0.0254
+    },
+    "trip_curve": {
+     "x": 0.3102,
+     "y": 0.3034,
+     "w": 0.2546,
+     "h": 0.0449
+    },
+    "rated_current_a": {
+     "x": 0.3102,
+     "y": 0.3034,
+     "w": 0.2546,
+     "h": 0.0449
+    },
+    "poles": {
+     "x": 0.6481,
+     "y": 0.3195,
+     "w": 0.0972,
+     "h": 0.0237
+    },
+    "rated_voltage_v": {
+     "x": 0.3843,
+     "y": 0.3703,
+     "w": 0.2801,
+     "h": 0.0254
+    },
+    "breaking_capacity_ka": {
+     "x": 0.4398,
+     "y": 0.6119,
+     "w": 0.1644,
+     "h": 0.0254
+    },
+    "is_standard": {
+     "x": 0.3449,
+     "y": 0.6585,
+     "w": 0.3519,
+     "h": 0.0246
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "Hager",
+  "model": "MCN120",
+  "rated_current_a": "20",
+  "trip_curve": "C",
+  "rated_voltage_v": "230/400",
+  "breaking_capacity_ka": "6",
+  "poles": "1",
+  "is_standard": "IS/IEC 60898-1"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": "DB-L1-01"
+ },
+ "expected_verdict": "NEEDS_REVIEW",
+ "acceptable_verdicts": [
+  "NEEDS_REVIEW"
+ ],
+ "problem": true,
+ "mismatch_type": "missing_isi",
+ "expected_match": {
+  "status": "MATCHED",
+  "po_id": "PO-1001",
+  "line": 18
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

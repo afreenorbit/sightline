@@ -1,0 +1,3 @@
+line,item,category,qty,make,model,submittal_id,install_location,asset_tag,expected_delivery
+1,"Water cooled chiller 30XW-352 (cooling_capacity_tr=100, rated_voltage_v=415, phases=3, frequency_hz=50, refrigerant=R-134a)",chiller,1,Carrier,30XW-352,SUB-029,L3-PLANT,CHILLER-0401,2026-12-01
+2,"Water cooled chiller 30XW-352 (cooling_capacity_tr=100, rated_voltage_v=415, phases=3, frequency_hz=50, refrigerant=R-134a)",chiller,1,Carrier,30XW-352,SUB-051,L4-PLANT,CHILLER-0402,2026-12-01

@@ -1,0 +1,129 @@
+{
+ "label_id": "L33",
+ "item": "ac_daikin",
+ "equipment_type": "ac_unit",
+ "synthetic": true,
+ "split": "dev",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L33_ac_daikin_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.1515,
+     "y": 0.1736,
+     "w": 0.1273,
+     "h": 0.0653
+    },
+    "model": {
+     "x": 0.2803,
+     "y": 0.3296,
+     "w": 0.1432,
+     "h": 0.0382
+    },
+    "serial_no": {
+     "x": 0.2803,
+     "y": 0.4172,
+     "w": 0.197,
+     "h": 0.0366
+    },
+    "rated_voltage_v": {
+     "x": 0.3333,
+     "y": 0.5478,
+     "w": 0.1227,
+     "h": 0.0318
+    },
+    "phases": {
+     "x": 0.7273,
+     "y": 0.5478,
+     "w": 0.0545,
+     "h": 0.0318
+    },
+    "frequency_hz": {
+     "x": 0.3333,
+     "y": 0.6465,
+     "w": 0.0682,
+     "h": 0.0318
+    },
+    "refrigerant": {
+     "x": 0.7273,
+     "y": 0.6465,
+     "w": 0.0545,
+     "h": 0.0318
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L33_ac_daikin_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.2222,
+     "y": 0.2255,
+     "w": 0.1016,
+     "h": 0.0544
+    },
+    "model": {
+     "x": 0.3251,
+     "y": 0.3515,
+     "w": 0.113,
+     "h": 0.0332
+    },
+    "serial_no": {
+     "x": 0.3251,
+     "y": 0.4218,
+     "w": 0.1553,
+     "h": 0.0318
+    },
+    "rated_voltage_v": {
+     "x": 0.3668,
+     "y": 0.5279,
+     "w": 0.0966,
+     "h": 0.0252
+    },
+    "phases": {
+     "x": 0.6755,
+     "y": 0.5305,
+     "w": 0.0423,
+     "h": 0.0252
+    },
+    "frequency_hz": {
+     "x": 0.3668,
+     "y": 0.6061,
+     "w": 0.0543,
+     "h": 0.0265
+    },
+    "refrigerant": {
+     "x": 0.6755,
+     "y": 0.6088,
+     "w": 0.0423,
+     "h": 0.0252
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "Daikin",
+  "model": "RZF100CVM",
+  "rated_voltage_v": "230",
+  "phases": "1",
+  "frequency_hz": "50",
+  "refrigerant": "R-32",
+  "serial_no": "DK-2610-77812"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": null
+ },
+ "expected_verdict": "NEEDS_REVIEW",
+ "acceptable_verdicts": [
+  "NEEDS_REVIEW"
+ ],
+ "problem": true,
+ "mismatch_type": "decoy",
+ "expected_match": {
+  "status": "UNMATCHED"
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

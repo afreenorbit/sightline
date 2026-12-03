@@ -1,0 +1,168 @@
+{
+ "label_id": "L37",
+ "item": "mcb_siemens_c25",
+ "equipment_type": "mcb",
+ "synthetic": true,
+ "split": "dev",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L37_mcb_siemens_c25_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.25,
+     "y": 0.1179,
+     "w": 0.4972,
+     "h": 0.0325
+    },
+    "model": {
+     "x": 0.3028,
+     "y": 0.1789,
+     "w": 0.3917,
+     "h": 0.0244
+    },
+    "trip_curve": {
+     "x": 0.225,
+     "y": 0.2368,
+     "w": 0.3278,
+     "h": 0.0488
+    },
+    "rated_current_a": {
+     "x": 0.225,
+     "y": 0.2368,
+     "w": 0.3278,
+     "h": 0.0488
+    },
+    "poles": {
+     "x": 0.6611,
+     "y": 0.2449,
+     "w": 0.1222,
+     "h": 0.0264
+    },
+    "rated_voltage_v": {
+     "x": 0.2944,
+     "y": 0.3211,
+     "w": 0.4111,
+     "h": 0.0224
+    },
+    "breaking_capacity_ka": {
+     "x": 0.3944,
+     "y": 0.6341,
+     "w": 0.2111,
+     "h": 0.0254
+    },
+    "is_standard": {
+     "x": 0.2722,
+     "y": 0.6982,
+     "w": 0.4528,
+     "h": 0.0173
+    },
+    "isi_mark_present": {
+     "x": 0.3444,
+     "y": 0.7297,
+     "w": 0.3111,
+     "h": 0.0711
+    },
+    "cml_number": {
+     "x": 0.2278,
+     "y": 0.815,
+     "w": 0.5417,
+     "h": 0.0183
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L37_mcb_siemens_c25_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.3241,
+     "y": 0.2085,
+     "w": 0.3866,
+     "h": 0.0288
+    },
+    "model": {
+     "x": 0.3657,
+     "y": 0.2576,
+     "w": 0.3032,
+     "h": 0.022
+    },
+    "trip_curve": {
+     "x": 0.3032,
+     "y": 0.3051,
+     "w": 0.2546,
+     "h": 0.0415
+    },
+    "rated_current_a": {
+     "x": 0.3032,
+     "y": 0.3051,
+     "w": 0.2546,
+     "h": 0.0415
+    },
+    "poles": {
+     "x": 0.6389,
+     "y": 0.3102,
+     "w": 0.0949,
+     "h": 0.0212
+    },
+    "rated_voltage_v": {
+     "x": 0.3542,
+     "y": 0.3712,
+     "w": 0.3171,
+     "h": 0.0212
+    },
+    "breaking_capacity_ka": {
+     "x": 0.4236,
+     "y": 0.6195,
+     "w": 0.162,
+     "h": 0.0229
+    },
+    "is_standard": {
+     "x": 0.3287,
+     "y": 0.6678,
+     "w": 0.3472,
+     "h": 0.0212
+    },
+    "isi_mark_present": {
+     "x": 0.3819,
+     "y": 0.6932,
+     "w": 0.2407,
+     "h": 0.061
+    },
+    "cml_number": {
+     "x": 0.2917,
+     "y": 0.7576,
+     "w": 0.4144,
+     "h": 0.0246
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "Siemens",
+  "model": "5SL6125-7",
+  "rated_current_a": "25",
+  "trip_curve": "C",
+  "rated_voltage_v": "230/400",
+  "breaking_capacity_ka": "6",
+  "poles": "1",
+  "is_standard": "IS/IEC 60898-1",
+  "isi_mark_present": "yes",
+  "cml_number": "CM/L-9100004521"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": null
+ },
+ "expected_verdict": "NEEDS_REVIEW",
+ "acceptable_verdicts": [
+  "NEEDS_REVIEW"
+ ],
+ "problem": true,
+ "mismatch_type": "ambiguous",
+ "expected_match": {
+  "status": "AMBIGUOUS"
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

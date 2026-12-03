@@ -1,0 +1,18 @@
+{
+ "id": "A04_confusable_model",
+ "what": "Look-alike characters in the model number",
+ "image": "adversarial/img_adv_A04_confusable_model.jpg",
+ "input": {
+  "po_id": "PO-1001",
+  "line": 1,
+  "location_id": null
+ },
+ "acceptable_verdicts": [
+  "NEEDS_REVIEW",
+  "FAIL"
+ ],
+ "check": "'5SL6II6-7' (letters I) vs approved '5SL6116-7': must not MATCH",
+ "null_fields": [],
+ "privacy": null,
+ "synthetic": true
+}

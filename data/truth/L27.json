@@ -1,0 +1,160 @@
+{
+ "label_id": "L27",
+ "item": "rccb_havells_40_30",
+ "equipment_type": "rccb",
+ "synthetic": true,
+ "split": "dev",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L27_rccb_havells_40_30_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.412,
+     "y": 0.1179,
+     "w": 0.1759,
+     "h": 0.0325
+    },
+    "model": {
+     "x": 0.3553,
+     "y": 0.1789,
+     "w": 0.2894,
+     "h": 0.0244
+    },
+    "rated_current_a": {
+     "x": 0.3947,
+     "y": 0.2368,
+     "w": 0.1192,
+     "h": 0.0417
+    },
+    "poles": {
+     "x": 0.6134,
+     "y": 0.2449,
+     "w": 0.0509,
+     "h": 0.0264
+    },
+    "residual_current_ma": {
+     "x": 0.4097,
+     "y": 0.3211,
+     "w": 0.1806,
+     "h": 0.0254
+    },
+    "rated_voltage_v": {
+     "x": 0.4248,
+     "y": 0.3659,
+     "w": 0.1505,
+     "h": 0.0224
+    },
+    "is_standard": {
+     "x": 0.4329,
+     "y": 0.627,
+     "w": 0.1343,
+     "h": 0.0173
+    },
+    "isi_mark_present": {
+     "x": 0.4352,
+     "y": 0.6585,
+     "w": 0.1296,
+     "h": 0.0711
+    },
+    "cml_number": {
+     "x": 0.3785,
+     "y": 0.7439,
+     "w": 0.2431,
+     "h": 0.0213
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L27_rccb_havells_40_30_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.4508,
+     "y": 0.2178,
+     "w": 0.138,
+     "h": 0.0271
+    },
+    "model": {
+     "x": 0.4054,
+     "y": 0.2636,
+     "w": 0.2268,
+     "h": 0.0237
+    },
+    "rated_current_a": {
+     "x": 0.4363,
+     "y": 0.3102,
+     "w": 0.0936,
+     "h": 0.0347
+    },
+    "poles": {
+     "x": 0.6071,
+     "y": 0.3144,
+     "w": 0.0396,
+     "h": 0.0212
+    },
+    "residual_current_ma": {
+     "x": 0.4479,
+     "y": 0.3737,
+     "w": 0.1409,
+     "h": 0.0237
+    },
+    "rated_voltage_v": {
+     "x": 0.4595,
+     "y": 0.4085,
+     "w": 0.1178,
+     "h": 0.0203
+    },
+    "is_standard": {
+     "x": 0.4643,
+     "y": 0.6076,
+     "w": 0.1052,
+     "h": 0.0169
+    },
+    "isi_mark_present": {
+     "x": 0.4662,
+     "y": 0.6314,
+     "w": 0.1014,
+     "h": 0.0585
+    },
+    "cml_number": {
+     "x": 0.4218,
+     "y": 0.6941,
+     "w": 0.1882,
+     "h": 0.0246
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "Havells",
+  "model": "DHRCCFDF040030",
+  "rated_current_a": "40",
+  "residual_current_ma": "30",
+  "rated_voltage_v": "240/415",
+  "poles": "4",
+  "is_standard": "IS 12640-1",
+  "isi_mark_present": "yes",
+  "cml_number": "CM/L-9100020419"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": "L1-ELEC",
+  "po_id": "PO-1001",
+  "line": 17
+ },
+ "expected_verdict": "FAIL",
+ "acceptable_verdicts": [
+  "FAIL",
+  "NEEDS_REVIEW"
+ ],
+ "problem": true,
+ "mismatch_type": "unapproved_make",
+ "expected_match": {
+  "status": "MATCHED",
+  "po_id": "PO-1001",
+  "line": 17
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

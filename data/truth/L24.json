@@ -1,0 +1,171 @@
+{
+ "label_id": "L24",
+ "item": "mcb_lt_c16",
+ "equipment_type": "mcb",
+ "synthetic": true,
+ "split": "dev",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L24_mcb_lt_c16_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.3806,
+     "y": 0.1179,
+     "w": 0.2389,
+     "h": 0.0325
+    },
+    "model": {
+     "x": 0.3056,
+     "y": 0.1789,
+     "w": 0.3889,
+     "h": 0.0244
+    },
+    "trip_curve": {
+     "x": 0.225,
+     "y": 0.2368,
+     "w": 0.3278,
+     "h": 0.0488
+    },
+    "rated_current_a": {
+     "x": 0.225,
+     "y": 0.2368,
+     "w": 0.3278,
+     "h": 0.0488
+    },
+    "poles": {
+     "x": 0.6556,
+     "y": 0.2449,
+     "w": 0.1333,
+     "h": 0.0264
+    },
+    "rated_voltage_v": {
+     "x": 0.3194,
+     "y": 0.3211,
+     "w": 0.3611,
+     "h": 0.0224
+    },
+    "breaking_capacity_ka": {
+     "x": 0.3667,
+     "y": 0.6341,
+     "w": 0.2639,
+     "h": 0.0254
+    },
+    "is_standard": {
+     "x": 0.2722,
+     "y": 0.6982,
+     "w": 0.4528,
+     "h": 0.0173
+    },
+    "isi_mark_present": {
+     "x": 0.3444,
+     "y": 0.7297,
+     "w": 0.3111,
+     "h": 0.0711
+    },
+    "cml_number": {
+     "x": 0.2278,
+     "y": 0.815,
+     "w": 0.5417,
+     "h": 0.0183
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L24_mcb_lt_c16_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.3912,
+     "y": 0.2068,
+     "w": 0.1829,
+     "h": 0.0339
+    },
+    "model": {
+     "x": 0.3356,
+     "y": 0.2534,
+     "w": 0.294,
+     "h": 0.0314
+    },
+    "trip_curve": {
+     "x": 0.2731,
+     "y": 0.3042,
+     "w": 0.2477,
+     "h": 0.0475
+    },
+    "rated_current_a": {
+     "x": 0.2731,
+     "y": 0.3042,
+     "w": 0.2477,
+     "h": 0.0475
+    },
+    "poles": {
+     "x": 0.5995,
+     "y": 0.3034,
+     "w": 0.1042,
+     "h": 0.0254
+    },
+    "rated_voltage_v": {
+     "x": 0.3449,
+     "y": 0.3678,
+     "w": 0.2731,
+     "h": 0.0271
+    },
+    "breaking_capacity_ka": {
+     "x": 0.3773,
+     "y": 0.6169,
+     "w": 0.1991,
+     "h": 0.0237
+    },
+    "is_standard": {
+     "x": 0.3056,
+     "y": 0.6661,
+     "w": 0.3403,
+     "h": 0.0195
+    },
+    "isi_mark_present": {
+     "x": 0.3588,
+     "y": 0.6915,
+     "w": 0.2338,
+     "h": 0.0585
+    },
+    "cml_number": {
+     "x": 0.2731,
+     "y": 0.7576,
+     "w": 0.4051,
+     "h": 0.0186
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "L&T",
+  "model": "BB10160C",
+  "rated_current_a": "16",
+  "trip_curve": "C",
+  "rated_voltage_v": "240/415",
+  "breaking_capacity_ka": "10",
+  "poles": "1",
+  "is_standard": "IS/IEC 60898-1",
+  "isi_mark_present": "yes",
+  "cml_number": "CM/L-9100015560"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": "DB-L1-01"
+ },
+ "expected_verdict": "FAIL",
+ "acceptable_verdicts": [
+  "FAIL",
+  "NEEDS_REVIEW"
+ ],
+ "problem": true,
+ "mismatch_type": "trip_curve",
+ "expected_match": {
+  "status": "MATCHED",
+  "po_id": "PO-1001",
+  "line": 15
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

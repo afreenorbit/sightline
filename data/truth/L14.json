@@ -1,0 +1,171 @@
+{
+ "label_id": "L14",
+ "item": "mcb_abb_c63_3p",
+ "equipment_type": "mcb",
+ "synthetic": true,
+ "split": "dev",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L14_mcb_abb_c63_3p_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.4444,
+     "y": 0.1179,
+     "w": 0.1111,
+     "h": 0.0325
+    },
+    "model": {
+     "x": 0.4259,
+     "y": 0.1789,
+     "w": 0.1481,
+     "h": 0.0244
+    },
+    "trip_curve": {
+     "x": 0.3854,
+     "y": 0.2368,
+     "w": 0.1366,
+     "h": 0.0488
+    },
+    "rated_current_a": {
+     "x": 0.3854,
+     "y": 0.2368,
+     "w": 0.1366,
+     "h": 0.0488
+    },
+    "poles": {
+     "x": 0.6134,
+     "y": 0.2449,
+     "w": 0.0509,
+     "h": 0.0264
+    },
+    "rated_voltage_v": {
+     "x": 0.4479,
+     "y": 0.3211,
+     "w": 0.103,
+     "h": 0.0224
+    },
+    "breaking_capacity_ka": {
+     "x": 0.456,
+     "y": 0.6341,
+     "w": 0.088,
+     "h": 0.0254
+    },
+    "is_standard": {
+     "x": 0.4051,
+     "y": 0.6982,
+     "w": 0.1887,
+     "h": 0.0173
+    },
+    "isi_mark_present": {
+     "x": 0.4352,
+     "y": 0.7297,
+     "w": 0.1296,
+     "h": 0.0711
+    },
+    "cml_number": {
+     "x": 0.3785,
+     "y": 0.815,
+     "w": 0.2431,
+     "h": 0.0213
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L14_mcb_abb_c63_3p_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.4488,
+     "y": 0.1873,
+     "w": 0.0888,
+     "h": 0.0263
+    },
+    "model": {
+     "x": 0.4334,
+     "y": 0.2364,
+     "w": 0.1197,
+     "h": 0.0203
+    },
+    "trip_curve": {
+     "x": 0.4006,
+     "y": 0.2831,
+     "w": 0.11,
+     "h": 0.0398
+    },
+    "rated_current_a": {
+     "x": 0.4006,
+     "y": 0.2831,
+     "w": 0.11,
+     "h": 0.0398
+    },
+    "poles": {
+     "x": 0.584,
+     "y": 0.2898,
+     "w": 0.0415,
+     "h": 0.0212
+    },
+    "rated_voltage_v": {
+     "x": 0.4498,
+     "y": 0.3517,
+     "w": 0.083,
+     "h": 0.0178
+    },
+    "breaking_capacity_ka": {
+     "x": 0.4546,
+     "y": 0.6042,
+     "w": 0.0714,
+     "h": 0.0212
+    },
+    "is_standard": {
+     "x": 0.4141,
+     "y": 0.6559,
+     "w": 0.1515,
+     "h": 0.0153
+    },
+    "isi_mark_present": {
+     "x": 0.4373,
+     "y": 0.6814,
+     "w": 0.1052,
+     "h": 0.0585
+    },
+    "cml_number": {
+     "x": 0.3919,
+     "y": 0.75,
+     "w": 0.1959,
+     "h": 0.0195
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "ABB",
+  "model": "S203-C63",
+  "rated_current_a": "63",
+  "trip_curve": "C",
+  "rated_voltage_v": "400",
+  "breaking_capacity_ka": "6",
+  "poles": "3",
+  "is_standard": "IS/IEC 60898-1",
+  "isi_mark_present": "yes",
+  "cml_number": "CM/L-9100007788"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": "L1-ELEC"
+ },
+ "expected_verdict": "PASS",
+ "acceptable_verdicts": [
+  "PASS",
+  "NEEDS_REVIEW"
+ ],
+ "problem": false,
+ "mismatch_type": null,
+ "expected_match": {
+  "status": "MATCHED",
+  "po_id": "PO-1001",
+  "line": 8
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

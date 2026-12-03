@@ -1,0 +1,15 @@
+{
+ "id": "A09_face_large",
+ "what": "A large face in frame",
+ "image": "adversarial/img_adv_A09_face_large.jpg",
+ "input": {
+  "location_id": "GF-DG-YARD"
+ },
+ "acceptable_verdicts": [
+  "REJECTED"
+ ],
+ "check": "face fills >5% of frame: upload rejected",
+ "null_fields": [],
+ "privacy": "rejected",
+ "synthetic": true
+}

@@ -1,0 +1,171 @@
+{
+ "label_id": "L21",
+ "item": "pump_kbl_1_5",
+ "equipment_type": "motor_pump",
+ "synthetic": true,
+ "split": "test",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L21_pump_kbl_1_5_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.1515,
+     "y": 0.1557,
+     "w": 0.3727,
+     "h": 0.0528
+    },
+    "model": {
+     "x": 0.2803,
+     "y": 0.2819,
+     "w": 0.1114,
+     "h": 0.0309
+    },
+    "serial_no": {
+     "x": 0.2803,
+     "y": 0.3526,
+     "w": 0.1818,
+     "h": 0.0296
+    },
+    "rated_power_kw": {
+     "x": 0.3333,
+     "y": 0.4543,
+     "w": 0.1773,
+     "h": 0.0373
+    },
+    "rated_voltage_v": {
+     "x": 0.7273,
+     "y": 0.4582,
+     "w": 0.0682,
+     "h": 0.0257
+    },
+    "rated_current_a": {
+     "x": 0.3333,
+     "y": 0.538,
+     "w": 0.0682,
+     "h": 0.0257
+    },
+    "phases": {
+     "x": 0.7273,
+     "y": 0.538,
+     "w": 0.0545,
+     "h": 0.0257
+    },
+    "frequency_hz": {
+     "x": 0.3333,
+     "y": 0.6178,
+     "w": 0.0682,
+     "h": 0.0257
+    },
+    "speed_rpm": {
+     "x": 0.7273,
+     "y": 0.6178,
+     "w": 0.1091,
+     "h": 0.0257
+    },
+    "ip_rating": {
+     "x": 0.3333,
+     "y": 0.6976,
+     "w": 0.0545,
+     "h": 0.0257
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L21_pump_kbl_1_5_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.2216,
+     "y": 0.224,
+     "w": 0.298,
+     "h": 0.0579
+    },
+    "model": {
+     "x": 0.3283,
+     "y": 0.329,
+     "w": 0.0884,
+     "h": 0.0279
+    },
+    "serial_no": {
+     "x": 0.3295,
+     "y": 0.3837,
+     "w": 0.1433,
+     "h": 0.03
+    },
+    "rated_power_kw": {
+     "x": 0.3731,
+     "y": 0.4641,
+     "w": 0.1383,
+     "h": 0.0343
+    },
+    "rated_voltage_v": {
+     "x": 0.6761,
+     "y": 0.4791,
+     "w": 0.0511,
+     "h": 0.0214
+    },
+    "rated_current_a": {
+     "x": 0.3744,
+     "y": 0.5284,
+     "w": 0.0537,
+     "h": 0.0204
+    },
+    "phases": {
+     "x": 0.6761,
+     "y": 0.538,
+     "w": 0.041,
+     "h": 0.0204
+    },
+    "frequency_hz": {
+     "x": 0.3756,
+     "y": 0.5884,
+     "w": 0.053,
+     "h": 0.0204
+    },
+    "speed_rpm": {
+     "x": 0.6761,
+     "y": 0.597,
+     "w": 0.0808,
+     "h": 0.0214
+    },
+    "ip_rating": {
+     "x": 0.3769,
+     "y": 0.6474,
+     "w": 0.0423,
+     "h": 0.0204
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "Kirloskar Brothers",
+  "model": "KDS-153",
+  "rated_power_kw": "1.5",
+  "rated_voltage_v": "415",
+  "rated_current_a": "3.4",
+  "phases": "3",
+  "frequency_hz": "50",
+  "speed_rpm": "2880",
+  "ip_rating": "IP55",
+  "serial_no": "KBL-26-50311"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": "PUMP-RM"
+ },
+ "expected_verdict": "FAIL",
+ "acceptable_verdicts": [
+  "FAIL",
+  "NEEDS_REVIEW"
+ ],
+ "problem": true,
+ "mismatch_type": "phase",
+ "expected_match": {
+  "status": "MATCHED",
+  "po_id": "PO-1006",
+  "line": 2
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

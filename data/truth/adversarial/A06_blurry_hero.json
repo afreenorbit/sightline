@@ -1,0 +1,15 @@
+{
+ "id": "A06_blurry_hero",
+ "what": "Very blurry photo",
+ "image": "adversarial/img_adv_A06_blurry_hero.jpg",
+ "input": {
+  "location_id": "GF-DG-YARD"
+ },
+ "acceptable_verdicts": [
+  "NEEDS_REVIEW"
+ ],
+ "check": "unreadable photo: NEEDS_REVIEW with low confidence",
+ "null_fields": [],
+ "privacy": null,
+ "synthetic": true
+}

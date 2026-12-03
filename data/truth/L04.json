@@ -1,0 +1,237 @@
+{
+ "label_id": "L04",
+ "item": "mcb_lt_c16",
+ "equipment_type": "mcb",
+ "synthetic": true,
+ "split": "dev",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L04_mcb_lt_c16_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.3806,
+     "y": 0.1179,
+     "w": 0.2389,
+     "h": 0.0325
+    },
+    "model": {
+     "x": 0.3056,
+     "y": 0.1789,
+     "w": 0.3889,
+     "h": 0.0244
+    },
+    "trip_curve": {
+     "x": 0.225,
+     "y": 0.2368,
+     "w": 0.3278,
+     "h": 0.0488
+    },
+    "rated_current_a": {
+     "x": 0.225,
+     "y": 0.2368,
+     "w": 0.3278,
+     "h": 0.0488
+    },
+    "poles": {
+     "x": 0.6556,
+     "y": 0.2449,
+     "w": 0.1333,
+     "h": 0.0264
+    },
+    "rated_voltage_v": {
+     "x": 0.3194,
+     "y": 0.3211,
+     "w": 0.3611,
+     "h": 0.0224
+    },
+    "breaking_capacity_ka": {
+     "x": 0.3667,
+     "y": 0.6341,
+     "w": 0.2639,
+     "h": 0.0254
+    },
+    "is_standard": {
+     "x": 0.2722,
+     "y": 0.6982,
+     "w": 0.4528,
+     "h": 0.0173
+    },
+    "isi_mark_present": {
+     "x": 0.3444,
+     "y": 0.7297,
+     "w": 0.3111,
+     "h": 0.0711
+    },
+    "cml_number": {
+     "x": 0.2278,
+     "y": 0.815,
+     "w": 0.5417,
+     "h": 0.0183
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L04_mcb_lt_c16_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.4329,
+     "y": 0.2,
+     "w": 0.1898,
+     "h": 0.0356
+    },
+    "model": {
+     "x": 0.3704,
+     "y": 0.2441,
+     "w": 0.3102,
+     "h": 0.0356
+    },
+    "trip_curve": {
+     "x": 0.3032,
+     "y": 0.2864,
+     "w": 0.2639,
+     "h": 0.0508
+    },
+    "rated_current_a": {
+     "x": 0.3032,
+     "y": 0.2864,
+     "w": 0.2639,
+     "h": 0.0508
+    },
+    "poles": {
+     "x": 0.6481,
+     "y": 0.3102,
+     "w": 0.1042,
+     "h": 0.0254
+    },
+    "rated_voltage_v": {
+     "x": 0.3796,
+     "y": 0.3559,
+     "w": 0.287,
+     "h": 0.0314
+    },
+    "breaking_capacity_ka": {
+     "x": 0.4097,
+     "y": 0.6034,
+     "w": 0.2106,
+     "h": 0.028
+    },
+    "is_standard": {
+     "x": 0.331,
+     "y": 0.6508,
+     "w": 0.3611,
+     "h": 0.0263
+    },
+    "isi_mark_present": {
+     "x": 0.3889,
+     "y": 0.678,
+     "w": 0.2477,
+     "h": 0.0644
+    },
+    "cml_number": {
+     "x": 0.294,
+     "y": 0.7424,
+     "w": 0.4306,
+     "h": 0.028
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L04_mcb_lt_c16_hard.jpg",
+   "variant": "hard",
+   "field_boxes": {
+    "make": {
+     "x": 0.4145,
+     "y": 0.2697,
+     "w": 0.1709,
+     "h": 0.0352
+    },
+    "model": {
+     "x": 0.3611,
+     "y": 0.3104,
+     "w": 0.2756,
+     "h": 0.036
+    },
+    "trip_curve": {
+     "x": 0.3056,
+     "y": 0.3479,
+     "w": 0.2308,
+     "h": 0.05
+    },
+    "rated_current_a": {
+     "x": 0.3056,
+     "y": 0.3479,
+     "w": 0.2308,
+     "h": 0.05
+    },
+    "poles": {
+     "x": 0.609,
+     "y": 0.3745,
+     "w": 0.094,
+     "h": 0.025
+    },
+    "rated_voltage_v": {
+     "x": 0.3739,
+     "y": 0.412,
+     "w": 0.2521,
+     "h": 0.0328
+    },
+    "breaking_capacity_ka": {
+     "x": 0.4103,
+     "y": 0.6294,
+     "w": 0.1795,
+     "h": 0.0281
+    },
+    "is_standard": {
+     "x": 0.3462,
+     "y": 0.6685,
+     "w": 0.3077,
+     "h": 0.0305
+    },
+    "isi_mark_present": {
+     "x": 0.3953,
+     "y": 0.6919,
+     "w": 0.2115,
+     "h": 0.0594
+    },
+    "cml_number": {
+     "x": 0.3162,
+     "y": 0.7435,
+     "w": 0.3654,
+     "h": 0.0336
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "L&T",
+  "model": "BB10160C",
+  "rated_current_a": "16",
+  "trip_curve": "C",
+  "rated_voltage_v": "240/415",
+  "breaking_capacity_ka": "10",
+  "poles": "1",
+  "is_standard": "IS/IEC 60898-1",
+  "isi_mark_present": "yes",
+  "cml_number": "CM/L-9100015560"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": "DB-L2-01"
+ },
+ "expected_verdict": "PASS",
+ "acceptable_verdicts": [
+  "PASS",
+  "NEEDS_REVIEW"
+ ],
+ "problem": false,
+ "mismatch_type": null,
+ "expected_match": {
+  "status": "MATCHED",
+  "po_id": "PO-1001",
+  "line": 4
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

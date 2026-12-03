@@ -1,0 +1,131 @@
+{
+ "label_id": "L30",
+ "item": "rccb_abb_40_30",
+ "equipment_type": "rccb",
+ "synthetic": true,
+ "split": "test",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L30_rccb_abb_40_30_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.4444,
+     "y": 0.1179,
+     "w": 0.1111,
+     "h": 0.0325
+    },
+    "model": {
+     "x": 0.3738,
+     "y": 0.1789,
+     "w": 0.2523,
+     "h": 0.0244
+    },
+    "rated_current_a": {
+     "x": 0.3947,
+     "y": 0.2368,
+     "w": 0.1192,
+     "h": 0.0417
+    },
+    "poles": {
+     "x": 0.6134,
+     "y": 0.2449,
+     "w": 0.0509,
+     "h": 0.0264
+    },
+    "residual_current_ma": {
+     "x": 0.4097,
+     "y": 0.3211,
+     "w": 0.1806,
+     "h": 0.0254
+    },
+    "rated_voltage_v": {
+     "x": 0.4144,
+     "y": 0.3659,
+     "w": 0.1713,
+     "h": 0.0224
+    },
+    "is_standard": {
+     "x": 0.4329,
+     "y": 0.627,
+     "w": 0.1343,
+     "h": 0.0173
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L30_rccb_abb_40_30_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.4826,
+     "y": 0.2025,
+     "w": 0.0878,
+     "h": 0.0246
+    },
+    "model": {
+     "x": 0.4257,
+     "y": 0.2475,
+     "w": 0.1988,
+     "h": 0.0203
+    },
+    "rated_current_a": {
+     "x": 0.4402,
+     "y": 0.2907,
+     "w": 0.0946,
+     "h": 0.0322
+    },
+    "poles": {
+     "x": 0.612,
+     "y": 0.2983,
+     "w": 0.0405,
+     "h": 0.0203
+    },
+    "residual_current_ma": {
+     "x": 0.4498,
+     "y": 0.3551,
+     "w": 0.1429,
+     "h": 0.0203
+    },
+    "rated_voltage_v": {
+     "x": 0.4517,
+     "y": 0.389,
+     "w": 0.1361,
+     "h": 0.0178
+    },
+    "is_standard": {
+     "x": 0.4585,
+     "y": 0.589,
+     "w": 0.1071,
+     "h": 0.0144
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "ABB",
+  "model": "F204 AC-40/0.03",
+  "rated_current_a": "40",
+  "residual_current_ma": "30",
+  "rated_voltage_v": "230/400",
+  "poles": "4",
+  "is_standard": "IS 12640-1"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": "DB-L2-01"
+ },
+ "expected_verdict": "NEEDS_REVIEW",
+ "acceptable_verdicts": [
+  "NEEDS_REVIEW"
+ ],
+ "problem": true,
+ "mismatch_type": "missing_isi",
+ "expected_match": {
+  "status": "MATCHED",
+  "po_id": "PO-1001",
+  "line": 19
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

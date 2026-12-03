@@ -1,0 +1,3117 @@
+{
+ "project_id": "demo_dc_extension",
+ "name": "DC-2 data-centre extension: electrical & mechanical (demo)",
+ "description": "Demo project built from the structure of public Indian institute electrical tenders. Approved makes are copied from IIT Kanpur's published list; PO lines, submittals, delivery notes and locations are synthetic.",
+ "disclosure": "Synthetic demo data. Labels are rendered by synth/render.py and marked SYNTHETIC TEST LABEL. Not real orders.",
+ "approved_makes": [
+  {
+   "category": "mcb",
+   "item": "Protection Device (MCB/RCCB/RCBO/ELCB)",
+   "makes": [
+    "Siemens",
+    "Hager",
+    "Schneider",
+    "Legrand",
+    "ABB",
+    "L&T"
+   ],
+   "source": {
+    "doc": "IITK List-of-approved-make-Electrical-Works.pdf (IIT Kanpur IWD, tender 13-AC-EE-2024-72)",
+    "page": 1,
+    "row": 12,
+    "url": "https://iitk.ac.in/iwd/file/2024/13-AC-EE-2024-72/List-of-approved-make-Electrical-Works.pdf"
+   }
+  },
+  {
+   "category": "rccb",
+   "item": "Protection Device (MCB/RCCB/RCBO/ELCB)",
+   "makes": [
+    "Siemens",
+    "Hager",
+    "Schneider",
+    "Legrand",
+    "ABB",
+    "L&T"
+   ],
+   "source": {
+    "doc": "IITK List-of-approved-make-Electrical-Works.pdf (IIT Kanpur IWD, tender 13-AC-EE-2024-72)",
+    "page": 1,
+    "row": 12,
+    "url": "https://iitk.ac.in/iwd/file/2024/13-AC-EE-2024-72/List-of-approved-make-Electrical-Works.pdf"
+   }
+  },
+  {
+   "category": "mccb",
+   "item": "MCCBs",
+   "makes": [
+    "Siemens",
+    "L&T",
+    "Schneider",
+    "Legrand",
+    "ABB"
+   ],
+   "source": {
+    "doc": "IITK List-of-approved-make-Electrical-Works.pdf (IIT Kanpur IWD, tender 13-AC-EE-2024-72)",
+    "page": 1,
+    "row": 16,
+    "url": "https://iitk.ac.in/iwd/file/2024/13-AC-EE-2024-72/List-of-approved-make-Electrical-Works.pdf"
+   }
+  },
+  {
+   "category": "panel",
+   "item": "Main LT Panels / MCC Panel",
+   "makes": [
+    "L&T",
+    "Siemens",
+    "Schneider",
+    "ABB",
+    "Legrand"
+   ],
+   "source": {
+    "doc": "IITK List-of-approved-make-Electrical-Works.pdf (IIT Kanpur IWD, tender 13-AC-EE-2024-72)",
+    "page": 3,
+    "row": 42,
+    "url": "https://iitk.ac.in/iwd/file/2024/13-AC-EE-2024-72/List-of-approved-make-Electrical-Works.pdf"
+   }
+  },
+  {
+   "category": "transformer",
+   "item": "HT/LT transformers",
+   "makes": [
+    "ABB",
+    "Schneider",
+    "CGL (Crompton Greaves Ltd.)"
+   ],
+   "source": {
+    "doc": "IITK List-of-approved-make-Electrical-Works.pdf (IIT Kanpur IWD, tender 13-AC-EE-2024-72)",
+    "page": 4,
+    "row": 78,
+    "url": "https://iitk.ac.in/iwd/file/2024/13-AC-EE-2024-72/List-of-approved-make-Electrical-Works.pdf"
+   }
+  },
+  {
+   "category": "dg_set",
+   "item": "DG Set",
+   "makes": [
+    "Sterling Generator",
+    "Kirlosker",
+    "Caterpillar",
+    "Cummins Power",
+    "Greaves Cotton"
+   ],
+   "source": {
+    "doc": "IITK List-of-approved-make-Electrical-Works.pdf (IIT Kanpur IWD, tender 13-AC-EE-2024-72)",
+    "page": 5,
+    "row": 96,
+    "url": "https://iitk.ac.in/iwd/file/2024/13-AC-EE-2024-72/List-of-approved-make-Electrical-Works.pdf"
+   }
+  },
+  {
+   "category": "cable",
+   "item": "1.1 KV aluminium armoured XLPE insulated and PVC sheathed cable (LT cable)",
+   "makes": [
+    "Havells",
+    "KEI",
+    "Finolex",
+    "Grandlay"
+   ],
+   "source": {
+    "doc": "IITK List-of-approved-make-Electrical-Works.pdf (IIT Kanpur IWD, tender 13-AC-EE-2024-72)",
+    "page": 2,
+    "row": 32,
+    "url": "https://iitk.ac.in/iwd/file/2024/13-AC-EE-2024-72/List-of-approved-make-Electrical-Works.pdf"
+   }
+  },
+  {
+   "category": "ups",
+   "item": "UPS systems (project specification, demo)",
+   "makes": [
+    "Vertiv",
+    "APC",
+    "Eaton",
+    "Delta"
+   ],
+   "source": {
+    "doc": "docs/project_spec_demo.md",
+    "page": 1,
+    "row": 1,
+    "note": "synthetic project spec written by the team"
+   }
+  },
+  {
+   "category": "chiller",
+   "item": "Water cooled chillers (project specification, demo)",
+   "makes": [
+    "Carrier",
+    "Daikin",
+    "Trane",
+    "Blue Star"
+   ],
+   "source": {
+    "doc": "docs/project_spec_demo.md",
+    "page": 1,
+    "row": 2,
+    "note": "synthetic project spec written by the team"
+   }
+  },
+  {
+   "category": "motor_pump",
+   "item": "Pumps and pump motors (project specification, demo)",
+   "makes": [
+    "Kirloskar Brothers",
+    "Grundfos",
+    "Crompton"
+   ],
+   "source": {
+    "doc": "docs/project_spec_demo.md",
+    "page": 1,
+    "row": 3,
+    "note": "synthetic project spec written by the team"
+   }
+  }
+ ],
+ "po_lines": [
+  {
+   "po_id": "PO-1001",
+   "line": 1,
+   "item": "MCB 5SL6116-7 (rated_current_a=16, trip_curve=C, rated_voltage_v=230/400, breaking_capacity_ka=6, poles=1, is_standard=IS/IEC 60898-1, isi_mark_present=yes)",
+   "category": "mcb",
+   "qty": 1,
+   "make": "Siemens",
+   "model": "5SL6116-7",
+   "submittal_id": "SUB-021",
+   "install_location": "DB-L1-01",
+   "asset_tag": "MCB-0101",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1001.csv",
+    "row": 1
+   }
+  },
+  {
+   "po_id": "PO-1001",
+   "line": 2,
+   "item": "MCB S201-C16 (rated_current_a=16, trip_curve=C, rated_voltage_v=230/400, breaking_capacity_ka=6, poles=1, is_standard=IS/IEC 60898-1, isi_mark_present=yes)",
+   "category": "mcb",
+   "qty": 1,
+   "make": "ABB",
+   "model": "S201-C16",
+   "submittal_id": "SUB-022",
+   "install_location": "DB-L1-01",
+   "asset_tag": "MCB-0102",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1001.csv",
+    "row": 2
+   }
+  },
+  {
+   "po_id": "PO-1001",
+   "line": 3,
+   "item": "MCB MCN116 (rated_current_a=16, trip_curve=C, rated_voltage_v=230/400, breaking_capacity_ka=6, poles=1, is_standard=IS/IEC 60898-1, isi_mark_present=yes)",
+   "category": "mcb",
+   "qty": 1,
+   "make": "Hager",
+   "model": "MCN116",
+   "submittal_id": "SUB-023",
+   "install_location": "DB-L2-01",
+   "asset_tag": "MCB-0103",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1001.csv",
+    "row": 3
+   }
+  },
+  {
+   "po_id": "PO-1001",
+   "line": 4,
+   "item": "MCB BB10160C (rated_current_a=16, trip_curve=C, rated_voltage_v=240/415, breaking_capacity_ka=10, poles=1, is_standard=IS/IEC 60898-1, isi_mark_present=yes)",
+   "category": "mcb",
+   "qty": 1,
+   "make": "L&T",
+   "model": "BB10160C",
+   "submittal_id": "SUB-024",
+   "install_location": "DB-L2-01",
+   "asset_tag": "MCB-0104",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1001.csv",
+    "row": 4
+   }
+  },
+  {
+   "po_id": "PO-1001",
+   "line": 5,
+   "item": "RCCB F204 AC-40/0.03 (rated_current_a=40, residual_current_ma=30, rated_voltage_v=230/400, poles=4, is_standard=IS 12640-1, isi_mark_present=yes)",
+   "category": "rccb",
+   "qty": 1,
+   "make": "ABB",
+   "model": "F204 AC-40/0.03",
+   "submittal_id": "SUB-025",
+   "install_location": "DB-L1-01",
+   "asset_tag": "RCCB-0105",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1001.csv",
+    "row": 5
+   }
+  },
+  {
+   "po_id": "PO-1001",
+   "line": 6,
+   "item": "MCCB CVS100F TM100D 3P (rated_current_a=100, breaking_capacity_ka=36, rated_voltage_v=415, poles=3, frequency_hz=50)",
+   "category": "mccb",
+   "qty": 1,
+   "make": "Schneider Electric",
+   "model": "CVS100F TM100D 3P",
+   "submittal_id": "SUB-026",
+   "install_location": "L1-ELEC",
+   "asset_tag": "MCCB-0106",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1001.csv",
+    "row": 6
+   }
+  },
+  {
+   "po_id": "PO-1002",
+   "line": 1,
+   "item": "DG set KG1-62.5WS (rated_power_kva=62.5, rated_power_kw=50, rated_voltage_v=415, rated_current_a=87, phases=3, frequency_hz=50, power_factor=0.8, speed_rpm=1500, year_of_mfg=2026)",
+   "category": "dg_set",
+   "qty": 1,
+   "make": "Kirloskar",
+   "model": "KG1-62.5WS",
+   "submittal_id": "SUB-027",
+   "install_location": "GF-DG-YARD",
+   "asset_tag": "DGSET-0201",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1002.csv",
+    "row": 1
+   },
+   "delivered_serials": [
+    "KOEL-DG-26-104871"
+   ],
+   "delivery_source": {
+    "doc": "docs/delivery_notes/DN-PO-1002-01.md",
+    "page": 1
+   }
+  },
+  {
+   "po_id": "PO-1003",
+   "line": 1,
+   "item": "UPS ITA2-20K (rated_power_kva=20, rated_power_kw=20, rated_voltage_v=400, phases=3, frequency_hz=50, battery_vdc=480)",
+   "category": "ups",
+   "qty": 1,
+   "make": "Vertiv",
+   "model": "ITA2-20K",
+   "submittal_id": "SUB-028",
+   "install_location": "L2-UPS",
+   "asset_tag": "UPS-0301",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1003.csv",
+    "row": 1
+   },
+   "delivered_serials": [
+    "VRT-2611-30447"
+   ],
+   "delivery_source": {
+    "doc": "docs/delivery_notes/DN-PO-1003-01.md",
+    "page": 1
+   }
+  },
+  {
+   "po_id": "PO-1004",
+   "line": 1,
+   "item": "Water cooled chiller 30XW-352 (cooling_capacity_tr=100, rated_voltage_v=415, phases=3, frequency_hz=50, refrigerant=R-134a)",
+   "category": "chiller",
+   "qty": 1,
+   "make": "Carrier",
+   "model": "30XW-352",
+   "submittal_id": "SUB-029",
+   "install_location": "L3-PLANT",
+   "asset_tag": "CHILLER-0401",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1004.csv",
+    "row": 1
+   },
+   "delivered_serials": [
+    "CAR-30XW-2609-0412"
+   ],
+   "delivery_source": {
+    "doc": "docs/delivery_notes/DN-PO-1004-01.md",
+    "page": 1
+   }
+  },
+  {
+   "po_id": "PO-1005",
+   "line": 1,
+   "item": "Distribution transformer DT-1000/11/0.433 (rated_power_kva=1000, rated_voltage_v=11000/433, phases=3, frequency_hz=50, vector_group=Dyn11, cooling=ONAN, impedance_pct=5)",
+   "category": "transformer",
+   "qty": 1,
+   "make": "CG Power",
+   "model": "DT-1000/11/0.433",
+   "submittal_id": "SUB-030",
+   "install_location": "SS-TX-BAY",
+   "asset_tag": "TRANSFORMER-0501",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1005.csv",
+    "row": 1
+   },
+   "delivered_serials": [
+    "CGT-26-11872"
+   ],
+   "delivery_source": {
+    "doc": "docs/delivery_notes/DN-PO-1005-01.md",
+    "page": 1
+   }
+  },
+  {
+   "po_id": "PO-1006",
+   "line": 1,
+   "item": "Pump motor KDS-753 (rated_power_kw=7.5, rated_voltage_v=415, rated_current_a=14.5, phases=3, frequency_hz=50, speed_rpm=1450, ip_rating=IP55)",
+   "category": "motor_pump",
+   "qty": 1,
+   "make": "Kirloskar Brothers",
+   "model": "KDS-753",
+   "submittal_id": "SUB-031",
+   "install_location": "PUMP-RM",
+   "asset_tag": "MOTORPUMP-0601",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1006.csv",
+    "row": 1
+   },
+   "delivered_serials": [
+    "KBL-26-51007"
+   ],
+   "delivery_source": {
+    "doc": "docs/delivery_notes/DN-PO-1006-01.md",
+    "page": 1
+   }
+  },
+  {
+   "po_id": "PO-1007",
+   "line": 1,
+   "item": "LT power cable (cores=4, cable_size_sqmm=16, conductor_material=COPPER, rated_voltage_v=1100, is_standard=IS 694, isi_mark_present=yes)",
+   "category": "cable",
+   "qty": 1,
+   "make": "Finolex",
+   "model": null,
+   "submittal_id": "SUB-032",
+   "install_location": "CABLE-STORE",
+   "asset_tag": "CABLE-0701",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1007.csv",
+    "row": 1
+   }
+  },
+  {
+   "po_id": "PO-1001",
+   "line": 7,
+   "item": "MCB 5SL6132-7 (rated_current_a=32, trip_curve=C, rated_voltage_v=230/400, breaking_capacity_ka=6, poles=1, is_standard=IS/IEC 60898-1, isi_mark_present=yes)",
+   "category": "mcb",
+   "qty": 1,
+   "make": "Siemens",
+   "model": "5SL6132-7",
+   "submittal_id": "SUB-033",
+   "install_location": "DB-L2-01",
+   "asset_tag": "MCB-0107",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1001.csv",
+    "row": 7
+   }
+  },
+  {
+   "po_id": "PO-1001",
+   "line": 8,
+   "item": "MCB S203-C63 (rated_current_a=63, trip_curve=C, rated_voltage_v=400, breaking_capacity_ka=6, poles=3, is_standard=IS/IEC 60898-1, isi_mark_present=yes)",
+   "category": "mcb",
+   "qty": 1,
+   "make": "ABB",
+   "model": "S203-C63",
+   "submittal_id": "SUB-034",
+   "install_location": "L1-ELEC",
+   "asset_tag": "MCB-0108",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1001.csv",
+    "row": 8
+   }
+  },
+  {
+   "po_id": "PO-1001",
+   "line": 9,
+   "item": "RCCB CDA440D (rated_current_a=40, residual_current_ma=30, rated_voltage_v=230/400, poles=4, is_standard=IS 12640-1, isi_mark_present=yes)",
+   "category": "rccb",
+   "qty": 1,
+   "make": "Hager",
+   "model": "CDA440D",
+   "submittal_id": "SUB-035",
+   "install_location": "DB-L2-01",
+   "asset_tag": "RCCB-0109",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1001.csv",
+    "row": 9
+   }
+  },
+  {
+   "po_id": "PO-1001",
+   "line": 10,
+   "item": "MCB 5SL6116-7 (rated_current_a=20, trip_curve=C, rated_voltage_v=230/400, breaking_capacity_ka=6, poles=1, is_standard=IS/IEC 60898-1, isi_mark_present=yes)",
+   "category": "mcb",
+   "qty": 1,
+   "make": "Siemens",
+   "model": "5SL6116-7",
+   "submittal_id": "SUB-036",
+   "install_location": "DB-L2-01",
+   "asset_tag": "MCB-0110",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1001.csv",
+    "row": 10
+   }
+  },
+  {
+   "po_id": "PO-1002",
+   "line": 2,
+   "item": "DG set KG1-62.5WS (rated_power_kva=82.5, rated_power_kw=66, rated_voltage_v=415, rated_current_a=87, phases=3, frequency_hz=50, power_factor=0.8, speed_rpm=1500, year_of_mfg=2026)",
+   "category": "dg_set",
+   "qty": 1,
+   "make": "Kirloskar",
+   "model": "KG1-62.5WS",
+   "submittal_id": "SUB-037",
+   "install_location": "GF-DG-YARD",
+   "asset_tag": "DGSET-0202",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1002.csv",
+    "row": 2
+   },
+   "delivered_serials": [
+    "KOEL-DG-26-104902"
+   ],
+   "delivery_source": {
+    "doc": "docs/delivery_notes/DN-PO-1002-02.md",
+    "page": 1
+   }
+  },
+  {
+   "po_id": "PO-1003",
+   "line": 2,
+   "item": "UPS ITA2-20K (rated_power_kva=30, rated_power_kw=30, rated_voltage_v=400, phases=3, frequency_hz=50, battery_vdc=480)",
+   "category": "ups",
+   "qty": 1,
+   "make": "Vertiv",
+   "model": "ITA2-20K",
+   "submittal_id": "SUB-038",
+   "install_location": "L2-UPS",
+   "asset_tag": "UPS-0302",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1003.csv",
+    "row": 2
+   },
+   "delivered_serials": [
+    "VRT-2611-30521"
+   ],
+   "delivery_source": {
+    "doc": "docs/delivery_notes/DN-PO-1003-02.md",
+    "page": 1
+   }
+  },
+  {
+   "po_id": "PO-1001",
+   "line": 11,
+   "item": "MCCB CVS100B TM100D 3P (rated_current_a=100, breaking_capacity_ka=25, rated_voltage_v=415, poles=3, frequency_hz=50)",
+   "category": "mccb",
+   "qty": 1,
+   "make": "Schneider Electric",
+   "model": "CVS100B TM100D 3P",
+   "submittal_id": "SUB-039",
+   "install_location": "L2-UPS",
+   "asset_tag": "MCCB-0111",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1001.csv",
+    "row": 11
+   }
+  },
+  {
+   "po_id": "PO-1001",
+   "line": 12,
+   "item": "MCB MCN116E (rated_current_a=16, trip_curve=C, rated_voltage_v=230/400, breaking_capacity_ka=6, poles=1, is_standard=IS/IEC 60898-1, isi_mark_present=yes)",
+   "category": "mcb",
+   "qty": 1,
+   "make": "Hager",
+   "model": "MCN116E",
+   "submittal_id": "SUB-040",
+   "install_location": "DB-L1-01",
+   "asset_tag": "MCB-0112",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1001.csv",
+    "row": 12
+   }
+  },
+  {
+   "po_id": "PO-1006",
+   "line": 2,
+   "item": "Pump motor KDS-153 (rated_power_kw=1.5, rated_voltage_v=230, rated_current_a=3.4, phases=1, frequency_hz=50, speed_rpm=2880, ip_rating=IP55)",
+   "category": "motor_pump",
+   "qty": 1,
+   "make": "Kirloskar Brothers",
+   "model": "KDS-153",
+   "submittal_id": "SUB-041",
+   "install_location": "PUMP-RM",
+   "asset_tag": "MOTORPUMP-0602",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1006.csv",
+    "row": 2
+   },
+   "delivered_serials": [
+    "KBL-26-50311"
+   ],
+   "delivery_source": {
+    "doc": "docs/delivery_notes/DN-PO-1006-02.md",
+    "page": 1
+   }
+  },
+  {
+   "po_id": "PO-1001",
+   "line": 13,
+   "item": "RCCB CDA440D (rated_current_a=40, residual_current_ma=30, rated_voltage_v=230/400, poles=2, is_standard=IS 12640-1, isi_mark_present=yes)",
+   "category": "rccb",
+   "qty": 1,
+   "make": "Hager",
+   "model": "CDA440D",
+   "submittal_id": "SUB-042",
+   "install_location": "DB-L1-01",
+   "asset_tag": "RCCB-0113",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1001.csv",
+    "row": 13
+   }
+  },
+  {
+   "po_id": "PO-1001",
+   "line": 14,
+   "item": "MCB S201-C16 (rated_current_a=16, trip_curve=B, rated_voltage_v=230/400, breaking_capacity_ka=6, poles=1, is_standard=IS/IEC 60898-1, isi_mark_present=yes)",
+   "category": "mcb",
+   "qty": 1,
+   "make": "ABB",
+   "model": "S201-C16",
+   "submittal_id": "SUB-043",
+   "install_location": "DB-L2-01",
+   "asset_tag": "MCB-0114",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1001.csv",
+    "row": 14
+   }
+  },
+  {
+   "po_id": "PO-1001",
+   "line": 15,
+   "item": "MCB BB10160C (rated_current_a=16, trip_curve=D, rated_voltage_v=240/415, breaking_capacity_ka=10, poles=1, is_standard=IS/IEC 60898-1, isi_mark_present=yes)",
+   "category": "mcb",
+   "qty": 1,
+   "make": "L&T",
+   "model": "BB10160C",
+   "submittal_id": "SUB-044",
+   "install_location": "DB-L1-01",
+   "asset_tag": "MCB-0115",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1001.csv",
+    "row": 15
+   }
+  },
+  {
+   "po_id": "PO-1001",
+   "line": 16,
+   "item": "MCB 5SL6116-7 (rated_current_a=16, trip_curve=C, rated_voltage_v=230/400, breaking_capacity_ka=6, poles=1, is_standard=IS/IEC 60898-1, isi_mark_present=yes)",
+   "category": "mcb",
+   "qty": 1,
+   "make": "Siemens",
+   "model": "5SL6116-7",
+   "submittal_id": "SUB-045",
+   "install_location": "L1-ELEC",
+   "asset_tag": "MCB-0116",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1001.csv",
+    "row": 16
+   }
+  },
+  {
+   "po_id": "PO-1002",
+   "line": 3,
+   "item": "DG set KG1-62.5WS (rated_power_kva=62.5, rated_power_kw=50, rated_voltage_v=415, rated_current_a=87, phases=3, frequency_hz=50, power_factor=0.8, speed_rpm=1500, year_of_mfg=2026)",
+   "category": "dg_set",
+   "qty": 1,
+   "make": "Kirloskar",
+   "model": "KG1-62.5WS",
+   "submittal_id": "SUB-046",
+   "install_location": "GF-DG-YARD",
+   "asset_tag": "DGSET-0203",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1002.csv",
+    "row": 3
+   },
+   "delivered_serials": [
+    "MP-26-552190"
+   ],
+   "delivery_source": {
+    "doc": "docs/delivery_notes/DN-PO-1002-03.md",
+    "page": 1
+   }
+  },
+  {
+   "po_id": "PO-1001",
+   "line": 17,
+   "item": "RCCB F204 AC-40/0.03 (rated_current_a=40, residual_current_ma=30, rated_voltage_v=230/400, poles=4, is_standard=IS 12640-1, isi_mark_present=yes)",
+   "category": "rccb",
+   "qty": 1,
+   "make": "ABB",
+   "model": "F204 AC-40/0.03",
+   "submittal_id": "SUB-047",
+   "install_location": "L1-ELEC",
+   "asset_tag": "RCCB-0117",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1001.csv",
+    "row": 17
+   }
+  },
+  {
+   "po_id": "PO-1001",
+   "line": 18,
+   "item": "MCB MCN120 (rated_current_a=20, trip_curve=C, rated_voltage_v=230/400, breaking_capacity_ka=6, poles=1, is_standard=IS/IEC 60898-1, isi_mark_present=yes)",
+   "category": "mcb",
+   "qty": 1,
+   "make": "Hager",
+   "model": "MCN120",
+   "submittal_id": "SUB-048",
+   "install_location": "DB-L1-01",
+   "asset_tag": "MCB-0118",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1001.csv",
+    "row": 18
+   }
+  },
+  {
+   "po_id": "PO-1007",
+   "line": 2,
+   "item": "LT power cable (cores=4, cable_size_sqmm=16, conductor_material=COPPER, rated_voltage_v=1100, is_standard=IS 694, isi_mark_present=yes)",
+   "category": "cable",
+   "qty": 1,
+   "make": "Finolex",
+   "model": null,
+   "submittal_id": "SUB-049",
+   "install_location": "L1-ELEC",
+   "asset_tag": "CABLE-0702",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1007.csv",
+    "row": 2
+   }
+  },
+  {
+   "po_id": "PO-1001",
+   "line": 19,
+   "item": "RCCB F204 AC-40/0.03 (rated_current_a=40, residual_current_ma=30, rated_voltage_v=230/400, poles=4, is_standard=IS 12640-1, isi_mark_present=yes)",
+   "category": "rccb",
+   "qty": 1,
+   "make": "ABB",
+   "model": "F204 AC-40/0.03",
+   "submittal_id": "SUB-050",
+   "install_location": "DB-L2-01",
+   "asset_tag": "RCCB-0119",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1001.csv",
+    "row": 19
+   }
+  },
+  {
+   "po_id": "PO-1004",
+   "line": 2,
+   "item": "Water cooled chiller 30XW-352 (cooling_capacity_tr=100, rated_voltage_v=415, phases=3, frequency_hz=50, refrigerant=R-134a)",
+   "category": "chiller",
+   "qty": 1,
+   "make": "Carrier",
+   "model": "30XW-352",
+   "submittal_id": "SUB-051",
+   "install_location": "L4-PLANT",
+   "asset_tag": "CHILLER-0402",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1004.csv",
+    "row": 2
+   },
+   "delivered_serials": [
+    "CAR-30XW-2609-0413"
+   ],
+   "delivery_source": {
+    "doc": "docs/delivery_notes/DN-PO-1004-02.md",
+    "page": 1
+   }
+  },
+  {
+   "po_id": "PO-1001",
+   "line": 20,
+   "item": "MCB MCN120 (rated_current_a=20, trip_curve=C, rated_voltage_v=230/400, breaking_capacity_ka=6, poles=1, is_standard=IS/IEC 60898-1, isi_mark_present=yes)",
+   "category": "mcb",
+   "qty": 1,
+   "make": "Hager",
+   "model": "MCN120",
+   "submittal_id": "SUB-052",
+   "install_location": "DB-L2-01",
+   "asset_tag": "MCB-0120",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1001.csv",
+    "row": 20
+   }
+  },
+  {
+   "po_id": "PO-1001",
+   "line": 21,
+   "item": "MCB 5SL6125-7 (rated_current_a=25, trip_curve=C, rated_voltage_v=230/400, breaking_capacity_ka=6, poles=1, is_standard=IS/IEC 60898-1, isi_mark_present=yes)",
+   "category": "mcb",
+   "qty": 1,
+   "make": "Siemens",
+   "model": "5SL6125-7",
+   "submittal_id": "SUB-053",
+   "install_location": "DB-L1-01",
+   "asset_tag": "MCB-0121",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1001.csv",
+    "row": 21
+   }
+  },
+  {
+   "po_id": "PO-1001",
+   "line": 22,
+   "item": "MCB 5SL6125-7 (rated_current_a=25, trip_curve=C, rated_voltage_v=230/400, breaking_capacity_ka=6, poles=1, is_standard=IS/IEC 60898-1, isi_mark_present=yes)",
+   "category": "mcb",
+   "qty": 1,
+   "make": "Siemens",
+   "model": "5SL6125-7",
+   "submittal_id": "SUB-054",
+   "install_location": "DB-L2-01",
+   "asset_tag": "MCB-0122",
+   "expected_delivery": "2026-12-01",
+   "source": {
+    "doc": "docs/PO-1001.csv",
+    "row": 22
+   }
+  }
+ ],
+ "submittals": [
+  {
+   "submittal_id": "SUB-021",
+   "status": "approved",
+   "category": "mcb",
+   "fields": {
+    "make": "Siemens",
+    "model": "5SL6116-7",
+    "rated_current_a": "16",
+    "trip_curve": "C",
+    "rated_voltage_v": "230/400",
+    "breaking_capacity_ka": "6",
+    "poles": "1",
+    "is_standard": "IS/IEC 60898-1",
+    "isi_mark_present": "yes"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-021.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-021.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-021.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "trip_curve": {
+     "doc": "docs/submittals/SUB-021.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-021.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "breaking_capacity_ka": {
+     "doc": "docs/submittals/SUB-021.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "poles": {
+     "doc": "docs/submittals/SUB-021.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "is_standard": {
+     "doc": "docs/submittals/SUB-021.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "isi_mark_present": {
+     "doc": "docs/submittals/SUB-021.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-021.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-022",
+   "status": "approved",
+   "category": "mcb",
+   "fields": {
+    "make": "ABB",
+    "model": "S201-C16",
+    "rated_current_a": "16",
+    "trip_curve": "C",
+    "rated_voltage_v": "230/400",
+    "breaking_capacity_ka": "6",
+    "poles": "1",
+    "is_standard": "IS/IEC 60898-1",
+    "isi_mark_present": "yes"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-022.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-022.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-022.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "trip_curve": {
+     "doc": "docs/submittals/SUB-022.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-022.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "breaking_capacity_ka": {
+     "doc": "docs/submittals/SUB-022.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "poles": {
+     "doc": "docs/submittals/SUB-022.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "is_standard": {
+     "doc": "docs/submittals/SUB-022.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "isi_mark_present": {
+     "doc": "docs/submittals/SUB-022.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-022.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-023",
+   "status": "approved",
+   "category": "mcb",
+   "fields": {
+    "make": "Hager",
+    "model": "MCN116",
+    "rated_current_a": "16",
+    "trip_curve": "C",
+    "rated_voltage_v": "230/400",
+    "breaking_capacity_ka": "6",
+    "poles": "1",
+    "is_standard": "IS/IEC 60898-1",
+    "isi_mark_present": "yes"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-023.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-023.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-023.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "trip_curve": {
+     "doc": "docs/submittals/SUB-023.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-023.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "breaking_capacity_ka": {
+     "doc": "docs/submittals/SUB-023.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "poles": {
+     "doc": "docs/submittals/SUB-023.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "is_standard": {
+     "doc": "docs/submittals/SUB-023.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "isi_mark_present": {
+     "doc": "docs/submittals/SUB-023.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-023.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-024",
+   "status": "approved",
+   "category": "mcb",
+   "fields": {
+    "make": "L&T",
+    "model": "BB10160C",
+    "rated_current_a": "16",
+    "trip_curve": "C",
+    "rated_voltage_v": "240/415",
+    "breaking_capacity_ka": "10",
+    "poles": "1",
+    "is_standard": "IS/IEC 60898-1",
+    "isi_mark_present": "yes"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-024.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-024.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-024.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "trip_curve": {
+     "doc": "docs/submittals/SUB-024.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-024.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "breaking_capacity_ka": {
+     "doc": "docs/submittals/SUB-024.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "poles": {
+     "doc": "docs/submittals/SUB-024.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "is_standard": {
+     "doc": "docs/submittals/SUB-024.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "isi_mark_present": {
+     "doc": "docs/submittals/SUB-024.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-024.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-025",
+   "status": "approved",
+   "category": "rccb",
+   "fields": {
+    "make": "ABB",
+    "model": "F204 AC-40/0.03",
+    "rated_current_a": "40",
+    "residual_current_ma": "30",
+    "rated_voltage_v": "230/400",
+    "poles": "4",
+    "is_standard": "IS 12640-1",
+    "isi_mark_present": "yes"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-025.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-025.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-025.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "residual_current_ma": {
+     "doc": "docs/submittals/SUB-025.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-025.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "poles": {
+     "doc": "docs/submittals/SUB-025.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "is_standard": {
+     "doc": "docs/submittals/SUB-025.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "isi_mark_present": {
+     "doc": "docs/submittals/SUB-025.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-025.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-026",
+   "status": "approved",
+   "category": "mccb",
+   "fields": {
+    "make": "Schneider Electric",
+    "model": "CVS100F TM100D 3P",
+    "rated_current_a": "100",
+    "breaking_capacity_ka": "36",
+    "rated_voltage_v": "415",
+    "poles": "3",
+    "frequency_hz": "50"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-026.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-026.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-026.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "breaking_capacity_ka": {
+     "doc": "docs/submittals/SUB-026.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-026.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "poles": {
+     "doc": "docs/submittals/SUB-026.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "frequency_hz": {
+     "doc": "docs/submittals/SUB-026.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-026.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-027",
+   "status": "approved",
+   "category": "dg_set",
+   "fields": {
+    "make": "Kirloskar",
+    "model": "KG1-62.5WS",
+    "rated_power_kva": "62.5",
+    "rated_power_kw": "50",
+    "rated_voltage_v": "415",
+    "rated_current_a": "87",
+    "phases": "3",
+    "frequency_hz": "50",
+    "power_factor": "0.8",
+    "speed_rpm": "1500",
+    "year_of_mfg": "2026"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-027.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-027.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_power_kva": {
+     "doc": "docs/submittals/SUB-027.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_power_kw": {
+     "doc": "docs/submittals/SUB-027.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-027.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-027.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "phases": {
+     "doc": "docs/submittals/SUB-027.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "frequency_hz": {
+     "doc": "docs/submittals/SUB-027.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "power_factor": {
+     "doc": "docs/submittals/SUB-027.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "speed_rpm": {
+     "doc": "docs/submittals/SUB-027.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "year_of_mfg": {
+     "doc": "docs/submittals/SUB-027.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-027.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-028",
+   "status": "approved",
+   "category": "ups",
+   "fields": {
+    "make": "Vertiv",
+    "model": "ITA2-20K",
+    "rated_power_kva": "20",
+    "rated_power_kw": "20",
+    "rated_voltage_v": "400",
+    "phases": "3",
+    "frequency_hz": "50",
+    "battery_vdc": "480"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-028.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-028.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_power_kva": {
+     "doc": "docs/submittals/SUB-028.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_power_kw": {
+     "doc": "docs/submittals/SUB-028.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-028.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "phases": {
+     "doc": "docs/submittals/SUB-028.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "frequency_hz": {
+     "doc": "docs/submittals/SUB-028.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "battery_vdc": {
+     "doc": "docs/submittals/SUB-028.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-028.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-029",
+   "status": "approved",
+   "category": "chiller",
+   "fields": {
+    "make": "Carrier",
+    "model": "30XW-352",
+    "cooling_capacity_tr": "100",
+    "rated_voltage_v": "415",
+    "phases": "3",
+    "frequency_hz": "50",
+    "refrigerant": "R-134a"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-029.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-029.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "cooling_capacity_tr": {
+     "doc": "docs/submittals/SUB-029.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-029.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "phases": {
+     "doc": "docs/submittals/SUB-029.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "frequency_hz": {
+     "doc": "docs/submittals/SUB-029.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "refrigerant": {
+     "doc": "docs/submittals/SUB-029.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-029.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-030",
+   "status": "approved",
+   "category": "transformer",
+   "fields": {
+    "make": "CG Power",
+    "model": "DT-1000/11/0.433",
+    "rated_power_kva": "1000",
+    "rated_voltage_v": "11000/433",
+    "phases": "3",
+    "frequency_hz": "50",
+    "vector_group": "Dyn11",
+    "cooling": "ONAN",
+    "impedance_pct": "5"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-030.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-030.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_power_kva": {
+     "doc": "docs/submittals/SUB-030.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-030.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "phases": {
+     "doc": "docs/submittals/SUB-030.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "frequency_hz": {
+     "doc": "docs/submittals/SUB-030.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "vector_group": {
+     "doc": "docs/submittals/SUB-030.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "cooling": {
+     "doc": "docs/submittals/SUB-030.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "impedance_pct": {
+     "doc": "docs/submittals/SUB-030.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-030.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-031",
+   "status": "approved",
+   "category": "motor_pump",
+   "fields": {
+    "make": "Kirloskar Brothers",
+    "model": "KDS-753",
+    "rated_power_kw": "7.5",
+    "rated_voltage_v": "415",
+    "rated_current_a": "14.5",
+    "phases": "3",
+    "frequency_hz": "50",
+    "speed_rpm": "1450",
+    "ip_rating": "IP55"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-031.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-031.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_power_kw": {
+     "doc": "docs/submittals/SUB-031.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-031.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-031.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "phases": {
+     "doc": "docs/submittals/SUB-031.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "frequency_hz": {
+     "doc": "docs/submittals/SUB-031.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "speed_rpm": {
+     "doc": "docs/submittals/SUB-031.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "ip_rating": {
+     "doc": "docs/submittals/SUB-031.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-031.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-032",
+   "status": "approved",
+   "category": "cable",
+   "fields": {
+    "make": "Finolex",
+    "cores": "4",
+    "cable_size_sqmm": "16",
+    "conductor_material": "COPPER",
+    "rated_voltage_v": "1100",
+    "is_standard": "IS 694",
+    "isi_mark_present": "yes"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-032.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "cores": {
+     "doc": "docs/submittals/SUB-032.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "cable_size_sqmm": {
+     "doc": "docs/submittals/SUB-032.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "conductor_material": {
+     "doc": "docs/submittals/SUB-032.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-032.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "is_standard": {
+     "doc": "docs/submittals/SUB-032.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "isi_mark_present": {
+     "doc": "docs/submittals/SUB-032.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-032.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-033",
+   "status": "approved",
+   "category": "mcb",
+   "fields": {
+    "make": "Siemens",
+    "model": "5SL6132-7",
+    "rated_current_a": "32",
+    "trip_curve": "C",
+    "rated_voltage_v": "230/400",
+    "breaking_capacity_ka": "6",
+    "poles": "1",
+    "is_standard": "IS/IEC 60898-1",
+    "isi_mark_present": "yes"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-033.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-033.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-033.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "trip_curve": {
+     "doc": "docs/submittals/SUB-033.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-033.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "breaking_capacity_ka": {
+     "doc": "docs/submittals/SUB-033.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "poles": {
+     "doc": "docs/submittals/SUB-033.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "is_standard": {
+     "doc": "docs/submittals/SUB-033.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "isi_mark_present": {
+     "doc": "docs/submittals/SUB-033.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-033.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-034",
+   "status": "approved",
+   "category": "mcb",
+   "fields": {
+    "make": "ABB",
+    "model": "S203-C63",
+    "rated_current_a": "63",
+    "trip_curve": "C",
+    "rated_voltage_v": "400",
+    "breaking_capacity_ka": "6",
+    "poles": "3",
+    "is_standard": "IS/IEC 60898-1",
+    "isi_mark_present": "yes"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-034.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-034.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-034.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "trip_curve": {
+     "doc": "docs/submittals/SUB-034.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-034.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "breaking_capacity_ka": {
+     "doc": "docs/submittals/SUB-034.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "poles": {
+     "doc": "docs/submittals/SUB-034.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "is_standard": {
+     "doc": "docs/submittals/SUB-034.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "isi_mark_present": {
+     "doc": "docs/submittals/SUB-034.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-034.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-035",
+   "status": "approved",
+   "category": "rccb",
+   "fields": {
+    "make": "Hager",
+    "model": "CDA440D",
+    "rated_current_a": "40",
+    "residual_current_ma": "30",
+    "rated_voltage_v": "230/400",
+    "poles": "4",
+    "is_standard": "IS 12640-1",
+    "isi_mark_present": "yes"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-035.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-035.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-035.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "residual_current_ma": {
+     "doc": "docs/submittals/SUB-035.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-035.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "poles": {
+     "doc": "docs/submittals/SUB-035.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "is_standard": {
+     "doc": "docs/submittals/SUB-035.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "isi_mark_present": {
+     "doc": "docs/submittals/SUB-035.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-035.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-036",
+   "status": "approved",
+   "category": "mcb",
+   "fields": {
+    "make": "Siemens",
+    "model": "5SL6116-7",
+    "rated_current_a": "20",
+    "trip_curve": "C",
+    "rated_voltage_v": "230/400",
+    "breaking_capacity_ka": "6",
+    "poles": "1",
+    "is_standard": "IS/IEC 60898-1",
+    "isi_mark_present": "yes"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-036.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-036.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-036.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "trip_curve": {
+     "doc": "docs/submittals/SUB-036.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-036.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "breaking_capacity_ka": {
+     "doc": "docs/submittals/SUB-036.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "poles": {
+     "doc": "docs/submittals/SUB-036.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "is_standard": {
+     "doc": "docs/submittals/SUB-036.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "isi_mark_present": {
+     "doc": "docs/submittals/SUB-036.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-036.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-037",
+   "status": "approved",
+   "category": "dg_set",
+   "fields": {
+    "make": "Kirloskar",
+    "model": "KG1-62.5WS",
+    "rated_power_kva": "82.5",
+    "rated_power_kw": "66",
+    "rated_voltage_v": "415",
+    "rated_current_a": "87",
+    "phases": "3",
+    "frequency_hz": "50",
+    "power_factor": "0.8",
+    "speed_rpm": "1500",
+    "year_of_mfg": "2026"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-037.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-037.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_power_kva": {
+     "doc": "docs/submittals/SUB-037.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_power_kw": {
+     "doc": "docs/submittals/SUB-037.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-037.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-037.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "phases": {
+     "doc": "docs/submittals/SUB-037.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "frequency_hz": {
+     "doc": "docs/submittals/SUB-037.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "power_factor": {
+     "doc": "docs/submittals/SUB-037.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "speed_rpm": {
+     "doc": "docs/submittals/SUB-037.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "year_of_mfg": {
+     "doc": "docs/submittals/SUB-037.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-037.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-038",
+   "status": "approved",
+   "category": "ups",
+   "fields": {
+    "make": "Vertiv",
+    "model": "ITA2-20K",
+    "rated_power_kva": "30",
+    "rated_power_kw": "30",
+    "rated_voltage_v": "400",
+    "phases": "3",
+    "frequency_hz": "50",
+    "battery_vdc": "480"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-038.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-038.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_power_kva": {
+     "doc": "docs/submittals/SUB-038.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_power_kw": {
+     "doc": "docs/submittals/SUB-038.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-038.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "phases": {
+     "doc": "docs/submittals/SUB-038.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "frequency_hz": {
+     "doc": "docs/submittals/SUB-038.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "battery_vdc": {
+     "doc": "docs/submittals/SUB-038.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-038.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-039",
+   "status": "approved",
+   "category": "mccb",
+   "fields": {
+    "make": "Schneider Electric",
+    "model": "CVS100B TM100D 3P",
+    "rated_current_a": "100",
+    "breaking_capacity_ka": "25",
+    "rated_voltage_v": "415",
+    "poles": "3",
+    "frequency_hz": "50"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-039.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-039.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-039.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "breaking_capacity_ka": {
+     "doc": "docs/submittals/SUB-039.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-039.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "poles": {
+     "doc": "docs/submittals/SUB-039.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "frequency_hz": {
+     "doc": "docs/submittals/SUB-039.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-039.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-040",
+   "status": "approved",
+   "category": "mcb",
+   "fields": {
+    "make": "Hager",
+    "model": "MCN116E",
+    "rated_current_a": "16",
+    "trip_curve": "C",
+    "rated_voltage_v": "230/400",
+    "breaking_capacity_ka": "6",
+    "poles": "1",
+    "is_standard": "IS/IEC 60898-1",
+    "isi_mark_present": "yes"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-040.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-040.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-040.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "trip_curve": {
+     "doc": "docs/submittals/SUB-040.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-040.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "breaking_capacity_ka": {
+     "doc": "docs/submittals/SUB-040.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "poles": {
+     "doc": "docs/submittals/SUB-040.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "is_standard": {
+     "doc": "docs/submittals/SUB-040.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "isi_mark_present": {
+     "doc": "docs/submittals/SUB-040.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-040.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-041",
+   "status": "approved",
+   "category": "motor_pump",
+   "fields": {
+    "make": "Kirloskar Brothers",
+    "model": "KDS-153",
+    "rated_power_kw": "1.5",
+    "rated_voltage_v": "230",
+    "rated_current_a": "3.4",
+    "phases": "1",
+    "frequency_hz": "50",
+    "speed_rpm": "2880",
+    "ip_rating": "IP55"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-041.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-041.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_power_kw": {
+     "doc": "docs/submittals/SUB-041.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-041.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-041.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "phases": {
+     "doc": "docs/submittals/SUB-041.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "frequency_hz": {
+     "doc": "docs/submittals/SUB-041.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "speed_rpm": {
+     "doc": "docs/submittals/SUB-041.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "ip_rating": {
+     "doc": "docs/submittals/SUB-041.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-041.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-042",
+   "status": "approved",
+   "category": "rccb",
+   "fields": {
+    "make": "Hager",
+    "model": "CDA440D",
+    "rated_current_a": "40",
+    "residual_current_ma": "30",
+    "rated_voltage_v": "230/400",
+    "poles": "2",
+    "is_standard": "IS 12640-1",
+    "isi_mark_present": "yes"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-042.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-042.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-042.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "residual_current_ma": {
+     "doc": "docs/submittals/SUB-042.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-042.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "poles": {
+     "doc": "docs/submittals/SUB-042.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "is_standard": {
+     "doc": "docs/submittals/SUB-042.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "isi_mark_present": {
+     "doc": "docs/submittals/SUB-042.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-042.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-043",
+   "status": "approved",
+   "category": "mcb",
+   "fields": {
+    "make": "ABB",
+    "model": "S201-C16",
+    "rated_current_a": "16",
+    "trip_curve": "B",
+    "rated_voltage_v": "230/400",
+    "breaking_capacity_ka": "6",
+    "poles": "1",
+    "is_standard": "IS/IEC 60898-1",
+    "isi_mark_present": "yes"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-043.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-043.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-043.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "trip_curve": {
+     "doc": "docs/submittals/SUB-043.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-043.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "breaking_capacity_ka": {
+     "doc": "docs/submittals/SUB-043.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "poles": {
+     "doc": "docs/submittals/SUB-043.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "is_standard": {
+     "doc": "docs/submittals/SUB-043.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "isi_mark_present": {
+     "doc": "docs/submittals/SUB-043.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-043.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-044",
+   "status": "approved",
+   "category": "mcb",
+   "fields": {
+    "make": "L&T",
+    "model": "BB10160C",
+    "rated_current_a": "16",
+    "trip_curve": "D",
+    "rated_voltage_v": "240/415",
+    "breaking_capacity_ka": "10",
+    "poles": "1",
+    "is_standard": "IS/IEC 60898-1",
+    "isi_mark_present": "yes"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-044.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-044.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-044.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "trip_curve": {
+     "doc": "docs/submittals/SUB-044.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-044.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "breaking_capacity_ka": {
+     "doc": "docs/submittals/SUB-044.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "poles": {
+     "doc": "docs/submittals/SUB-044.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "is_standard": {
+     "doc": "docs/submittals/SUB-044.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "isi_mark_present": {
+     "doc": "docs/submittals/SUB-044.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-044.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-045",
+   "status": "approved",
+   "category": "mcb",
+   "fields": {
+    "make": "Siemens",
+    "model": "5SL6116-7",
+    "rated_current_a": "16",
+    "trip_curve": "C",
+    "rated_voltage_v": "230/400",
+    "breaking_capacity_ka": "6",
+    "poles": "1",
+    "is_standard": "IS/IEC 60898-1",
+    "isi_mark_present": "yes"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-045.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-045.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-045.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "trip_curve": {
+     "doc": "docs/submittals/SUB-045.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-045.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "breaking_capacity_ka": {
+     "doc": "docs/submittals/SUB-045.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "poles": {
+     "doc": "docs/submittals/SUB-045.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "is_standard": {
+     "doc": "docs/submittals/SUB-045.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "isi_mark_present": {
+     "doc": "docs/submittals/SUB-045.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-045.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-046",
+   "status": "approved",
+   "category": "dg_set",
+   "fields": {
+    "make": "Kirloskar",
+    "model": "KG1-62.5WS",
+    "rated_power_kva": "62.5",
+    "rated_power_kw": "50",
+    "rated_voltage_v": "415",
+    "rated_current_a": "87",
+    "phases": "3",
+    "frequency_hz": "50",
+    "power_factor": "0.8",
+    "speed_rpm": "1500",
+    "year_of_mfg": "2026"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-046.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-046.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_power_kva": {
+     "doc": "docs/submittals/SUB-046.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_power_kw": {
+     "doc": "docs/submittals/SUB-046.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-046.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-046.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "phases": {
+     "doc": "docs/submittals/SUB-046.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "frequency_hz": {
+     "doc": "docs/submittals/SUB-046.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "power_factor": {
+     "doc": "docs/submittals/SUB-046.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "speed_rpm": {
+     "doc": "docs/submittals/SUB-046.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "year_of_mfg": {
+     "doc": "docs/submittals/SUB-046.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-046.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-047",
+   "status": "approved",
+   "category": "rccb",
+   "fields": {
+    "make": "ABB",
+    "model": "F204 AC-40/0.03",
+    "rated_current_a": "40",
+    "residual_current_ma": "30",
+    "rated_voltage_v": "230/400",
+    "poles": "4",
+    "is_standard": "IS 12640-1",
+    "isi_mark_present": "yes"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-047.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-047.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-047.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "residual_current_ma": {
+     "doc": "docs/submittals/SUB-047.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-047.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "poles": {
+     "doc": "docs/submittals/SUB-047.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "is_standard": {
+     "doc": "docs/submittals/SUB-047.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "isi_mark_present": {
+     "doc": "docs/submittals/SUB-047.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-047.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-048",
+   "status": "approved",
+   "category": "mcb",
+   "fields": {
+    "make": "Hager",
+    "model": "MCN120",
+    "rated_current_a": "20",
+    "trip_curve": "C",
+    "rated_voltage_v": "230/400",
+    "breaking_capacity_ka": "6",
+    "poles": "1",
+    "is_standard": "IS/IEC 60898-1",
+    "isi_mark_present": "yes"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-048.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-048.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-048.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "trip_curve": {
+     "doc": "docs/submittals/SUB-048.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-048.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "breaking_capacity_ka": {
+     "doc": "docs/submittals/SUB-048.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "poles": {
+     "doc": "docs/submittals/SUB-048.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "is_standard": {
+     "doc": "docs/submittals/SUB-048.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "isi_mark_present": {
+     "doc": "docs/submittals/SUB-048.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-048.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-049",
+   "status": "approved",
+   "category": "cable",
+   "fields": {
+    "make": "Finolex",
+    "cores": "4",
+    "cable_size_sqmm": "16",
+    "conductor_material": "COPPER",
+    "rated_voltage_v": "1100",
+    "is_standard": "IS 694",
+    "isi_mark_present": "yes"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-049.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "cores": {
+     "doc": "docs/submittals/SUB-049.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "cable_size_sqmm": {
+     "doc": "docs/submittals/SUB-049.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "conductor_material": {
+     "doc": "docs/submittals/SUB-049.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-049.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "is_standard": {
+     "doc": "docs/submittals/SUB-049.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "isi_mark_present": {
+     "doc": "docs/submittals/SUB-049.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-049.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-050",
+   "status": "approved",
+   "category": "rccb",
+   "fields": {
+    "make": "ABB",
+    "model": "F204 AC-40/0.03",
+    "rated_current_a": "40",
+    "residual_current_ma": "30",
+    "rated_voltage_v": "230/400",
+    "poles": "4",
+    "is_standard": "IS 12640-1",
+    "isi_mark_present": "yes"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-050.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-050.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-050.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "residual_current_ma": {
+     "doc": "docs/submittals/SUB-050.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-050.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "poles": {
+     "doc": "docs/submittals/SUB-050.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "is_standard": {
+     "doc": "docs/submittals/SUB-050.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "isi_mark_present": {
+     "doc": "docs/submittals/SUB-050.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-050.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-051",
+   "status": "approved",
+   "category": "chiller",
+   "fields": {
+    "make": "Carrier",
+    "model": "30XW-352",
+    "cooling_capacity_tr": "100",
+    "rated_voltage_v": "415",
+    "phases": "3",
+    "frequency_hz": "50",
+    "refrigerant": "R-134a"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-051.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-051.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "cooling_capacity_tr": {
+     "doc": "docs/submittals/SUB-051.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-051.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "phases": {
+     "doc": "docs/submittals/SUB-051.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "frequency_hz": {
+     "doc": "docs/submittals/SUB-051.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "refrigerant": {
+     "doc": "docs/submittals/SUB-051.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-051.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-052",
+   "status": "approved",
+   "category": "mcb",
+   "fields": {
+    "make": "Hager",
+    "model": "MCN120",
+    "rated_current_a": "20",
+    "trip_curve": "C",
+    "rated_voltage_v": "230/400",
+    "breaking_capacity_ka": "6",
+    "poles": "1",
+    "is_standard": "IS/IEC 60898-1",
+    "isi_mark_present": "yes"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-052.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-052.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-052.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "trip_curve": {
+     "doc": "docs/submittals/SUB-052.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-052.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "breaking_capacity_ka": {
+     "doc": "docs/submittals/SUB-052.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "poles": {
+     "doc": "docs/submittals/SUB-052.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "is_standard": {
+     "doc": "docs/submittals/SUB-052.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "isi_mark_present": {
+     "doc": "docs/submittals/SUB-052.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-052.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-053",
+   "status": "approved",
+   "category": "mcb",
+   "fields": {
+    "make": "Siemens",
+    "model": "5SL6125-7",
+    "rated_current_a": "25",
+    "trip_curve": "C",
+    "rated_voltage_v": "230/400",
+    "breaking_capacity_ka": "6",
+    "poles": "1",
+    "is_standard": "IS/IEC 60898-1",
+    "isi_mark_present": "yes"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-053.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-053.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-053.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "trip_curve": {
+     "doc": "docs/submittals/SUB-053.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-053.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "breaking_capacity_ka": {
+     "doc": "docs/submittals/SUB-053.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "poles": {
+     "doc": "docs/submittals/SUB-053.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "is_standard": {
+     "doc": "docs/submittals/SUB-053.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "isi_mark_present": {
+     "doc": "docs/submittals/SUB-053.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-053.md",
+    "page": 1
+   }
+  },
+  {
+   "submittal_id": "SUB-054",
+   "status": "approved",
+   "category": "mcb",
+   "fields": {
+    "make": "Siemens",
+    "model": "5SL6125-7",
+    "rated_current_a": "25",
+    "trip_curve": "C",
+    "rated_voltage_v": "230/400",
+    "breaking_capacity_ka": "6",
+    "poles": "1",
+    "is_standard": "IS/IEC 60898-1",
+    "isi_mark_present": "yes"
+   },
+   "field_sources": {
+    "make": {
+     "doc": "docs/submittals/SUB-054.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "model": {
+     "doc": "docs/submittals/SUB-054.md",
+     "page": 1,
+     "note": "approved datasheet value"
+    },
+    "rated_current_a": {
+     "doc": "docs/submittals/SUB-054.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "trip_curve": {
+     "doc": "docs/submittals/SUB-054.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "rated_voltage_v": {
+     "doc": "docs/submittals/SUB-054.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "breaking_capacity_ka": {
+     "doc": "docs/submittals/SUB-054.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "poles": {
+     "doc": "docs/submittals/SUB-054.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "is_standard": {
+     "doc": "docs/submittals/SUB-054.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    },
+    "isi_mark_present": {
+     "doc": "docs/submittals/SUB-054.md",
+     "page": 2,
+     "note": "approved datasheet value"
+    }
+   },
+   "doc": {
+    "doc": "docs/submittals/SUB-054.md",
+    "page": 1
+   }
+  }
+ ],
+ "locations": [
+  {
+   "location_id": "GF-DG-YARD",
+   "name": "Ground floor DG yard",
+   "level": "GF",
+   "drawing": {
+    "doc": "docs/location_register.csv",
+    "note": "drawing E-101 DG yard layout"
+   }
+  },
+  {
+   "location_id": "SS-TX-BAY",
+   "name": "Substation transformer bay",
+   "level": "GF",
+   "drawing": {
+    "doc": "docs/location_register.csv",
+    "note": "drawing E-001 HT/LT single line diagram"
+   }
+  },
+  {
+   "location_id": "L1-ELEC",
+   "name": "Level 1 electrical room",
+   "level": "L1",
+   "drawing": {
+    "doc": "docs/location_register.csv",
+    "note": "drawing E-111 Level 1 power layout"
+   }
+  },
+  {
+   "location_id": "DB-L1-01",
+   "name": "Level 1 distribution board DB-L1-01",
+   "level": "L1",
+   "drawing": {
+    "doc": "docs/location_register.csv",
+    "note": "drawing E-112 DB-L1-01 schedule"
+   }
+  },
+  {
+   "location_id": "DB-L2-01",
+   "name": "Level 2 distribution board DB-L2-01",
+   "level": "L2",
+   "drawing": {
+    "doc": "docs/location_register.csv",
+    "note": "drawing E-212 DB-L2-01 schedule"
+   }
+  },
+  {
+   "location_id": "L2-UPS",
+   "name": "Level 2 UPS room",
+   "level": "L2",
+   "drawing": {
+    "doc": "docs/location_register.csv",
+    "note": "drawing E-211 UPS room layout"
+   }
+  },
+  {
+   "location_id": "L3-PLANT",
+   "name": "Level 3 plant room",
+   "level": "L3",
+   "drawing": {
+    "doc": "docs/location_register.csv",
+    "note": "drawing M-301 Level 3 plant room layout"
+   }
+  },
+  {
+   "location_id": "L4-PLANT",
+   "name": "Level 4 plant room",
+   "level": "L4",
+   "drawing": {
+    "doc": "docs/location_register.csv",
+    "note": "drawing M-401 Level 4 plant room layout"
+   }
+  },
+  {
+   "location_id": "PUMP-RM",
+   "name": "Basement pump room",
+   "level": "B1",
+   "drawing": {
+    "doc": "docs/location_register.csv",
+    "note": "drawing P-001 Pump room layout"
+   }
+  },
+  {
+   "location_id": "CABLE-STORE",
+   "name": "Site cable store",
+   "level": "GF",
+   "drawing": {
+    "doc": "docs/location_register.csv",
+    "note": "drawing S-001 Site logistics plan"
+   }
+  }
+ ]
+}

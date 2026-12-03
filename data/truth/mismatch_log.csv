@@ -1,0 +1,22 @@
+label_id,field,submittal_value,label_value,mismatch_type
+L16,rated_current_a,20,16,numeric
+L17,rated_power_kva,82.5,62.5,numeric
+L17,rated_power_kw,66,50,numeric
+L18,rated_power_kva,30,20,numeric
+L18,rated_power_kw,30,20,numeric
+L19,model,CVS100B TM100D 3P,CVS100F TM100D 3P,model_suffix
+L19,breaking_capacity_ka,25,36,model_suffix
+L20,model,MCN116E,MCN116,model_suffix
+L21,phases,1,3,phase
+L21,rated_voltage_v,230,415,phase
+L22,poles,2,4,phase
+L23,trip_curve,B,C,trip_curve
+L24,trip_curve,D,C,trip_curve
+L25,make,Siemens,Havells,unapproved_make
+L26,make,Kirloskar,Mahindra Powerol,unapproved_make
+L27,make,ABB,Havells,unapproved_make
+L28,cml_number,required (ISI mandatory),(absent),missing_isi
+L29,cml_number,required (ISI mandatory),(absent),missing_isi
+L30,cml_number,required (ISI mandatory),(absent),missing_isi
+L31,install_location,L4-PLANT,L3-PLANT,wrong_location
+L39,cml_number,active licence,CM/L-9100012099 listed inactive (demo fixture),bis_inactive

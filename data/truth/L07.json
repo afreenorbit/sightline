@@ -1,0 +1,275 @@
+{
+ "label_id": "L07",
+ "item": "dg_kirloskar_62",
+ "equipment_type": "dg_set",
+ "synthetic": true,
+ "split": "test",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L07_dg_kirloskar_62_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.1515,
+     "y": 0.1502,
+     "w": 0.1848,
+     "h": 0.0481
+    },
+    "model": {
+     "x": 0.2803,
+     "y": 0.2653,
+     "w": 0.1591,
+     "h": 0.0282
+    },
+    "serial_no": {
+     "x": 0.2803,
+     "y": 0.3298,
+     "w": 0.2576,
+     "h": 0.027
+    },
+    "rated_power_kva": {
+     "x": 0.3333,
+     "y": 0.4237,
+     "w": 0.1091,
+     "h": 0.0258
+    },
+    "rated_power_kw": {
+     "x": 0.7273,
+     "y": 0.4237,
+     "w": 0.0682,
+     "h": 0.0258
+    },
+    "rated_voltage_v": {
+     "x": 0.3333,
+     "y": 0.4988,
+     "w": 0.0682,
+     "h": 0.0235
+    },
+    "rated_current_a": {
+     "x": 0.7273,
+     "y": 0.4988,
+     "w": 0.0545,
+     "h": 0.0235
+    },
+    "phases": {
+     "x": 0.3333,
+     "y": 0.5716,
+     "w": 0.0545,
+     "h": 0.0235
+    },
+    "frequency_hz": {
+     "x": 0.7273,
+     "y": 0.5716,
+     "w": 0.0682,
+     "h": 0.0235
+    },
+    "power_factor": {
+     "x": 0.3333,
+     "y": 0.642,
+     "w": 0.0955,
+     "h": 0.0329
+    },
+    "speed_rpm": {
+     "x": 0.7273,
+     "y": 0.6444,
+     "w": 0.1091,
+     "h": 0.0235
+    },
+    "year_of_mfg": {
+     "x": 0.3333,
+     "y": 0.7171,
+     "w": 0.0545,
+     "h": 0.0235
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L07_dg_kirloskar_62_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.2513,
+     "y": 0.2348,
+     "w": 0.1414,
+     "h": 0.0372
+    },
+    "model": {
+     "x": 0.3479,
+     "y": 0.318,
+     "w": 0.1225,
+     "h": 0.0225
+    },
+    "serial_no": {
+     "x": 0.3472,
+     "y": 0.365,
+     "w": 0.1989,
+     "h": 0.0225
+    },
+    "rated_power_kva": {
+     "x": 0.387,
+     "y": 0.4364,
+     "w": 0.0846,
+     "h": 0.0196
+    },
+    "rated_power_kw": {
+     "x": 0.6926,
+     "y": 0.4325,
+     "w": 0.053,
+     "h": 0.0205
+    },
+    "rated_voltage_v": {
+     "x": 0.3857,
+     "y": 0.4932,
+     "w": 0.0537,
+     "h": 0.0176
+    },
+    "rated_current_a": {
+     "x": 0.6926,
+     "y": 0.4892,
+     "w": 0.0429,
+     "h": 0.0186
+    },
+    "phases": {
+     "x": 0.3851,
+     "y": 0.5479,
+     "w": 0.0429,
+     "h": 0.0186
+    },
+    "frequency_hz": {
+     "x": 0.6932,
+     "y": 0.545,
+     "w": 0.0537,
+     "h": 0.0186
+    },
+    "power_factor": {
+     "x": 0.3838,
+     "y": 0.6018,
+     "w": 0.0751,
+     "h": 0.0254
+    },
+    "speed_rpm": {
+     "x": 0.6932,
+     "y": 0.6008,
+     "w": 0.0865,
+     "h": 0.0186
+    },
+    "year_of_mfg": {
+     "x": 0.3832,
+     "y": 0.6595,
+     "w": 0.0429,
+     "h": 0.0186
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L07_dg_kirloskar_62_hard.jpg",
+   "variant": "hard",
+   "field_boxes": {
+    "make": {
+     "x": 0.2806,
+     "y": 0.2829,
+     "w": 0.1131,
+     "h": 0.0339
+    },
+    "model": {
+     "x": 0.3575,
+     "y": 0.3517,
+     "w": 0.0988,
+     "h": 0.0203
+    },
+    "serial_no": {
+     "x": 0.3569,
+     "y": 0.3895,
+     "w": 0.16,
+     "h": 0.0223
+    },
+    "rated_power_kva": {
+     "x": 0.3881,
+     "y": 0.4506,
+     "w": 0.0688,
+     "h": 0.0174
+    },
+    "rated_power_kw": {
+     "x": 0.6375,
+     "y": 0.4448,
+     "w": 0.0437,
+     "h": 0.0174
+    },
+    "rated_voltage_v": {
+     "x": 0.3875,
+     "y": 0.4981,
+     "w": 0.0431,
+     "h": 0.0155
+    },
+    "rated_current_a": {
+     "x": 0.6375,
+     "y": 0.4932,
+     "w": 0.035,
+     "h": 0.0155
+    },
+    "phases": {
+     "x": 0.3869,
+     "y": 0.5446,
+     "w": 0.0344,
+     "h": 0.0155
+    },
+    "frequency_hz": {
+     "x": 0.6375,
+     "y": 0.5397,
+     "w": 0.0437,
+     "h": 0.0165
+    },
+    "power_factor": {
+     "x": 0.3856,
+     "y": 0.5882,
+     "w": 0.0606,
+     "h": 0.0223
+    },
+    "speed_rpm": {
+     "x": 0.6375,
+     "y": 0.5872,
+     "w": 0.0706,
+     "h": 0.0155
+    },
+    "year_of_mfg": {
+     "x": 0.385,
+     "y": 0.6376,
+     "w": 0.0344,
+     "h": 0.0155
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "Kirloskar",
+  "model": "KG1-62.5WS",
+  "rated_power_kva": "62.5",
+  "rated_power_kw": "50",
+  "rated_voltage_v": "415",
+  "rated_current_a": "87",
+  "phases": "3",
+  "frequency_hz": "50",
+  "power_factor": "0.8",
+  "speed_rpm": "1500",
+  "year_of_mfg": "2026",
+  "serial_no": "KOEL-DG-26-104871"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": "GF-DG-YARD"
+ },
+ "expected_verdict": "PASS",
+ "acceptable_verdicts": [
+  "PASS",
+  "NEEDS_REVIEW"
+ ],
+ "problem": false,
+ "mismatch_type": null,
+ "expected_match": {
+  "status": "MATCHED",
+  "po_id": "PO-1002",
+  "line": 1
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

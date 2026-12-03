@@ -1,0 +1,199 @@
+{
+ "label_id": "L26",
+ "item": "dg_mahindra_62",
+ "equipment_type": "dg_set",
+ "synthetic": true,
+ "split": "dev",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L26_dg_mahindra_62_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.1515,
+     "y": 0.1502,
+     "w": 0.3659,
+     "h": 0.0481
+    },
+    "model": {
+     "x": 0.2803,
+     "y": 0.2653,
+     "w": 0.1432,
+     "h": 0.0282
+    },
+    "serial_no": {
+     "x": 0.2803,
+     "y": 0.3298,
+     "w": 0.1818,
+     "h": 0.027
+    },
+    "rated_power_kva": {
+     "x": 0.3333,
+     "y": 0.4237,
+     "w": 0.1091,
+     "h": 0.0258
+    },
+    "rated_power_kw": {
+     "x": 0.7273,
+     "y": 0.4237,
+     "w": 0.0682,
+     "h": 0.0258
+    },
+    "rated_voltage_v": {
+     "x": 0.3333,
+     "y": 0.4988,
+     "w": 0.0682,
+     "h": 0.0235
+    },
+    "rated_current_a": {
+     "x": 0.7273,
+     "y": 0.4988,
+     "w": 0.0545,
+     "h": 0.0235
+    },
+    "phases": {
+     "x": 0.3333,
+     "y": 0.5716,
+     "w": 0.0545,
+     "h": 0.0235
+    },
+    "frequency_hz": {
+     "x": 0.7273,
+     "y": 0.5716,
+     "w": 0.0682,
+     "h": 0.0235
+    },
+    "power_factor": {
+     "x": 0.3333,
+     "y": 0.6444,
+     "w": 0.0409,
+     "h": 0.0235
+    },
+    "speed_rpm": {
+     "x": 0.7273,
+     "y": 0.6444,
+     "w": 0.1091,
+     "h": 0.0235
+    },
+    "year_of_mfg": {
+     "x": 0.3333,
+     "y": 0.7171,
+     "w": 0.0545,
+     "h": 0.0235
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L26_dg_mahindra_62_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.25,
+     "y": 0.2025,
+     "w": 0.2759,
+     "h": 0.0372
+    },
+    "model": {
+     "x": 0.3466,
+     "y": 0.2896,
+     "w": 0.108,
+     "h": 0.0215
+    },
+    "serial_no": {
+     "x": 0.3453,
+     "y": 0.3376,
+     "w": 0.1383,
+     "h": 0.0225
+    },
+    "rated_power_kva": {
+     "x": 0.3845,
+     "y": 0.41,
+     "w": 0.0833,
+     "h": 0.0205
+    },
+    "rated_power_kw": {
+     "x": 0.6818,
+     "y": 0.408,
+     "w": 0.0511,
+     "h": 0.0196
+    },
+    "rated_voltage_v": {
+     "x": 0.3838,
+     "y": 0.4677,
+     "w": 0.0518,
+     "h": 0.0196
+    },
+    "rated_current_a": {
+     "x": 0.6818,
+     "y": 0.4648,
+     "w": 0.041,
+     "h": 0.0186
+    },
+    "phases": {
+     "x": 0.3826,
+     "y": 0.5245,
+     "w": 0.0423,
+     "h": 0.0196
+    },
+    "frequency_hz": {
+     "x": 0.6824,
+     "y": 0.5215,
+     "w": 0.0511,
+     "h": 0.0186
+    },
+    "power_factor": {
+     "x": 0.3819,
+     "y": 0.5822,
+     "w": 0.0316,
+     "h": 0.0186
+    },
+    "speed_rpm": {
+     "x": 0.6824,
+     "y": 0.5773,
+     "w": 0.0821,
+     "h": 0.0196
+    },
+    "year_of_mfg": {
+     "x": 0.3807,
+     "y": 0.6389,
+     "w": 0.0423,
+     "h": 0.0196
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "Mahindra Powerol",
+  "model": "MPDG-62.5",
+  "rated_power_kva": "62.5",
+  "rated_power_kw": "50",
+  "rated_voltage_v": "415",
+  "rated_current_a": "87",
+  "phases": "3",
+  "frequency_hz": "50",
+  "power_factor": "0.8",
+  "speed_rpm": "1500",
+  "year_of_mfg": "2026",
+  "serial_no": "MP-26-552190"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": "GF-DG-YARD",
+  "po_id": "PO-1002",
+  "line": 3
+ },
+ "expected_verdict": "FAIL",
+ "acceptable_verdicts": [
+  "FAIL",
+  "NEEDS_REVIEW"
+ ],
+ "problem": true,
+ "mismatch_type": "unapproved_make",
+ "expected_match": {
+  "status": "MATCHED",
+  "po_id": "PO-1002",
+  "line": 3
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

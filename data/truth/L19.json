@@ -1,0 +1,180 @@
+{
+ "label_id": "L19",
+ "item": "mccb_schneider_100",
+ "equipment_type": "mccb",
+ "synthetic": true,
+ "split": "test",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L19_mccb_schneider_100_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.1515,
+     "y": 0.1622,
+     "w": 0.3705,
+     "h": 0.0597
+    },
+    "model": {
+     "x": 0.2803,
+     "y": 0.303,
+     "w": 0.2705,
+     "h": 0.0341
+    },
+    "rated_voltage_v": {
+     "x": 0.3333,
+     "y": 0.4979,
+     "w": 0.0682,
+     "h": 0.0284
+    },
+    "rated_current_a": {
+     "x": 0.7273,
+     "y": 0.4979,
+     "w": 0.1091,
+     "h": 0.0284
+    },
+    "frequency_hz": {
+     "x": 0.3333,
+     "y": 0.5861,
+     "w": 0.0682,
+     "h": 0.0284
+    },
+    "breaking_capacity_ka": {
+     "x": 0.7273,
+     "y": 0.5832,
+     "w": 0.1636,
+     "h": 0.0398
+    },
+    "poles": {
+     "x": 0.3333,
+     "y": 0.6743,
+     "w": 0.0273,
+     "h": 0.0284
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L19_mccb_schneider_100_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.2393,
+     "y": 0.2527,
+     "w": 0.2721,
+     "h": 0.051
+    },
+    "model": {
+     "x": 0.3314,
+     "y": 0.3606,
+     "w": 0.2001,
+     "h": 0.0297
+    },
+    "rated_voltage_v": {
+     "x": 0.3687,
+     "y": 0.5125,
+     "w": 0.0499,
+     "h": 0.0214
+    },
+    "rated_current_a": {
+     "x": 0.6635,
+     "y": 0.5113,
+     "w": 0.084,
+     "h": 0.0225
+    },
+    "frequency_hz": {
+     "x": 0.3674,
+     "y": 0.5801,
+     "w": 0.0505,
+     "h": 0.0214
+    },
+    "breaking_capacity_ka": {
+     "x": 0.6622,
+     "y": 0.5777,
+     "w": 0.1269,
+     "h": 0.032
+    },
+    "poles": {
+     "x": 0.3668,
+     "y": 0.6465,
+     "w": 0.0202,
+     "h": 0.0225
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L19_mccb_schneider_100_hard.jpg",
+   "variant": "hard",
+   "field_boxes": {
+    "make": {
+     "x": 0.29,
+     "y": 0.2547,
+     "w": 0.2437,
+     "h": 0.0481
+    },
+    "model": {
+     "x": 0.3694,
+     "y": 0.3451,
+     "w": 0.1769,
+     "h": 0.0282
+    },
+    "rated_voltage_v": {
+     "x": 0.3956,
+     "y": 0.4754,
+     "w": 0.0456,
+     "h": 0.0211
+    },
+    "rated_current_a": {
+     "x": 0.6525,
+     "y": 0.4648,
+     "w": 0.0712,
+     "h": 0.02
+    },
+    "frequency_hz": {
+     "x": 0.3912,
+     "y": 0.534,
+     "w": 0.0462,
+     "h": 0.02
+    },
+    "breaking_capacity_ka": {
+     "x": 0.6481,
+     "y": 0.5176,
+     "w": 0.1081,
+     "h": 0.0317
+    },
+    "poles": {
+     "x": 0.3875,
+     "y": 0.5939,
+     "w": 0.0187,
+     "h": 0.0188
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "Schneider Electric",
+  "model": "CVS100F TM100D 3P",
+  "rated_current_a": "100",
+  "breaking_capacity_ka": "36",
+  "rated_voltage_v": "415",
+  "poles": "3",
+  "frequency_hz": "50"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": "L2-UPS"
+ },
+ "expected_verdict": "FAIL",
+ "acceptable_verdicts": [
+  "FAIL",
+  "NEEDS_REVIEW"
+ ],
+ "problem": true,
+ "mismatch_type": "model_suffix",
+ "expected_match": {
+  "status": "MATCHED",
+  "po_id": "PO-1001",
+  "line": 11
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

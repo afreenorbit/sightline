@@ -1,0 +1,218 @@
+{
+ "label_id": "L05",
+ "item": "rccb_abb_40_30",
+ "equipment_type": "rccb",
+ "synthetic": true,
+ "split": "test",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L05_rccb_abb_40_30_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.4444,
+     "y": 0.1179,
+     "w": 0.1111,
+     "h": 0.0325
+    },
+    "model": {
+     "x": 0.3738,
+     "y": 0.1789,
+     "w": 0.2523,
+     "h": 0.0244
+    },
+    "rated_current_a": {
+     "x": 0.3947,
+     "y": 0.2368,
+     "w": 0.1192,
+     "h": 0.0417
+    },
+    "poles": {
+     "x": 0.6134,
+     "y": 0.2449,
+     "w": 0.0509,
+     "h": 0.0264
+    },
+    "residual_current_ma": {
+     "x": 0.4097,
+     "y": 0.3211,
+     "w": 0.1806,
+     "h": 0.0254
+    },
+    "rated_voltage_v": {
+     "x": 0.4144,
+     "y": 0.3659,
+     "w": 0.1713,
+     "h": 0.0224
+    },
+    "is_standard": {
+     "x": 0.4329,
+     "y": 0.627,
+     "w": 0.1343,
+     "h": 0.0173
+    },
+    "isi_mark_present": {
+     "x": 0.4352,
+     "y": 0.6585,
+     "w": 0.1296,
+     "h": 0.0711
+    },
+    "cml_number": {
+     "x": 0.3785,
+     "y": 0.7439,
+     "w": 0.2431,
+     "h": 0.0213
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L05_rccb_abb_40_30_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.4836,
+     "y": 0.2093,
+     "w": 0.0907,
+     "h": 0.0271
+    },
+    "model": {
+     "x": 0.4247,
+     "y": 0.2568,
+     "w": 0.2037,
+     "h": 0.022
+    },
+    "rated_current_a": {
+     "x": 0.4402,
+     "y": 0.3025,
+     "w": 0.0975,
+     "h": 0.0339
+    },
+    "poles": {
+     "x": 0.6158,
+     "y": 0.311,
+     "w": 0.0405,
+     "h": 0.0212
+    },
+    "residual_current_ma": {
+     "x": 0.4508,
+     "y": 0.3695,
+     "w": 0.1448,
+     "h": 0.0203
+    },
+    "rated_voltage_v": {
+     "x": 0.4537,
+     "y": 0.4051,
+     "w": 0.1371,
+     "h": 0.0169
+    },
+    "is_standard": {
+     "x": 0.4624,
+     "y": 0.6059,
+     "w": 0.1071,
+     "h": 0.0153
+    },
+    "isi_mark_present": {
+     "x": 0.4624,
+     "y": 0.6305,
+     "w": 0.1042,
+     "h": 0.0568
+    },
+    "cml_number": {
+     "x": 0.416,
+     "y": 0.6941,
+     "w": 0.1921,
+     "h": 0.022
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L05_rccb_abb_40_30_hard.jpg",
+   "variant": "hard",
+   "field_boxes": {
+    "make": {
+     "x": 0.4728,
+     "y": 0.2142,
+     "w": 0.0721,
+     "h": 0.0258
+    },
+    "model": {
+     "x": 0.4274,
+     "y": 0.2518,
+     "w": 0.1647,
+     "h": 0.0266
+    },
+    "rated_current_a": {
+     "x": 0.4417,
+     "y": 0.2948,
+     "w": 0.0784,
+     "h": 0.0328
+    },
+    "poles": {
+     "x": 0.585,
+     "y": 0.294,
+     "w": 0.0338,
+     "h": 0.0195
+    },
+    "residual_current_ma": {
+     "x": 0.4515,
+     "y": 0.3487,
+     "w": 0.1202,
+     "h": 0.0242
+    },
+    "rated_voltage_v": {
+     "x": 0.455,
+     "y": 0.3792,
+     "w": 0.114,
+     "h": 0.0227
+    },
+    "is_standard": {
+     "x": 0.4702,
+     "y": 0.5645,
+     "w": 0.0917,
+     "h": 0.018
+    },
+    "isi_mark_present": {
+     "x": 0.4728,
+     "y": 0.5872,
+     "w": 0.0899,
+     "h": 0.0579
+    },
+    "cml_number": {
+     "x": 0.4346,
+     "y": 0.6482,
+     "w": 0.1674,
+     "h": 0.025
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "ABB",
+  "model": "F204 AC-40/0.03",
+  "rated_current_a": "40",
+  "residual_current_ma": "30",
+  "rated_voltage_v": "230/400",
+  "poles": "4",
+  "is_standard": "IS 12640-1",
+  "isi_mark_present": "yes",
+  "cml_number": "CM/L-9100007790"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": "DB-L1-01"
+ },
+ "expected_verdict": "PASS",
+ "acceptable_verdicts": [
+  "PASS",
+  "NEEDS_REVIEW"
+ ],
+ "problem": false,
+ "mismatch_type": null,
+ "expected_match": {
+  "status": "MATCHED",
+  "po_id": "PO-1001",
+  "line": 5
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

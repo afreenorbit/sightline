@@ -1,0 +1,237 @@
+{
+ "label_id": "L10",
+ "item": "tx_cg_1000",
+ "equipment_type": "transformer",
+ "synthetic": true,
+ "split": "dev",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L10_tx_cg_1000_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.1515,
+     "y": 0.1544,
+     "w": 0.2038,
+     "h": 0.0541
+    },
+    "model": {
+     "x": 0.2803,
+     "y": 0.278,
+     "w": 0.2545,
+     "h": 0.0399
+    },
+    "serial_no": {
+     "x": 0.2803,
+     "y": 0.3526,
+     "w": 0.1818,
+     "h": 0.0296
+    },
+    "rated_power_kva": {
+     "x": 0.3333,
+     "y": 0.4556,
+     "w": 0.1091,
+     "h": 0.0283
+    },
+    "rated_voltage_v": {
+     "x": 0.7273,
+     "y": 0.4556,
+     "w": 0.15,
+     "h": 0.0322
+    },
+    "phases": {
+     "x": 0.3333,
+     "y": 0.538,
+     "w": 0.0136,
+     "h": 0.0257
+    },
+    "frequency_hz": {
+     "x": 0.7273,
+     "y": 0.538,
+     "w": 0.0682,
+     "h": 0.0257
+    },
+    "vector_group": {
+     "x": 0.3333,
+     "y": 0.6178,
+     "w": 0.0682,
+     "h": 0.0335
+    },
+    "cooling": {
+     "x": 0.7273,
+     "y": 0.6178,
+     "w": 0.0545,
+     "h": 0.0257
+    },
+    "impedance_pct": {
+     "x": 0.3333,
+     "y": 0.695,
+     "w": 0.0682,
+     "h": 0.0283
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L10_tx_cg_1000_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.2184,
+     "y": 0.2154,
+     "w": 0.1559,
+     "h": 0.0472
+    },
+    "model": {
+     "x": 0.3163,
+     "y": 0.3194,
+     "w": 0.1951,
+     "h": 0.0364
+    },
+    "serial_no": {
+     "x": 0.3163,
+     "y": 0.3794,
+     "w": 0.1383,
+     "h": 0.0279
+    },
+    "rated_power_kva": {
+     "x": 0.3561,
+     "y": 0.4641,
+     "w": 0.0827,
+     "h": 0.0247
+    },
+    "rated_voltage_v": {
+     "x": 0.6566,
+     "y": 0.4716,
+     "w": 0.1168,
+     "h": 0.0289
+    },
+    "phases": {
+     "x": 0.3554,
+     "y": 0.5305,
+     "w": 0.0107,
+     "h": 0.0214
+    },
+    "frequency_hz": {
+     "x": 0.6559,
+     "y": 0.538,
+     "w": 0.053,
+     "h": 0.0225
+    },
+    "vector_group": {
+     "x": 0.3548,
+     "y": 0.5949,
+     "w": 0.0518,
+     "h": 0.0279
+    },
+    "cooling": {
+     "x": 0.6547,
+     "y": 0.6034,
+     "w": 0.0423,
+     "h": 0.0214
+    },
+    "impedance_pct": {
+     "x": 0.3548,
+     "y": 0.657,
+     "w": 0.0518,
+     "h": 0.0236
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L10_tx_cg_1000_hard.jpg",
+   "variant": "hard",
+   "field_boxes": {
+    "make": {
+     "x": 0.2569,
+     "y": 0.2487,
+     "w": 0.1288,
+     "h": 0.0414
+    },
+    "model": {
+     "x": 0.335,
+     "y": 0.3231,
+     "w": 0.165,
+     "h": 0.034
+    },
+    "serial_no": {
+     "x": 0.3337,
+     "y": 0.3751,
+     "w": 0.1181,
+     "h": 0.0234
+    },
+    "rated_power_kva": {
+     "x": 0.3663,
+     "y": 0.4442,
+     "w": 0.0719,
+     "h": 0.0223
+    },
+    "rated_voltage_v": {
+     "x": 0.6288,
+     "y": 0.4357,
+     "w": 0.1037,
+     "h": 0.0255
+    },
+    "phases": {
+     "x": 0.3644,
+     "y": 0.5027,
+     "w": 0.0094,
+     "h": 0.0181
+    },
+    "frequency_hz": {
+     "x": 0.6294,
+     "y": 0.4952,
+     "w": 0.0475,
+     "h": 0.0181
+    },
+    "vector_group": {
+     "x": 0.3631,
+     "y": 0.5569,
+     "w": 0.0462,
+     "h": 0.0255
+    },
+    "cooling": {
+     "x": 0.6306,
+     "y": 0.5515,
+     "w": 0.0387,
+     "h": 0.0191
+    },
+    "impedance_pct": {
+     "x": 0.3619,
+     "y": 0.6132,
+     "w": 0.0462,
+     "h": 0.0202
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "CG Power",
+  "model": "DT-1000/11/0.433",
+  "rated_power_kva": "1000",
+  "rated_voltage_v": "11000/433",
+  "phases": "3",
+  "frequency_hz": "50",
+  "vector_group": "Dyn11",
+  "cooling": "ONAN",
+  "impedance_pct": "5",
+  "serial_no": "CGT-26-11872"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": "SS-TX-BAY"
+ },
+ "expected_verdict": "PASS",
+ "acceptable_verdicts": [
+  "PASS",
+  "NEEDS_REVIEW"
+ ],
+ "problem": false,
+ "mismatch_type": null,
+ "expected_match": {
+  "status": "MATCHED",
+  "po_id": "PO-1005",
+  "line": 1
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

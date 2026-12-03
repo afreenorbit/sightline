@@ -1,0 +1,199 @@
+{
+ "label_id": "L12",
+ "item": "cable_finolex_16",
+ "equipment_type": "cable",
+ "synthetic": true,
+ "split": "dev",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L12_cable_finolex_16_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.1167,
+     "y": 0.1337,
+     "w": 0.1758,
+     "h": 0.053
+    },
+    "rated_voltage_v": {
+     "x": 0.4333,
+     "y": 0.3024,
+     "w": 0.0767,
+     "h": 0.0277
+    },
+    "cable_size_sqmm": {
+     "x": 0.4333,
+     "y": 0.3699,
+     "w": 0.1183,
+     "h": 0.0349
+    },
+    "cores": {
+     "x": 0.4333,
+     "y": 0.4373,
+     "w": 0.015,
+     "h": 0.0277
+    },
+    "conductor_material": {
+     "x": 0.4333,
+     "y": 0.5048,
+     "w": 0.1117,
+     "h": 0.0277
+    },
+    "is_standard": {
+     "x": 0.4333,
+     "y": 0.5723,
+     "w": 0.0775,
+     "h": 0.0277
+    },
+    "isi_mark_present": {
+     "x": 0.1167,
+     "y": 0.712,
+     "w": 0.0933,
+     "h": 0.0843
+    },
+    "cml_number": {
+     "x": 0.25,
+     "y": 0.7361,
+     "w": 0.2375,
+     "h": 0.0337
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L12_cable_finolex_16_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.1986,
+     "y": 0.2279,
+     "w": 0.1361,
+     "h": 0.0422
+    },
+    "rated_voltage_v": {
+     "x": 0.4458,
+     "y": 0.3574,
+     "w": 0.0604,
+     "h": 0.0221
+    },
+    "cable_size_sqmm": {
+     "x": 0.4479,
+     "y": 0.4106,
+     "w": 0.0931,
+     "h": 0.0281
+    },
+    "cores": {
+     "x": 0.45,
+     "y": 0.4639,
+     "w": 0.0125,
+     "h": 0.0221
+    },
+    "conductor_material": {
+     "x": 0.4521,
+     "y": 0.5171,
+     "w": 0.0875,
+     "h": 0.0221
+    },
+    "is_standard": {
+     "x": 0.4542,
+     "y": 0.5703,
+     "w": 0.0604,
+     "h": 0.0221
+    },
+    "isi_mark_present": {
+     "x": 0.2132,
+     "y": 0.6807,
+     "w": 0.0736,
+     "h": 0.0663
+    },
+    "cml_number": {
+     "x": 0.3167,
+     "y": 0.6998,
+     "w": 0.1847,
+     "h": 0.0271
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L12_cable_finolex_16_hard.jpg",
+   "variant": "hard",
+   "field_boxes": {
+    "make": {
+     "x": 0.2654,
+     "y": 0.2234,
+     "w": 0.1173,
+     "h": 0.0371
+    },
+    "rated_voltage_v": {
+     "x": 0.4667,
+     "y": 0.3309,
+     "w": 0.0526,
+     "h": 0.0185
+    },
+    "cable_size_sqmm": {
+     "x": 0.4628,
+     "y": 0.3744,
+     "w": 0.0814,
+     "h": 0.0241
+    },
+    "cores": {
+     "x": 0.4603,
+     "y": 0.4198,
+     "w": 0.0115,
+     "h": 0.0185
+    },
+    "conductor_material": {
+     "x": 0.4571,
+     "y": 0.4634,
+     "w": 0.0763,
+     "h": 0.0195
+    },
+    "is_standard": {
+     "x": 0.4538,
+     "y": 0.5088,
+     "w": 0.0532,
+     "h": 0.0185
+    },
+    "isi_mark_present": {
+     "x": 0.234,
+     "y": 0.6006,
+     "w": 0.066,
+     "h": 0.0556
+    },
+    "cml_number": {
+     "x": 0.3231,
+     "y": 0.6172,
+     "w": 0.1609,
+     "h": 0.0232
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "Finolex",
+  "cores": "4",
+  "cable_size_sqmm": "16",
+  "conductor_material": "COPPER",
+  "rated_voltage_v": "1100",
+  "is_standard": "IS 694",
+  "isi_mark_present": "yes",
+  "cml_number": "CM/L-9100031188"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": "CABLE-STORE"
+ },
+ "expected_verdict": "PASS",
+ "acceptable_verdicts": [
+  "PASS",
+  "NEEDS_REVIEW"
+ ],
+ "problem": false,
+ "mismatch_type": null,
+ "expected_match": {
+  "status": "MATCHED",
+  "po_id": "PO-1007",
+  "line": 1
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

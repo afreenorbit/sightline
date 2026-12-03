@@ -1,0 +1,158 @@
+{
+ "label_id": "L08",
+ "item": "ups_vertiv_20",
+ "equipment_type": "ups",
+ "synthetic": true,
+ "split": "dev",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L08_ups_vertiv_20_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.1508,
+     "y": 0.1636,
+     "w": 0.1189,
+     "h": 0.0583
+    },
+    "model": {
+     "x": 0.2803,
+     "y": 0.303,
+     "w": 0.1273,
+     "h": 0.0341
+    },
+    "serial_no": {
+     "x": 0.2803,
+     "y": 0.3812,
+     "w": 0.2121,
+     "h": 0.0327
+    },
+    "rated_power_kva": {
+     "x": 0.3333,
+     "y": 0.495,
+     "w": 0.0818,
+     "h": 0.0313
+    },
+    "rated_power_kw": {
+     "x": 0.7273,
+     "y": 0.495,
+     "w": 0.0682,
+     "h": 0.0313
+    },
+    "rated_voltage_v": {
+     "x": 0.3333,
+     "y": 0.5832,
+     "w": 0.1773,
+     "h": 0.0356
+    },
+    "phases": {
+     "x": 0.7273,
+     "y": 0.5861,
+     "w": 0.0682,
+     "h": 0.0284
+    },
+    "frequency_hz": {
+     "x": 0.3333,
+     "y": 0.6714,
+     "w": 0.1091,
+     "h": 0.0356
+    },
+    "battery_vdc": {
+     "x": 0.7273,
+     "y": 0.6743,
+     "w": 0.0955,
+     "h": 0.0284
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L08_ups_vertiv_20_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.2241,
+     "y": 0.2147,
+     "w": 0.0915,
+     "h": 0.0451
+    },
+    "model": {
+     "x": 0.3239,
+     "y": 0.3215,
+     "w": 0.0972,
+     "h": 0.0273
+    },
+    "serial_no": {
+     "x": 0.3245,
+     "y": 0.3808,
+     "w": 0.1616,
+     "h": 0.0273
+    },
+    "rated_power_kva": {
+     "x": 0.3655,
+     "y": 0.4698,
+     "w": 0.0625,
+     "h": 0.0261
+    },
+    "rated_power_kw": {
+     "x": 0.6635,
+     "y": 0.4662,
+     "w": 0.0518,
+     "h": 0.0249
+    },
+    "rated_voltage_v": {
+     "x": 0.3662,
+     "y": 0.5374,
+     "w": 0.1351,
+     "h": 0.0308
+    },
+    "phases": {
+     "x": 0.6648,
+     "y": 0.5362,
+     "w": 0.0511,
+     "h": 0.0237
+    },
+    "frequency_hz": {
+     "x": 0.3668,
+     "y": 0.6074,
+     "w": 0.0833,
+     "h": 0.0297
+    },
+    "battery_vdc": {
+     "x": 0.666,
+     "y": 0.6038,
+     "w": 0.0713,
+     "h": 0.0237
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "Vertiv",
+  "model": "ITA2-20K",
+  "rated_power_kva": "20",
+  "rated_power_kw": "20",
+  "rated_voltage_v": "400",
+  "phases": "3",
+  "frequency_hz": "50",
+  "battery_vdc": "480",
+  "serial_no": "VRT-2611-30447"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": "L2-UPS"
+ },
+ "expected_verdict": "PASS",
+ "acceptable_verdicts": [
+  "PASS",
+  "NEEDS_REVIEW"
+ ],
+ "problem": false,
+ "mismatch_type": null,
+ "expected_match": {
+  "status": "MATCHED",
+  "po_id": "PO-1003",
+  "line": 1
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

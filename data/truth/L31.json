@@ -1,0 +1,199 @@
+{
+ "label_id": "L31",
+ "item": "chiller_carrier_100",
+ "equipment_type": "chiller",
+ "synthetic": true,
+ "split": "dev",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L31_chiller_carrier_100_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.1515,
+     "y": 0.1622,
+     "w": 0.1402,
+     "h": 0.0597
+    },
+    "model": {
+     "x": 0.2803,
+     "y": 0.303,
+     "w": 0.1273,
+     "h": 0.0341
+    },
+    "serial_no": {
+     "x": 0.2803,
+     "y": 0.3812,
+     "w": 0.2727,
+     "h": 0.0327
+    },
+    "rated_voltage_v": {
+     "x": 0.3333,
+     "y": 0.4979,
+     "w": 0.0682,
+     "h": 0.0284
+    },
+    "phases": {
+     "x": 0.7273,
+     "y": 0.4979,
+     "w": 0.0545,
+     "h": 0.0284
+    },
+    "frequency_hz": {
+     "x": 0.3333,
+     "y": 0.5861,
+     "w": 0.0682,
+     "h": 0.0284
+    },
+    "cooling_capacity_tr": {
+     "x": 0.7273,
+     "y": 0.5861,
+     "w": 0.0818,
+     "h": 0.0284
+    },
+    "refrigerant": {
+     "x": 0.3333,
+     "y": 0.6743,
+     "w": 0.0818,
+     "h": 0.0284
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L31_chiller_carrier_100_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.2172,
+     "y": 0.2456,
+     "w": 0.1061,
+     "h": 0.051
+    },
+    "model": {
+     "x": 0.3157,
+     "y": 0.3535,
+     "w": 0.096,
+     "h": 0.0297
+    },
+    "serial_no": {
+     "x": 0.3169,
+     "y": 0.4116,
+     "w": 0.2045,
+     "h": 0.032
+    },
+    "rated_voltage_v": {
+     "x": 0.358,
+     "y": 0.5065,
+     "w": 0.0511,
+     "h": 0.0237
+    },
+    "phases": {
+     "x": 0.6534,
+     "y": 0.497,
+     "w": 0.041,
+     "h": 0.0237
+    },
+    "frequency_hz": {
+     "x": 0.3586,
+     "y": 0.5753,
+     "w": 0.0511,
+     "h": 0.0237
+    },
+    "cooling_capacity_tr": {
+     "x": 0.654,
+     "y": 0.5658,
+     "w": 0.0612,
+     "h": 0.0237
+    },
+    "refrigerant": {
+     "x": 0.3598,
+     "y": 0.6429,
+     "w": 0.0612,
+     "h": 0.0237
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L31_chiller_carrier_100_hard.jpg",
+   "variant": "hard",
+   "field_boxes": {
+    "make": {
+     "x": 0.2806,
+     "y": 0.2547,
+     "w": 0.0906,
+     "h": 0.0411
+    },
+    "model": {
+     "x": 0.3594,
+     "y": 0.3509,
+     "w": 0.0844,
+     "h": 0.0258
+    },
+    "serial_no": {
+     "x": 0.3575,
+     "y": 0.4038,
+     "w": 0.1825,
+     "h": 0.0305
+    },
+    "rated_voltage_v": {
+     "x": 0.3887,
+     "y": 0.4847,
+     "w": 0.0456,
+     "h": 0.0211
+    },
+    "phases": {
+     "x": 0.6569,
+     "y": 0.5,
+     "w": 0.0406,
+     "h": 0.0211
+    },
+    "frequency_hz": {
+     "x": 0.3869,
+     "y": 0.5446,
+     "w": 0.045,
+     "h": 0.0211
+    },
+    "cooling_capacity_tr": {
+     "x": 0.6544,
+     "y": 0.5622,
+     "w": 0.0594,
+     "h": 0.0235
+    },
+    "refrigerant": {
+     "x": 0.3844,
+     "y": 0.6033,
+     "w": 0.0544,
+     "h": 0.0235
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "Carrier",
+  "model": "30XW-352",
+  "cooling_capacity_tr": "100",
+  "rated_voltage_v": "415",
+  "phases": "3",
+  "frequency_hz": "50",
+  "refrigerant": "R-134a",
+  "serial_no": "CAR-30XW-2609-0413"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": "L3-PLANT"
+ },
+ "expected_verdict": "FAIL",
+ "acceptable_verdicts": [
+  "FAIL",
+  "NEEDS_REVIEW"
+ ],
+ "problem": true,
+ "mismatch_type": "wrong_location",
+ "expected_match": {
+  "status": "MATCHED",
+  "po_id": "PO-1004",
+  "line": 2
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

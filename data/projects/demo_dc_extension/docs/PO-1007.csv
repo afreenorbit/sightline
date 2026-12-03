@@ -1,0 +1,3 @@
+line,item,category,qty,make,model,submittal_id,install_location,asset_tag,expected_delivery
+1,"LT power cable (cores=4, cable_size_sqmm=16, conductor_material=COPPER, rated_voltage_v=1100, is_standard=IS 694, isi_mark_present=yes)",cable,1,Finolex,,SUB-032,CABLE-STORE,CABLE-0701,2026-12-01
+2,"LT power cable (cores=4, cable_size_sqmm=16, conductor_material=COPPER, rated_voltage_v=1100, is_standard=IS 694, isi_mark_present=yes)",cable,1,Finolex,,SUB-049,L1-ELEC,CABLE-0702,2026-12-01

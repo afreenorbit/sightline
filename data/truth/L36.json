@@ -1,0 +1,194 @@
+{
+ "label_id": "L36",
+ "item": "dg_cummins_125",
+ "equipment_type": "dg_set",
+ "synthetic": true,
+ "split": "dev",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L36_dg_cummins_125_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.1515,
+     "y": 0.1491,
+     "w": 0.1932,
+     "h": 0.0493
+    },
+    "model": {
+     "x": 0.2803,
+     "y": 0.2653,
+     "w": 0.1114,
+     "h": 0.0282
+    },
+    "serial_no": {
+     "x": 0.2803,
+     "y": 0.3298,
+     "w": 0.197,
+     "h": 0.027
+    },
+    "rated_power_kva": {
+     "x": 0.3333,
+     "y": 0.4237,
+     "w": 0.0955,
+     "h": 0.0258
+    },
+    "rated_power_kw": {
+     "x": 0.7273,
+     "y": 0.4237,
+     "w": 0.0818,
+     "h": 0.0258
+    },
+    "rated_voltage_v": {
+     "x": 0.3333,
+     "y": 0.4988,
+     "w": 0.0682,
+     "h": 0.0235
+    },
+    "rated_current_a": {
+     "x": 0.7273,
+     "y": 0.4988,
+     "w": 0.0682,
+     "h": 0.0235
+    },
+    "phases": {
+     "x": 0.3333,
+     "y": 0.5716,
+     "w": 0.0545,
+     "h": 0.0235
+    },
+    "frequency_hz": {
+     "x": 0.7273,
+     "y": 0.5716,
+     "w": 0.0682,
+     "h": 0.0235
+    },
+    "power_factor": {
+     "x": 0.3333,
+     "y": 0.6444,
+     "w": 0.0409,
+     "h": 0.0235
+    },
+    "speed_rpm": {
+     "x": 0.7273,
+     "y": 0.6444,
+     "w": 0.1091,
+     "h": 0.0235
+    },
+    "year_of_mfg": {
+     "x": 0.3333,
+     "y": 0.7171,
+     "w": 0.0545,
+     "h": 0.0235
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L36_dg_cummins_125_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.2342,
+     "y": 0.2211,
+     "w": 0.1547,
+     "h": 0.0411
+    },
+    "model": {
+     "x": 0.339,
+     "y": 0.3131,
+     "w": 0.089,
+     "h": 0.0235
+    },
+    "serial_no": {
+     "x": 0.3396,
+     "y": 0.363,
+     "w": 0.1566,
+     "h": 0.0235
+    },
+    "rated_power_kva": {
+     "x": 0.3832,
+     "y": 0.4374,
+     "w": 0.0758,
+     "h": 0.0215
+    },
+    "rated_power_kw": {
+     "x": 0.6944,
+     "y": 0.4335,
+     "w": 0.0644,
+     "h": 0.0205
+    },
+    "rated_voltage_v": {
+     "x": 0.3845,
+     "y": 0.4961,
+     "w": 0.0537,
+     "h": 0.0186
+    },
+    "rated_current_a": {
+     "x": 0.6944,
+     "y": 0.4922,
+     "w": 0.0537,
+     "h": 0.0186
+    },
+    "phases": {
+     "x": 0.3851,
+     "y": 0.5528,
+     "w": 0.0429,
+     "h": 0.0186
+    },
+    "frequency_hz": {
+     "x": 0.6944,
+     "y": 0.5489,
+     "w": 0.053,
+     "h": 0.0186
+    },
+    "power_factor": {
+     "x": 0.3864,
+     "y": 0.6086,
+     "w": 0.0322,
+     "h": 0.0186
+    },
+    "speed_rpm": {
+     "x": 0.6944,
+     "y": 0.6037,
+     "w": 0.0852,
+     "h": 0.0196
+    },
+    "year_of_mfg": {
+     "x": 0.387,
+     "y": 0.6644,
+     "w": 0.0429,
+     "h": 0.0186
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "Cummins",
+  "model": "C125D5P",
+  "rated_power_kva": "125",
+  "rated_power_kw": "100",
+  "rated_voltage_v": "415",
+  "rated_current_a": "174",
+  "phases": "3",
+  "frequency_hz": "50",
+  "power_factor": "0.8",
+  "speed_rpm": "1500",
+  "year_of_mfg": "2025",
+  "serial_no": "CIL-25-778120"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": null
+ },
+ "expected_verdict": "NEEDS_REVIEW",
+ "acceptable_verdicts": [
+  "NEEDS_REVIEW"
+ ],
+ "problem": true,
+ "mismatch_type": "decoy",
+ "expected_match": {
+  "status": "UNMATCHED"
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

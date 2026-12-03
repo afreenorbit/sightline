@@ -1,0 +1,237 @@
+{
+ "label_id": "L23",
+ "item": "mcb_abb_c16",
+ "equipment_type": "mcb",
+ "synthetic": true,
+ "split": "test",
+ "images": [
+  {
+   "file": "synthetic/img_synth_L23_mcb_abb_c16_clean.jpg",
+   "variant": "clean",
+   "field_boxes": {
+    "make": {
+     "x": 0.3667,
+     "y": 0.1179,
+     "w": 0.2667,
+     "h": 0.0325
+    },
+    "model": {
+     "x": 0.3222,
+     "y": 0.1789,
+     "w": 0.3556,
+     "h": 0.0244
+    },
+    "trip_curve": {
+     "x": 0.225,
+     "y": 0.2368,
+     "w": 0.3278,
+     "h": 0.0488
+    },
+    "rated_current_a": {
+     "x": 0.225,
+     "y": 0.2368,
+     "w": 0.3278,
+     "h": 0.0488
+    },
+    "poles": {
+     "x": 0.6611,
+     "y": 0.2449,
+     "w": 0.1222,
+     "h": 0.0264
+    },
+    "rated_voltage_v": {
+     "x": 0.3194,
+     "y": 0.3211,
+     "w": 0.3611,
+     "h": 0.0224
+    },
+    "breaking_capacity_ka": {
+     "x": 0.3944,
+     "y": 0.6341,
+     "w": 0.2111,
+     "h": 0.0254
+    },
+    "is_standard": {
+     "x": 0.2722,
+     "y": 0.6982,
+     "w": 0.4528,
+     "h": 0.0173
+    },
+    "isi_mark_present": {
+     "x": 0.3444,
+     "y": 0.7297,
+     "w": 0.3111,
+     "h": 0.0711
+    },
+    "cml_number": {
+     "x": 0.2278,
+     "y": 0.815,
+     "w": 0.5417,
+     "h": 0.0183
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L23_mcb_abb_c16_angle.jpg",
+   "variant": "angle",
+   "field_boxes": {
+    "make": {
+     "x": 0.3796,
+     "y": 0.2212,
+     "w": 0.213,
+     "h": 0.0339
+    },
+    "model": {
+     "x": 0.3449,
+     "y": 0.2712,
+     "w": 0.2847,
+     "h": 0.0288
+    },
+    "trip_curve": {
+     "x": 0.2708,
+     "y": 0.322,
+     "w": 0.2593,
+     "h": 0.0466
+    },
+    "rated_current_a": {
+     "x": 0.2708,
+     "y": 0.322,
+     "w": 0.2593,
+     "h": 0.0466
+    },
+    "poles": {
+     "x": 0.6157,
+     "y": 0.3229,
+     "w": 0.0995,
+     "h": 0.0246
+    },
+    "rated_voltage_v": {
+     "x": 0.3472,
+     "y": 0.3881,
+     "w": 0.2847,
+     "h": 0.0246
+    },
+    "breaking_capacity_ka": {
+     "x": 0.412,
+     "y": 0.6373,
+     "w": 0.162,
+     "h": 0.0212
+    },
+    "is_standard": {
+     "x": 0.3194,
+     "y": 0.6864,
+     "w": 0.3495,
+     "h": 0.0153
+    },
+    "isi_mark_present": {
+     "x": 0.375,
+     "y": 0.711,
+     "w": 0.2384,
+     "h": 0.0542
+    },
+    "cml_number": {
+     "x": 0.2894,
+     "y": 0.7754,
+     "w": 0.412,
+     "h": 0.0144
+    }
+   }
+  },
+  {
+   "file": "synthetic/img_synth_L23_mcb_abb_c16_hard.jpg",
+   "variant": "hard",
+   "field_boxes": {
+    "make": {
+     "x": 0.4359,
+     "y": 0.2604,
+     "w": 0.1838,
+     "h": 0.0258
+    },
+    "model": {
+     "x": 0.406,
+     "y": 0.2987,
+     "w": 0.2436,
+     "h": 0.0219
+    },
+    "trip_curve": {
+     "x": 0.3355,
+     "y": 0.3339,
+     "w": 0.2286,
+     "h": 0.0367
+    },
+    "rated_current_a": {
+     "x": 0.3355,
+     "y": 0.3339,
+     "w": 0.2286,
+     "h": 0.0367
+    },
+    "poles": {
+     "x": 0.6389,
+     "y": 0.3464,
+     "w": 0.0812,
+     "h": 0.0188
+    },
+    "rated_voltage_v": {
+     "x": 0.4017,
+     "y": 0.3894,
+     "w": 0.25,
+     "h": 0.0203
+    },
+    "breaking_capacity_ka": {
+     "x": 0.4509,
+     "y": 0.5966,
+     "w": 0.1496,
+     "h": 0.0188
+    },
+    "is_standard": {
+     "x": 0.3632,
+     "y": 0.638,
+     "w": 0.3205,
+     "h": 0.0149
+    },
+    "isi_mark_present": {
+     "x": 0.4145,
+     "y": 0.6599,
+     "w": 0.2201,
+     "h": 0.05
+    },
+    "cml_number": {
+     "x": 0.3291,
+     "y": 0.717,
+     "w": 0.3868,
+     "h": 0.0149
+    }
+   }
+  }
+ ],
+ "fields": {
+  "make": "ABB",
+  "model": "S201-C16",
+  "rated_current_a": "16",
+  "trip_curve": "C",
+  "rated_voltage_v": "230/400",
+  "breaking_capacity_ka": "6",
+  "poles": "1",
+  "is_standard": "IS/IEC 60898-1",
+  "isi_mark_present": "yes",
+  "cml_number": "CM/L-9100007788"
+ },
+ "unreadable_fields": [],
+ "input": {
+  "location_id": "DB-L2-01"
+ },
+ "expected_verdict": "FAIL",
+ "acceptable_verdicts": [
+  "FAIL",
+  "NEEDS_REVIEW"
+ ],
+ "problem": true,
+ "mismatch_type": "trip_curve",
+ "expected_match": {
+  "status": "MATCHED",
+  "po_id": "PO-1001",
+  "line": 14
+ },
+ "labelled_by": "generator (synth/build_demo.py)",
+ "checked_by": "rendered values == truth by construction"
+}

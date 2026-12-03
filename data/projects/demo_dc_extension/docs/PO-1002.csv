@@ -1,0 +1,4 @@
+line,item,category,qty,make,model,submittal_id,install_location,asset_tag,expected_delivery
+1,"DG set KG1-62.5WS (rated_power_kva=62.5, rated_power_kw=50, rated_voltage_v=415, rated_current_a=87, phases=3, frequency_hz=50, power_factor=0.8, speed_rpm=1500, year_of_mfg=2026)",dg_set,1,Kirloskar,KG1-62.5WS,SUB-027,GF-DG-YARD,DGSET-0201,2026-12-01
+2,"DG set KG1-62.5WS (rated_power_kva=82.5, rated_power_kw=66, rated_voltage_v=415, rated_current_a=87, phases=3, frequency_hz=50, power_factor=0.8, speed_rpm=1500, year_of_mfg=2026)",dg_set,1,Kirloskar,KG1-62.5WS,SUB-037,GF-DG-YARD,DGSET-0202,2026-12-01
+3,"DG set KG1-62.5WS (rated_power_kva=62.5, rated_power_kw=50, rated_voltage_v=415, rated_current_a=87, phases=3, frequency_hz=50, power_factor=0.8, speed_rpm=1500, year_of_mfg=2026)",dg_set,1,Kirloskar,KG1-62.5WS,SUB-046,GF-DG-YARD,DGSET-0203,2026-12-01

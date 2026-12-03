@@ -1,0 +1,14 @@
+# Licence records used by bis.py snapshot mode.
+# record_type=manual: looked up by a person on manakonline.in / BIS Care (cite date). record_type=demo_fixture: synthetic.
+cml_number,licensee,is_standard,status,retrieved_at,record_type,source_url,note
+CM/L-9100004521,Siemens (DEMO),IS/IEC 60898-1,active,2026-12-03,demo_fixture,,synthetic licence for synthetic test labels; NOT a BIS record
+CM/L-9100007788,ABB (DEMO),IS/IEC 60898-1,active,2026-12-03,demo_fixture,,synthetic licence for synthetic test labels; NOT a BIS record
+CM/L-9100012034,Hager (DEMO),IS/IEC 60898-1,active,2026-12-03,demo_fixture,,synthetic licence for synthetic test labels; NOT a BIS record
+CM/L-9100015560,L&T (DEMO),IS/IEC 60898-1,active,2026-12-03,demo_fixture,,synthetic licence for synthetic test labels; NOT a BIS record
+CM/L-9100007790,ABB (DEMO),IS 12640-1,active,2026-12-03,demo_fixture,,synthetic licence for synthetic test labels; NOT a BIS record
+CM/L-9100031188,Finolex (DEMO),IS 694,active,2026-12-03,demo_fixture,,synthetic licence for synthetic test labels; NOT a BIS record
+CM/L-9100012036,Hager (DEMO),IS 12640-1,active,2026-12-03,demo_fixture,,synthetic licence for synthetic test labels; NOT a BIS record
+CM/L-9100020417,Havells (DEMO),IS/IEC 60898-1,active,2026-12-03,demo_fixture,,synthetic licence for synthetic test labels; NOT a BIS record
+CM/L-9100020419,Havells (DEMO),IS 12640-1,active,2026-12-03,demo_fixture,,synthetic licence for synthetic test labels; NOT a BIS record
+CM/L-9100012099,Hager (DEMO),IS/IEC 60898-1,inactive,2026-12-03,demo_fixture,,synthetic licence for synthetic test labels; NOT a BIS record
+CM/L-9100023340,Legrand (DEMO),IS/IEC 60898-1,active,2026-12-03,demo_fixture,,synthetic licence for synthetic test labels; NOT a BIS record

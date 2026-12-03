@@ -1,0 +1,32 @@
+{
+ "note": "Hand audit by the Sightline team: we looked at each photo and wrote what is actually printed. 'absent' = not printed on the plate (a correct reader must abstain). Multi-rating plates: any value printed in the rating table counts as correct. Dataset labels were machine-generated (OCR + Qwen2.5-1.5B) and are often wrong (e.g. image 07.jpg is a blank NEMA template diagram, yet its labels say 230/460 V, 1765 RPM).",
+ "fields": ["manufacturer", "voltage", "rpm", "phase"],
+ "images": {
+  "011.jpg": {"manufacturer": "GRUNDFOS", "voltage": "380-415D/660-690Y", "rpm": "2900-2920", "phase": "absent", "comment": "phase not printed (only delta/star diagram)"},
+  "013.jpg": {"manufacturer": "BALDOR RELIANCE", "voltage": "230/460", "rpm": "1725", "phase": "3"},
+  "014.jpg": {"manufacturer": "absent", "voltage": "460", "rpm": "1765", "phase": "3", "comment": "textbook figure, no maker printed"},
+  "040.jpg": {"manufacturer": "ITALVIBRAS", "voltage": "230/400", "rpm": "3000", "phase": "3", "comment": "phase digit partly hidden by paint"},
+  "045.jpg": {"manufacturer": "AMTECS", "voltage": "380-420", "rpm": "900", "phase": "absent"},
+  "052.jpg": {"manufacturer": "MOTOVARIO", "voltage": "230/400", "rpm": "1410", "phase": "3", "comment": "50 Hz row; 60 Hz row says 265/460 V, 1740 rpm"},
+  "055.jpg": {"manufacturer": "ABB", "voltage": "690", "rpm": "1480", "phase": "3", "comment": "multi-row table; '3-Motor'"},
+  "060.jpg": {"manufacturer": "SIEMENS", "voltage": "380-440", "rpm": "1440", "phase": "3"},
+  "069.jpg": {"manufacturer": "DWM COPELAND", "voltage": "380/420", "rpm": "1450", "phase": "3"},
+  "07.jpg":  {"manufacturer": "absent", "voltage": "absent", "rpm": "absent", "phase": "absent", "comment": "blank template diagram"},
+  "073.jpg": {"manufacturer": "ABB", "voltage": "415", "rpm": "2945", "phase": "3"},
+  "082.jpg": {"manufacturer": "REMX", "voltage": "240", "rpm": "2850", "phase": "1", "comment": "SINGLE PHASE printed"}
+ },
+ "our_judgement_of_sightline_reads": {
+  "011.jpg": {"manufacturer": "correct", "voltage": "correct", "rpm": "correct", "phase": "correct_abstain"},
+  "013.jpg": {"manufacturer": "missed_abstain", "voltage": "correct", "rpm": "correct", "phase": "correct"},
+  "014.jpg": {"manufacturer": "correct_abstain", "voltage": "correct", "rpm": "correct", "phase": "correct"},
+  "040.jpg": {"manufacturer": "correct", "voltage": "correct", "rpm": "correct", "phase": "missed_abstain"},
+  "045.jpg": {"manufacturer": "correct", "voltage": "correct", "rpm": "correct", "phase": "correct_abstain"},
+  "052.jpg": {"manufacturer": "correct", "voltage": "correct", "rpm": "correct", "phase": "correct"},
+  "055.jpg": {"manufacturer": "correct", "voltage": "correct", "rpm": "correct", "phase": "missed_abstain"},
+  "060.jpg": {"manufacturer": "correct", "voltage": "correct", "rpm": "correct", "phase": "correct"},
+  "069.jpg": {"manufacturer": "correct", "voltage": "correct", "rpm": "correct", "phase": "correct"},
+  "07.jpg":  {"manufacturer": "correct_abstain", "voltage": "correct_abstain", "rpm": "correct_abstain", "phase": "correct_abstain"},
+  "073.jpg": {"manufacturer": "correct", "voltage": "correct", "rpm": "correct", "phase": "correct"},
+  "082.jpg": {"manufacturer": "correct", "voltage": "correct", "rpm": "correct", "phase": "correct"}
+ }
+}

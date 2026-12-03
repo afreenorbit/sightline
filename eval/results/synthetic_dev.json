@@ -1,0 +1,8450 @@
+{
+ "kind": "synthetic",
+ "split": "dev",
+ "rows": [
+  {
+   "label_id": "L01",
+   "image": "synthetic/img_synth_L01_mcb_siemens_c16_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "PASS",
+   "confidence": 0.8488,
+   "reasons": [
+    "7 critical fields match the approved submittal",
+    "make Siemens is approved",
+    "right place",
+    "BIS licence listed active"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 1
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Siemens",
+     "observed": "Siemens",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "5SL6116-7",
+     "observed": "5SL6116-7",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9984,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "16",
+     "observed": "16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9894,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9992,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230/400",
+     "observed": "230/400",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9531,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "6",
+     "observed": "6000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.8488,
+     "unit": "kA"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.986,
+     "unit": "P"
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9973,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100004521",
+     "observed": "9100004521",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.00302,
+   "api_latency_ms": 10066,
+   "wall_ms": 5913,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 5522,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1860,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2638,
+     "output_tokens": 512,
+     "cost_usd": 0.00052,
+     "latency_ms": 2684,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_0a4f513f",
+   "quality": 0.802
+  },
+  {
+   "label_id": "L01",
+   "image": "synthetic/img_synth_L01_mcb_siemens_c16_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "PASS",
+   "confidence": 0.8497,
+   "reasons": [
+    "7 critical fields match the approved submittal",
+    "make Siemens is approved",
+    "right place",
+    "BIS licence listed active"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 1
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Siemens",
+     "observed": "Siemens",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "5SL6116-7",
+     "observed": "5SL6116-7",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9992,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "16",
+     "observed": "16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9901,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.999,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230/400",
+     "observed": "230/400",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9699,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "6",
+     "observed": "6000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.8497,
+     "unit": "kA"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9974,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9982,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100004521",
+     "observed": "9100004521",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.002998,
+   "api_latency_ms": 9776,
+   "wall_ms": 5848,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 5520,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1575,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2419,
+     "output_tokens": 512,
+     "cost_usd": 0.000498,
+     "latency_ms": 2681,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_7c146c27",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L01",
+   "image": "synthetic/img_synth_L01_mcb_siemens_c16_hard.jpg",
+   "variant": "hard",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "NEEDS_REVIEW",
+   "confidence": 0.4588,
+   "reasons": [
+    "rated_voltage_v: unsure (partly visible / unclear on the photo)",
+    "breaking_capacity_ka: unsure (partly visible / unclear on the photo)",
+    "ISI certification: The ISI licence number could not be read, but IS/IEC 60898-1 certification is mandatory for this category. Needs a person.",
+    "poor photo (quality 0.39); confidence capped"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 1
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "NOT_FOUND",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Siemens",
+     "observed": "Siemens",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.5528,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "5SL6116-7",
+     "observed": "5SL6116-7",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.4588,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "16",
+     "observed": "16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.5516,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.5516,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230/400",
+     "observed": null,
+     "status": "abstain",
+     "guarded": false,
+     "confidence": 0.3063
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "6",
+     "observed": null,
+     "status": "abstain",
+     "guarded": false,
+     "confidence": 0.0
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "1P",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.5431,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": null,
+     "status": "abstain",
+     "guarded": false,
+     "confidence": 0.0
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.0,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100004521",
+     "observed": null,
+     "status": "abstain",
+     "guarded": false,
+     "confidence": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-sonnet-5-5"
+   ],
+   "cost_usd": 0.014268,
+   "api_latency_ms": 15899,
+   "wall_ms": 6056,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 5558,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1583,
+     "cached": true
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_clahe",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1172,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2681,
+     "output_tokens": 756,
+     "cost_usd": 0.000646,
+     "latency_ms": 4063,
+     "cached": true
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2681,
+     "output_tokens": 426,
+     "cost_usd": 0.009622,
+     "latency_ms": 3523,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_f350990a",
+   "quality": 0.388
+  },
+  {
+   "label_id": "L02",
+   "image": "synthetic/img_synth_L02_mcb_abb_c16_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "PASS",
+   "confidence": 0.8066,
+   "reasons": [
+    "7 critical fields match the approved submittal",
+    "make ABB is approved",
+    "right place",
+    "BIS licence listed active"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 2
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "ABB",
+     "observed": "ABB",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "S201-C16",
+     "observed": "S201-C16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.999,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "16",
+     "observed": "16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.8066,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9992,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230/400",
+     "observed": "230/400",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.999,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "6",
+     "observed": "6000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.8497,
+     "unit": "A"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.998,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9986,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100007788",
+     "observed": "9100007788",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003016,
+   "api_latency_ms": 10179,
+   "wall_ms": 5827,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 5462,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1915,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2633,
+     "output_tokens": 505,
+     "cost_usd": 0.000516,
+     "latency_ms": 2802,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_68a35836",
+   "quality": 0.791
+  },
+  {
+   "label_id": "L02",
+   "image": "synthetic/img_synth_L02_mcb_abb_c16_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "PASS",
+   "confidence": 0.8485,
+   "reasons": [
+    "7 critical fields match the approved submittal",
+    "make ABB is approved",
+    "right place",
+    "BIS licence listed active"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 2
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "ABB",
+     "observed": "ABB",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "S201-C16",
+     "observed": "S201-C16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9992,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "16",
+     "observed": "16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9901,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9992,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230/400",
+     "observed": "230/400",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9992,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "6",
+     "observed": "6000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.8485,
+     "unit": "kA"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "1P",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.971,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9957,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100007788",
+     "observed": "9100007788",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.002994,
+   "api_latency_ms": 9774,
+   "wall_ms": 5857,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 5498,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1588,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2414,
+     "output_tokens": 506,
+     "cost_usd": 0.000494,
+     "latency_ms": 2688,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_45e1cc54",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L03",
+   "image": "synthetic/img_synth_L03_mcb_hager_c16_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "PASS",
+   "confidence": 0.849,
+   "reasons": [
+    "7 critical fields match the approved submittal",
+    "make Hager is approved",
+    "right place",
+    "BIS licence listed active"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 3
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Hager",
+     "observed": "Hager",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "MCN116",
+     "observed": "MCN116",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "16",
+     "observed": "16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9416,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230/400",
+     "observed": "230/400",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9988,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "6",
+     "observed": "6000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.849,
+     "unit": "kA"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "1P",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9818,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9976,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100012034",
+     "observed": "9100012034",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003015,
+   "api_latency_ms": 9623,
+   "wall_ms": 5772,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 5448,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1845,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2633,
+     "output_tokens": 504,
+     "cost_usd": 0.000515,
+     "latency_ms": 2330,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_793affe5",
+   "quality": 0.79
+  },
+  {
+   "label_id": "L03",
+   "image": "synthetic/img_synth_L03_mcb_hager_c16_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "PASS",
+   "confidence": 0.8495,
+   "reasons": [
+    "7 critical fields match the approved submittal",
+    "make Hager is approved",
+    "right place",
+    "BIS licence listed active"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 3
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Hager",
+     "observed": "Hager",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "MCN116",
+     "observed": "MCN116",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "16",
+     "observed": "16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9839,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230/400",
+     "observed": "230/400",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9988,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "6",
+     "observed": "6000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.8495,
+     "unit": "A"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9915,
+     "unit": "P"
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9976,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100012034",
+     "observed": "9100012034",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.002993,
+   "api_latency_ms": 10079,
+   "wall_ms": 5532,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 5375,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 2021,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2413,
+     "output_tokens": 503,
+     "cost_usd": 0.000493,
+     "latency_ms": 2683,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_ec268ba6",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L04",
+   "image": "synthetic/img_synth_L04_mcb_lt_c16_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "PASS",
+   "confidence": 0.8493,
+   "reasons": [
+    "7 critical fields match the approved submittal",
+    "make L&T is approved",
+    "right place",
+    "BIS licence listed active"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 4
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "L&T",
+     "observed": "L&T",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "BB10160C",
+     "observed": "BB10160C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "16",
+     "observed": "16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9989,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9996,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "240/415",
+     "observed": "240/415",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9964,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "10",
+     "observed": "10000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.8493,
+     "unit": "A"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "SP",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9995,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9981,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100015560",
+     "observed": "9100015560",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003016,
+   "api_latency_ms": 4834,
+   "wall_ms": 1179,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1046,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1478,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2633,
+     "output_tokens": 506,
+     "cost_usd": 0.000516,
+     "latency_ms": 2310,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_3ed39e77",
+   "quality": 0.803
+  },
+  {
+   "label_id": "L04",
+   "image": "synthetic/img_synth_L04_mcb_lt_c16_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "PASS",
+   "confidence": 0.9958,
+   "reasons": [
+    "7 critical fields match the approved submittal",
+    "make L&T is approved",
+    "right place",
+    "BIS licence listed active"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 4
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "L&T",
+     "observed": "L&T",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "BB10160C",
+     "observed": "BB10160C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "16",
+     "observed": "16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9992,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9992,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "240/415",
+     "observed": "240/415",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9958,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "10",
+     "observed": "10000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9992,
+     "unit": "kA"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "SP",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9991,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100015560",
+     "observed": "9100015560",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.002994,
+   "api_latency_ms": 9030,
+   "wall_ms": 5776,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 5477,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1337,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2414,
+     "output_tokens": 505,
+     "cost_usd": 0.000494,
+     "latency_ms": 2216,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_007aff55",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L04",
+   "image": "synthetic/img_synth_L04_mcb_lt_c16_hard.jpg",
+   "variant": "hard",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "NEEDS_REVIEW",
+   "confidence": 0.4228,
+   "reasons": [
+    "model: unsure (partly visible / unclear on the photo)",
+    "rated_voltage_v: unsure (partly visible / unclear on the photo)",
+    "ISI certification: Licence CM/L-9088805568 is not in our BIS snapshot. That does not mean it is fake: a person should look it up on Manakonline / BIS Care."
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 4
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "NOT_FOUND",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "L&T",
+     "observed": "L&T",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.7209,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "BB10160C",
+     "observed": null,
+     "status": "abstain",
+     "guarded": false,
+     "confidence": 0.0
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "16",
+     "observed": "16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.5659,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.6764,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "240/415",
+     "observed": null,
+     "status": "abstain",
+     "guarded": false,
+     "confidence": 0.0
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "10",
+     "observed": "10000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.4228,
+     "unit": "kA"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "SP",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.481,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.526,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.71,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100015560",
+     "observed": "CM/L-9088805568",
+     "status": "wrong",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.004909,
+   "api_latency_ms": 10063,
+   "wall_ms": 1352,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1226,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1506,
+     "cached": true
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_clahe",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1194,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2702,
+     "output_tokens": 1278,
+     "cost_usd": 0.000909,
+     "latency_ms": 6137,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_8c9a2607",
+   "quality": 0.505
+  },
+  {
+   "label_id": "L06",
+   "image": "synthetic/img_synth_L06_mccb_schneider_100_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "PASS",
+   "confidence": 0.9734,
+   "reasons": [
+    "6 critical fields match the approved submittal",
+    "make Schneider Electric is approved",
+    "right place"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 6
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "NOT_APPLICABLE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Schneider Electric",
+     "observed": "Schneider Electric",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "CVS100F TM100D 3P",
+     "observed": "CVS100F TM100D 3P",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9978,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "100",
+     "observed": "100",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9949,
+     "unit": "A"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "36",
+     "observed": "36",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9835,
+     "unit": "kA"
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "415",
+     "observed": "415",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9993,
+     "unit": "V"
+    },
+    {
+     "field": "poles",
+     "truth": "3",
+     "observed": "3P",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9734,
+     "unit": null
+    },
+    {
+     "field": "frequency_hz",
+     "truth": "50",
+     "observed": "50",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9952,
+     "unit": "Hz"
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.00307,
+   "api_latency_ms": 4885,
+   "wall_ms": 1678,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1444,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1441,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3756,
+     "output_tokens": 388,
+     "cost_usd": 0.00057,
+     "latency_ms": 2000,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_fe7ef0cc",
+   "quality": 0.828
+  },
+  {
+   "label_id": "L06",
+   "image": "synthetic/img_synth_L06_mccb_schneider_100_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "PASS",
+   "confidence": 0.9843,
+   "reasons": [
+    "6 critical fields match the approved submittal",
+    "make Schneider Electric is approved",
+    "right place"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 6
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "NOT_APPLICABLE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Schneider Electric",
+     "observed": "Schneider Electric",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "CVS100F TM100D 3P",
+     "observed": "CVS100F TM100D 3P",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.999,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "100",
+     "observed": "100",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9944,
+     "unit": "A"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "36",
+     "observed": "36",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9907,
+     "unit": "kA"
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "415",
+     "observed": "415",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9989,
+     "unit": "V"
+    },
+    {
+     "field": "poles",
+     "truth": "3",
+     "observed": "3P",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9843,
+     "unit": null
+    },
+    {
+     "field": "frequency_hz",
+     "truth": "50",
+     "observed": "50",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9962,
+     "unit": "Hz"
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003016,
+   "api_latency_ms": 5083,
+   "wall_ms": 1982,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1598,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1539,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3240,
+     "output_tokens": 383,
+     "cost_usd": 0.000516,
+     "latency_ms": 1946,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_20e5d6f7",
+   "quality": 0.998
+  },
+  {
+   "label_id": "L08",
+   "image": "synthetic/img_synth_L08_ups_vertiv_20_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "PASS",
+   "confidence": 0.9871,
+   "reasons": [
+    "6 critical fields match the approved submittal",
+    "make Vertiv is approved",
+    "right place"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1003",
+    "line": 1
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "NOT_APPLICABLE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Vertiv",
+     "observed": "Vertiv",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "ITA2-20K",
+     "observed": "ITA2-20K",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9871,
+     "unit": null
+    },
+    {
+     "field": "rated_power_kva",
+     "truth": "20",
+     "observed": "20",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9911,
+     "unit": "kVA"
+    },
+    {
+     "field": "rated_power_kw",
+     "truth": "20",
+     "observed": "20",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9871,
+     "unit": "kW"
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "400",
+     "observed": "380/400/415",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9984,
+     "unit": "V"
+    },
+    {
+     "field": "phases",
+     "truth": "3",
+     "observed": "3PH+N",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9994,
+     "unit": null
+    },
+    {
+     "field": "frequency_hz",
+     "truth": "50",
+     "observed": "50/60",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9966,
+     "unit": "Hz"
+    },
+    {
+     "field": "battery_vdc",
+     "truth": "480",
+     "observed": "480",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9987,
+     "unit": "VDC"
+    },
+    {
+     "field": "serial_no",
+     "truth": "VRT-2611-30447",
+     "observed": "VRT-2611-30447",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9464,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003122,
+   "api_latency_ms": 5439,
+   "wall_ms": 2034,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1551,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1525,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3798,
+     "output_tokens": 485,
+     "cost_usd": 0.000622,
+     "latency_ms": 2363,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_fed967ba",
+   "quality": 0.863
+  },
+  {
+   "label_id": "L08",
+   "image": "synthetic/img_synth_L08_ups_vertiv_20_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "PASS",
+   "confidence": 0.9773,
+   "reasons": [
+    "6 critical fields match the approved submittal",
+    "make Vertiv is approved",
+    "right place"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1003",
+    "line": 1
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "NOT_APPLICABLE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Vertiv",
+     "observed": "Vertiv",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "ITA2-20K",
+     "observed": "ITA2-20K",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9773,
+     "unit": null
+    },
+    {
+     "field": "rated_power_kva",
+     "truth": "20",
+     "observed": "20",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9958,
+     "unit": "kVA"
+    },
+    {
+     "field": "rated_power_kw",
+     "truth": "20",
+     "observed": "20",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9899,
+     "unit": "kW"
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "400",
+     "observed": "380/400/415",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9986,
+     "unit": "V"
+    },
+    {
+     "field": "phases",
+     "truth": "3",
+     "observed": "3PH+N",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9996,
+     "unit": null
+    },
+    {
+     "field": "frequency_hz",
+     "truth": "50",
+     "observed": "50/60",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9933,
+     "unit": "Hz"
+    },
+    {
+     "field": "battery_vdc",
+     "truth": "480",
+     "observed": "480",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9989,
+     "unit": "VDC"
+    },
+    {
+     "field": "serial_no",
+     "truth": "VRT-2611-30447",
+     "observed": "VRT-2611-30447",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9716,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.00307,
+   "api_latency_ms": 5664,
+   "wall_ms": 2012,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1563,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1523,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3279,
+     "output_tokens": 485,
+     "cost_usd": 0.00057,
+     "latency_ms": 2578,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_28b6f80f",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L10",
+   "image": "synthetic/img_synth_L10_tx_cg_1000_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "PASS",
+   "confidence": 0.9979,
+   "reasons": [
+    "5 critical fields match the approved submittal",
+    "make CG Power is approved",
+    "right place"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1005",
+    "line": 1
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "NOT_APPLICABLE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "CG Power",
+     "observed": "CG Power",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "DT-1000/11/0.433",
+     "observed": "DT-1000/11/0.433",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9995,
+     "unit": null
+    },
+    {
+     "field": "rated_power_kva",
+     "truth": "1000",
+     "observed": "1000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": "kVA"
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "11000/433",
+     "observed": "11000/433",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9995,
+     "unit": "V"
+    },
+    {
+     "field": "phases",
+     "truth": "3",
+     "observed": "3",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9979,
+     "unit": null
+    },
+    {
+     "field": "frequency_hz",
+     "truth": "50",
+     "observed": "50",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9978,
+     "unit": "Hz"
+    },
+    {
+     "field": "vector_group",
+     "truth": "Dyn11",
+     "observed": "Dyn11",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9992,
+     "unit": null
+    },
+    {
+     "field": "cooling",
+     "truth": "ONAN",
+     "observed": "ONAN",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "impedance_pct",
+     "truth": "5",
+     "observed": "5.0",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.8043,
+     "unit": "%"
+    },
+    {
+     "field": "serial_no",
+     "truth": "CGT-26-11872",
+     "observed": "CGT-26-11872",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9819,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003161,
+   "api_latency_ms": 5570,
+   "wall_ms": 1985,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1569,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1470,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3988,
+     "output_tokens": 524,
+     "cost_usd": 0.000661,
+     "latency_ms": 2531,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_b01d4f23",
+   "quality": 0.857
+  },
+  {
+   "label_id": "L10",
+   "image": "synthetic/img_synth_L10_tx_cg_1000_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "PASS",
+   "confidence": 0.9978,
+   "reasons": [
+    "5 critical fields match the approved submittal",
+    "make CG Power is approved",
+    "right place"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1005",
+    "line": 1
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "NOT_APPLICABLE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "CG Power",
+     "observed": "CG Power",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "DT-1000/11/0.433",
+     "observed": "DT-1000/11/0.433",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9986,
+     "unit": null
+    },
+    {
+     "field": "rated_power_kva",
+     "truth": "1000",
+     "observed": "1000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9992,
+     "unit": "kVA"
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "11000/433",
+     "observed": "11000/433",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9986,
+     "unit": "V"
+    },
+    {
+     "field": "phases",
+     "truth": "3",
+     "observed": "3",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9978,
+     "unit": null
+    },
+    {
+     "field": "frequency_hz",
+     "truth": "50",
+     "observed": "50",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9976,
+     "unit": "Hz"
+    },
+    {
+     "field": "vector_group",
+     "truth": "Dyn11",
+     "observed": "Dyn11",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9994,
+     "unit": null
+    },
+    {
+     "field": "cooling",
+     "truth": "ONAN",
+     "observed": "ONAN",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9994,
+     "unit": null
+    },
+    {
+     "field": "impedance_pct",
+     "truth": "5",
+     "observed": "5.0",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.8075,
+     "unit": "%"
+    },
+    {
+     "field": "serial_no",
+     "truth": "CGT-26-11872",
+     "observed": "CGT-26-11872",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.967,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003102,
+   "api_latency_ms": 5479,
+   "wall_ms": 2047,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1542,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1580,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3396,
+     "output_tokens": 525,
+     "cost_usd": 0.000602,
+     "latency_ms": 2357,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_0413fdfd",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L10",
+   "image": "synthetic/img_synth_L10_tx_cg_1000_hard.jpg",
+   "variant": "hard",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "NEEDS_REVIEW",
+   "confidence": 0.0,
+   "reasons": [
+    "location: Cannot tell where this item belongs until it is matched to a PO line.",
+    "PO match UNMATCHED: No PO line matches well enough (best 0.80 < 0.85). Flagged, not guessed."
+   ],
+   "match_status": "UNMATCHED",
+   "match_ok": false,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1005",
+    "line": 1
+   },
+   "location": "UNSURE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "NOT_APPLICABLE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "CG Power",
+     "observed": "CG Power",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "DT-1000/11/0.433",
+     "observed": null,
+     "status": "abstain",
+     "guarded": false,
+     "confidence": null
+    },
+    {
+     "field": "rated_power_kva",
+     "truth": "1000",
+     "observed": null,
+     "status": "abstain",
+     "guarded": false,
+     "confidence": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "11000/433",
+     "observed": "11000/433",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "V"
+    },
+    {
+     "field": "phases",
+     "truth": "3",
+     "observed": null,
+     "status": "abstain",
+     "guarded": false,
+     "confidence": null
+    },
+    {
+     "field": "frequency_hz",
+     "truth": "50",
+     "observed": "50",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "Hz"
+    },
+    {
+     "field": "vector_group",
+     "truth": "Dyn11",
+     "observed": "Dyn11",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "cooling",
+     "truth": "ONAN",
+     "observed": "ONAN",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "impedance_pct",
+     "truth": "5",
+     "observed": "5.0",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "%"
+    },
+    {
+     "field": "serial_no",
+     "truth": "CGT-26-11872",
+     "observed": null,
+     "status": "abstain",
+     "guarded": false,
+     "confidence": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-sonnet-5-5"
+   ],
+   "cost_usd": 0.017915,
+   "api_latency_ms": 13209,
+   "wall_ms": 1550,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1114,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1621,
+     "cached": true
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_clahe",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1409,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3981,
+     "output_tokens": 1030,
+     "cost_usd": 0.000913,
+     "latency_ms": 4831,
+     "cached": true
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3981,
+     "output_tokens": 504,
+     "cost_usd": 0.013002,
+     "latency_ms": 4234,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_b435e0c6",
+   "quality": 0.551
+  },
+  {
+   "label_id": "L12",
+   "image": "synthetic/img_synth_L12_cable_finolex_16_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "PASS",
+   "confidence": 0.9971,
+   "reasons": [
+    "5 critical fields match the approved submittal",
+    "make Finolex is approved",
+    "right place",
+    "BIS licence listed active"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1007",
+    "line": 1
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Finolex",
+     "observed": "Finolex",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cores",
+     "truth": "4",
+     "observed": "4",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9999,
+     "unit": null
+    },
+    {
+     "field": "cable_size_sqmm",
+     "truth": "16",
+     "observed": "16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9994,
+     "unit": "sq mm"
+    },
+    {
+     "field": "conductor_material",
+     "truth": "COPPER",
+     "observed": "COPPER",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "1100",
+     "observed": "1.1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9971,
+     "unit": "kV"
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS 694",
+     "observed": "IS 694",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9999,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100031188",
+     "observed": "9100031188",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003129,
+   "api_latency_ms": 5260,
+   "wall_ms": 1280,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1084,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1390,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3893,
+     "output_tokens": 480,
+     "cost_usd": 0.000629,
+     "latency_ms": 2786,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_14f698de",
+   "quality": 0.802
+  },
+  {
+   "label_id": "L12",
+   "image": "synthetic/img_synth_L12_cable_finolex_16_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "PASS",
+   "confidence": 0.998,
+   "reasons": [
+    "5 critical fields match the approved submittal",
+    "make Finolex is approved",
+    "right place",
+    "BIS licence listed active"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1007",
+    "line": 1
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Finolex",
+     "observed": "Finolex",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cores",
+     "truth": "4",
+     "observed": "4",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cable_size_sqmm",
+     "truth": "16",
+     "observed": "16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9993,
+     "unit": "sq mm"
+    },
+    {
+     "field": "conductor_material",
+     "truth": "COPPER",
+     "observed": "COPPER",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "1100",
+     "observed": "1.1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.998,
+     "unit": "kV"
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS 694",
+     "observed": "IS 694",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100031188",
+     "observed": "9100031188",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003071,
+   "api_latency_ms": 5797,
+   "wall_ms": 1139,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 939,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1512,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3311,
+     "output_tokens": 480,
+     "cost_usd": 0.000571,
+     "latency_ms": 3346,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_d9bc2287",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L12",
+   "image": "synthetic/img_synth_L12_cable_finolex_16_hard.jpg",
+   "variant": "hard",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "NEEDS_REVIEW",
+   "confidence": 0.4368,
+   "reasons": [
+    "ISI certification: The ISI licence number could not be read, but IS 694 certification is mandatory for this category. Needs a person.",
+    "poor photo (quality 0.40); confidence capped"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1007",
+    "line": 1
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "NOT_FOUND",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Finolex",
+     "observed": "Finolex",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.5714,
+     "unit": null
+    },
+    {
+     "field": "cores",
+     "truth": "4",
+     "observed": "4",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.4405,
+     "unit": null
+    },
+    {
+     "field": "cable_size_sqmm",
+     "truth": "16",
+     "observed": "16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.4718,
+     "unit": "sq mm"
+    },
+    {
+     "field": "conductor_material",
+     "truth": "COPPER",
+     "observed": "COPPER",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.4843,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "1100",
+     "observed": "1.1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.4368,
+     "unit": "kV"
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS 694",
+     "observed": null,
+     "status": "abstain",
+     "guarded": false,
+     "confidence": 0.2846
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.562,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100031188",
+     "observed": null,
+     "status": "abstain",
+     "guarded": false,
+     "confidence": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-sonnet-5-5"
+   ],
+   "cost_usd": 0.017178,
+   "api_latency_ms": 11508,
+   "wall_ms": 2047,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1396,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1318,
+     "cached": true
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_clahe",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1858,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 4175,
+     "output_tokens": 481,
+     "cost_usd": 0.000658,
+     "latency_ms": 3094,
+     "cached": true
+    },
+    {
+     "model": "claude-sonnet-5-5",
+     "purpose": "read_label",
+     "input_tokens": 4175,
+     "output_tokens": 417,
+     "cost_usd": 0.01252,
+     "latency_ms": 3842,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_9ad49cc0",
+   "quality": 0.4
+  },
+  {
+   "label_id": "L14",
+   "image": "synthetic/img_synth_L14_mcb_abb_c63_3p_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "PASS",
+   "confidence": 0.844,
+   "reasons": [
+    "7 critical fields match the approved submittal",
+    "make ABB is approved",
+    "right place",
+    "BIS licence listed active"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 8
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "ABB",
+     "observed": "ABB",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9941,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "S203-C63",
+     "observed": "S203-C63",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9931,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "63",
+     "observed": "63",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9895,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9935,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "400",
+     "observed": "400",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9479,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "6",
+     "observed": "6000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.844,
+     "unit": "kA"
+    },
+    {
+     "field": "poles",
+     "truth": "3",
+     "observed": "3P",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9915,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.992,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9943,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100007788",
+     "observed": "9100007788",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003105,
+   "api_latency_ms": 6079,
+   "wall_ms": 1907,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1411,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1208,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3537,
+     "output_tokens": 503,
+     "cost_usd": 0.000605,
+     "latency_ms": 3460,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_535ef478",
+   "quality": 0.696
+  },
+  {
+   "label_id": "L14",
+   "image": "synthetic/img_synth_L14_mcb_abb_c63_3p_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "PASS",
+   "confidence": 0.849,
+   "reasons": [
+    "7 critical fields match the approved submittal",
+    "make ABB is approved",
+    "right place",
+    "BIS licence listed active"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 8
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "ABB",
+     "observed": "ABB",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "S203-C63",
+     "observed": "S203-C63",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9992,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "63",
+     "observed": "63",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9968,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9982,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "400",
+     "observed": "400",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9723,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "6",
+     "observed": "6000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.849,
+     "unit": "kA"
+    },
+    {
+     "field": "poles",
+     "truth": "3",
+     "observed": "3P",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9985,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9975,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100007788",
+     "observed": "9100007788",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003058,
+   "api_latency_ms": 5278,
+   "wall_ms": 1590,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1346,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1515,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3062,
+     "output_tokens": 503,
+     "cost_usd": 0.000558,
+     "latency_ms": 2417,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_e2103a54",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L15",
+   "image": "synthetic/img_synth_L15_rccb_hager_40_30_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "PASS",
+   "confidence": 0.9887,
+   "reasons": [
+    "6 critical fields match the approved submittal",
+    "make Hager is approved",
+    "right place",
+    "BIS licence listed active"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 9
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Hager",
+     "observed": "Hager",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9912,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "CDA440D",
+     "observed": "CDA440D",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9912,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "40",
+     "observed": "40",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9887,
+     "unit": "A"
+    },
+    {
+     "field": "residual_current_ma",
+     "truth": "30",
+     "observed": "30",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9912,
+     "unit": "mA"
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230/400",
+     "observed": "230/400",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9904,
+     "unit": "V"
+    },
+    {
+     "field": "poles",
+     "truth": "4",
+     "observed": "4P",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9905,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS 12640-1",
+     "observed": "IS 12640-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9895,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9914,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100012036",
+     "observed": "9100012036",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003083,
+   "api_latency_ms": 5020,
+   "wall_ms": 1927,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1446,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1223,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3540,
+     "output_tokens": 458,
+     "cost_usd": 0.000583,
+     "latency_ms": 2351,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_fb345ece",
+   "quality": 0.694
+  },
+  {
+   "label_id": "L15",
+   "image": "synthetic/img_synth_L15_rccb_hager_40_30_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "PASS",
+   "confidence": 0.9965,
+   "reasons": [
+    "6 critical fields match the approved submittal",
+    "make Hager is approved",
+    "right place",
+    "BIS licence listed active"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 9
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Hager",
+     "observed": "Hager",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "CDA440D",
+     "observed": "CDA440D",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "40",
+     "observed": "40",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9965,
+     "unit": "A"
+    },
+    {
+     "field": "residual_current_ma",
+     "truth": "30",
+     "observed": "30",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": "mA"
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230/400",
+     "observed": "230/400",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9994,
+     "unit": "V"
+    },
+    {
+     "field": "poles",
+     "truth": "4",
+     "observed": "4",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.999,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS 12640-1",
+     "observed": "IS 12640-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9976,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100012036",
+     "observed": "9100012036",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.00326,
+   "api_latency_ms": 7087,
+   "wall_ms": 1845,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1431,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1232,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3065,
+     "output_tokens": 908,
+     "cost_usd": 0.00076,
+     "latency_ms": 4424,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_ccd1b7c7",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L20",
+   "image": "synthetic/img_synth_L20_mcb_hager_c16_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "model_suffix",
+   "expected": "FAIL",
+   "acceptable": [
+    "FAIL",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "FAIL",
+   "confidence": 1.0,
+   "reasons": [
+    "model: label MCN116 vs approved MCN116E"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 12
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Hager",
+     "observed": "Hager",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9994,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "MCN116",
+     "observed": "MCN116",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "16",
+     "observed": "16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9885,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230/400",
+     "observed": "230/400",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.999,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "6",
+     "observed": "6000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.8486,
+     "unit": "kA"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "1P",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9901,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9987,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100012034",
+     "observed": "9100012034",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003015,
+   "api_latency_ms": 4856,
+   "wall_ms": 1574,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1307,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1249,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2632,
+     "output_tokens": 504,
+     "cost_usd": 0.000515,
+     "latency_ms": 2300,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_28b1a904",
+   "quality": 0.783
+  },
+  {
+   "label_id": "L20",
+   "image": "synthetic/img_synth_L20_mcb_hager_c16_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "model_suffix",
+   "expected": "FAIL",
+   "acceptable": [
+    "FAIL",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "FAIL",
+   "confidence": 0.9999,
+   "reasons": [
+    "model: label MCN116 vs approved MCN116E"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 12
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Hager",
+     "observed": "Hager",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "MCN116",
+     "observed": "MCN116",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9999,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "16",
+     "observed": "16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.995,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9999,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230/400",
+     "observed": "230/400",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.999,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "6",
+     "observed": "6000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.8495,
+     "unit": "kA"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9999,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9978,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100012034",
+     "observed": "9100012034",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.002993,
+   "api_latency_ms": 5120,
+   "wall_ms": 1541,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1313,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1469,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2413,
+     "output_tokens": 503,
+     "cost_usd": 0.000493,
+     "latency_ms": 2338,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_62d30568",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L22",
+   "image": "synthetic/img_synth_L22_rccb_hager_40_30_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "phase",
+   "expected": "FAIL",
+   "acceptable": [
+    "FAIL",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "FAIL",
+   "confidence": 0.9982,
+   "reasons": [
+    "poles: label 4P vs approved 2"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 13
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Hager",
+     "observed": "Hager",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9996,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "CDA440D",
+     "observed": "CDA440D",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "40",
+     "observed": "40",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9932,
+     "unit": "A"
+    },
+    {
+     "field": "residual_current_ma",
+     "truth": "30",
+     "observed": "30",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": "mA"
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230/400",
+     "observed": "230/400",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9982,
+     "unit": "V"
+    },
+    {
+     "field": "poles",
+     "truth": "4",
+     "observed": "4P",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9982,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS 12640-1",
+     "observed": "IS 12640-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9982,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100012036",
+     "observed": "9100012036",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003083,
+   "api_latency_ms": 4985,
+   "wall_ms": 1139,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 965,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1418,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3540,
+     "output_tokens": 458,
+     "cost_usd": 0.000583,
+     "latency_ms": 2602,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_4df2fa61",
+   "quality": 0.701
+  },
+  {
+   "label_id": "L22",
+   "image": "synthetic/img_synth_L22_rccb_hager_40_30_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "phase",
+   "expected": "FAIL",
+   "acceptable": [
+    "FAIL",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "FAIL",
+   "confidence": 0.9992,
+   "reasons": [
+    "poles: label 4P vs approved 2"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 13
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Hager",
+     "observed": "Hager",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "CDA440D",
+     "observed": "CDA440D",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "40",
+     "observed": "40",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9966,
+     "unit": "A"
+    },
+    {
+     "field": "residual_current_ma",
+     "truth": "30",
+     "observed": "30",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": "mA"
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230/400",
+     "observed": "230/400",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.999,
+     "unit": "V"
+    },
+    {
+     "field": "poles",
+     "truth": "4",
+     "observed": "4P",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9992,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS 12640-1",
+     "observed": "IS 12640-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9981,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100012036",
+     "observed": "9100012036",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003036,
+   "api_latency_ms": 4505,
+   "wall_ms": 1305,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1133,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1200,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3065,
+     "output_tokens": 458,
+     "cost_usd": 0.000536,
+     "latency_ms": 2172,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_723d682f",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L24",
+   "image": "synthetic/img_synth_L24_mcb_lt_c16_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "trip_curve",
+   "expected": "FAIL",
+   "acceptable": [
+    "FAIL",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "FAIL",
+   "confidence": 0.9992,
+   "reasons": [
+    "trip_curve: label C16 vs approved D"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 15
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "L&T",
+     "observed": "L&T",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "BB10160C",
+     "observed": "BB10160C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "16",
+     "observed": "16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9956,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9992,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "240/415",
+     "observed": "240/415",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9968,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "10",
+     "observed": "10000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.8493,
+     "unit": "kA"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": null,
+     "status": "abstain",
+     "guarded": false,
+     "confidence": 0.0
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9989,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100015560",
+     "observed": "9100015560",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.002996,
+   "api_latency_ms": 4911,
+   "wall_ms": 1654,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1488,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1230,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2634,
+     "output_tokens": 466,
+     "cost_usd": 0.000496,
+     "latency_ms": 2193,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_008d985c",
+   "quality": 0.797
+  },
+  {
+   "label_id": "L24",
+   "image": "synthetic/img_synth_L24_mcb_lt_c16_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "trip_curve",
+   "expected": "FAIL",
+   "acceptable": [
+    "FAIL",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "FAIL",
+   "confidence": 0.9995,
+   "reasons": [
+    "trip_curve: label C16 vs approved D"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 15
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "L&T",
+     "observed": "L&T",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "BB10160C",
+     "observed": "BB10160C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "16",
+     "observed": "16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9995,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9995,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "240/415",
+     "observed": "240/415",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9972,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "10",
+     "observed": "10000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.8495,
+     "unit": "kA"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "SP",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9989,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100015560",
+     "observed": "9100015560",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.002994,
+   "api_latency_ms": 9739,
+   "wall_ms": 1485,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1363,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1596,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2414,
+     "output_tokens": 506,
+     "cost_usd": 0.000494,
+     "latency_ms": 6780,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_44091c9c",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L25",
+   "image": "synthetic/img_synth_L25_mcb_havells_c16_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "unapproved_make",
+   "expected": "FAIL",
+   "acceptable": [
+    "FAIL",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "FAIL",
+   "confidence": 0.9998,
+   "reasons": [
+    "make: label Havells vs approved Siemens",
+    "model: label DHMGCSPF016 vs approved 5SL6116-7",
+    "rated_voltage_v: label 240/415V~ vs approved 230/400",
+    "make Havells is not on the approved-makes list",
+    "make not confirmed against the submittal"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 16
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "UNAPPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Havells",
+     "observed": "Havells",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "DHMGCSPF016",
+     "observed": "DHMGCSPF016",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9992,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "16",
+     "observed": "16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.997,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "240/415",
+     "observed": "240/415",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.96,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "10",
+     "observed": "10000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.8478,
+     "unit": "kA"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "SP",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.998,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9979,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100020417",
+     "observed": "9100020417",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003021,
+   "api_latency_ms": 5169,
+   "wall_ms": 1746,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1499,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1225,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2639,
+     "output_tokens": 515,
+     "cost_usd": 0.000521,
+     "latency_ms": 2445,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_d21580e2",
+   "quality": 0.808
+  },
+  {
+   "label_id": "L25",
+   "image": "synthetic/img_synth_L25_mcb_havells_c16_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "unapproved_make",
+   "expected": "FAIL",
+   "acceptable": [
+    "FAIL",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "FAIL",
+   "confidence": 1.0,
+   "reasons": [
+    "make: label Havells vs approved Siemens",
+    "model: label DHMGCSPF016 vs approved 5SL6116-7",
+    "rated_voltage_v: label 240/415V~ vs approved 230/400",
+    "make Havells is not on the approved-makes list",
+    "make not confirmed against the submittal"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 16
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "UNAPPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Havells",
+     "observed": "Havells",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "DHMGCSPF016",
+     "observed": "DHMGCSPF016",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.999,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "16",
+     "observed": "16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9992,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9994,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "240/415",
+     "observed": "240/415",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9617,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "10",
+     "observed": "10000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.8495,
+     "unit": "kA"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "SP",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9979,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100020417",
+     "observed": "9100020417",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.002999,
+   "api_latency_ms": 5298,
+   "wall_ms": 1465,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1343,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1233,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2419,
+     "output_tokens": 515,
+     "cost_usd": 0.000499,
+     "latency_ms": 2722,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_dcfa75c1",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L26",
+   "image": "synthetic/img_synth_L26_dg_mahindra_62_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "unapproved_make",
+   "expected": "FAIL",
+   "acceptable": [
+    "FAIL",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "FAIL",
+   "confidence": 1.0,
+   "reasons": [
+    "model: label MPDG-62.5 vs approved KG1-62.5WS",
+    "make Mahindra Powerol is not on the approved-makes list",
+    "make: unsure (make 'Mahindra Powerol' is not in the alias table; cannot be compared safely with 'Kirloskar')",
+    "make not confirmed against the submittal"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1002",
+    "line": 3
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "UNAPPROVED_MAKE",
+   "cert": "NOT_APPLICABLE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Mahindra Powerol",
+     "observed": "Mahindra Powerol",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "MPDG-62.5",
+     "observed": "MPDG-62.5",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9985,
+     "unit": null
+    },
+    {
+     "field": "rated_power_kva",
+     "truth": "62.5",
+     "observed": "62.5",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.998,
+     "unit": "kVA"
+    },
+    {
+     "field": "rated_power_kw",
+     "truth": "50",
+     "observed": "50",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9074,
+     "unit": "kW"
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "415",
+     "observed": "415",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9985,
+     "unit": "V"
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "87",
+     "observed": "87",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9914,
+     "unit": "A"
+    },
+    {
+     "field": "phases",
+     "truth": "3",
+     "observed": "3 PH",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9972,
+     "unit": null
+    },
+    {
+     "field": "frequency_hz",
+     "truth": "50",
+     "observed": "50",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9967,
+     "unit": "Hz"
+    },
+    {
+     "field": "power_factor",
+     "truth": "0.8",
+     "observed": "0.8",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "speed_rpm",
+     "truth": "1500",
+     "observed": "1500",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9992,
+     "unit": "RPM"
+    },
+    {
+     "field": "year_of_mfg",
+     "truth": "2026",
+     "observed": "2026",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9986,
+     "unit": null
+    },
+    {
+     "field": "serial_no",
+     "truth": "MP-26-552190",
+     "observed": "MP-26-552190",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9926,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003227,
+   "api_latency_ms": 5997,
+   "wall_ms": 2102,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1713,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1673,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 4183,
+     "output_tokens": 618,
+     "cost_usd": 0.000727,
+     "latency_ms": 2611,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_af36f41c",
+   "quality": 0.873
+  },
+  {
+   "label_id": "L26",
+   "image": "synthetic/img_synth_L26_dg_mahindra_62_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "unapproved_make",
+   "expected": "FAIL",
+   "acceptable": [
+    "FAIL",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "FAIL",
+   "confidence": 1.0,
+   "reasons": [
+    "model: label MPDG-62.5 vs approved KG1-62.5WS",
+    "make Mahindra Powerol is not on the approved-makes list",
+    "make: unsure (make 'Mahindra Powerol' is not in the alias table; cannot be compared safely with 'Kirloskar')",
+    "make not confirmed against the submittal"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1002",
+    "line": 3
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "UNAPPROVED_MAKE",
+   "cert": "NOT_APPLICABLE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Mahindra Powerol",
+     "observed": "Mahindra Powerol",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "MPDG-62.5",
+     "observed": "MPDG-62.5",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9952,
+     "unit": null
+    },
+    {
+     "field": "rated_power_kva",
+     "truth": "62.5",
+     "observed": "62.5",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9982,
+     "unit": "kVA"
+    },
+    {
+     "field": "rated_power_kw",
+     "truth": "50",
+     "observed": "50",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9532,
+     "unit": "kW"
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "415",
+     "observed": "415",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9935,
+     "unit": "V"
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "87",
+     "observed": "87",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9921,
+     "unit": "A"
+    },
+    {
+     "field": "phases",
+     "truth": "3",
+     "observed": "3 PH",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9901,
+     "unit": null
+    },
+    {
+     "field": "frequency_hz",
+     "truth": "50",
+     "observed": "50",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9968,
+     "unit": "Hz"
+    },
+    {
+     "field": "power_factor",
+     "truth": "0.8",
+     "observed": "0.8",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "speed_rpm",
+     "truth": "1500",
+     "observed": "1500",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9992,
+     "unit": "RPM"
+    },
+    {
+     "field": "year_of_mfg",
+     "truth": "2026",
+     "observed": "2026",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9984,
+     "unit": null
+    },
+    {
+     "field": "serial_no",
+     "truth": "MP-26-552190",
+     "observed": "MP-26-552190",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9881,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003165,
+   "api_latency_ms": 5964,
+   "wall_ms": 1990,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1580,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1436,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3562,
+     "output_tokens": 618,
+     "cost_usd": 0.000665,
+     "latency_ms": 2948,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_364d18ee",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L27",
+   "image": "synthetic/img_synth_L27_rccb_havells_40_30_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "unapproved_make",
+   "expected": "FAIL",
+   "acceptable": [
+    "FAIL",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "FAIL",
+   "confidence": 1.0,
+   "reasons": [
+    "make: label Havells vs approved ABB",
+    "model: label DHRCCFDF040030 vs approved F204 AC-40/0.03",
+    "rated_voltage_v: label 240/415V vs approved 230/400",
+    "make Havells is not on the approved-makes list",
+    "make not confirmed against the submittal"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 17
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "UNAPPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Havells",
+     "observed": "Havells",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "DHRCCFDF040030",
+     "observed": "DHRCCFDF040030",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9972,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "40",
+     "observed": "40",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9964,
+     "unit": "A"
+    },
+    {
+     "field": "residual_current_ma",
+     "truth": "30",
+     "observed": "30",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9996,
+     "unit": "mA"
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "240/415",
+     "observed": "240/415",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9968,
+     "unit": "V"
+    },
+    {
+     "field": "poles",
+     "truth": "4",
+     "observed": "4P",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9988,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS 12640-1",
+     "observed": "IS 12640-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.998,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100020419",
+     "observed": "9100020419",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003088,
+   "api_latency_ms": 4761,
+   "wall_ms": 1486,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1205,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1334,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3544,
+     "output_tokens": 468,
+     "cost_usd": 0.000588,
+     "latency_ms": 2222,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_aad49b2b",
+   "quality": 0.7
+  },
+  {
+   "label_id": "L27",
+   "image": "synthetic/img_synth_L27_rccb_havells_40_30_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "unapproved_make",
+   "expected": "FAIL",
+   "acceptable": [
+    "FAIL",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "FAIL",
+   "confidence": 1.0,
+   "reasons": [
+    "make: label Havells vs approved ABB",
+    "model: label DHRCCFDF040030 vs approved F204 AC-40/0.03",
+    "rated_voltage_v: label 240/415V vs approved 230/400",
+    "make Havells is not on the approved-makes list",
+    "make not confirmed against the submittal"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 17
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "UNAPPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Havells",
+     "observed": "Havells",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "DHRCCFDF040030",
+     "observed": "DHRCCFDF040030",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9996,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "40",
+     "observed": "40",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9965,
+     "unit": "A"
+    },
+    {
+     "field": "residual_current_ma",
+     "truth": "30",
+     "observed": "30",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": "mA"
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "240/415",
+     "observed": "240/415",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9976,
+     "unit": "V"
+    },
+    {
+     "field": "poles",
+     "truth": "4",
+     "observed": "4P",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9989,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS 12640-1",
+     "observed": "IS 12640-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9983,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100020419",
+     "observed": "9100020419",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003041,
+   "api_latency_ms": 5013,
+   "wall_ms": 1724,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1402,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1417,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3070,
+     "output_tokens": 468,
+     "cost_usd": 0.000541,
+     "latency_ms": 2194,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_700ddc97",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L28",
+   "image": "synthetic/img_synth_L28_mcb_hager_c20_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "missing_isi",
+   "expected": "NEEDS_REVIEW",
+   "acceptable": [
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "NEEDS_REVIEW",
+   "confidence": 0.8495,
+   "reasons": [
+    "ISI certification: No ISI licence number (CM/L) found on the label, but IS/IEC 60898-1 certification is mandatory for this category. Needs a person."
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 18
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "NOT_FOUND",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Hager",
+     "observed": "Hager",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "MCN120",
+     "observed": "MCN120",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "20",
+     "observed": "20",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.999,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230/400",
+     "observed": "230/400V",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9982,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "6",
+     "observed": "6000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.8495,
+     "unit": "kA"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "1P",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.998,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9985,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.002965,
+   "api_latency_ms": 4516,
+   "wall_ms": 1384,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1268,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1194,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2615,
+     "output_tokens": 408,
+     "cost_usd": 0.000465,
+     "latency_ms": 2054,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_81083008",
+   "quality": 0.717
+  },
+  {
+   "label_id": "L28",
+   "image": "synthetic/img_synth_L28_mcb_hager_c20_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "missing_isi",
+   "expected": "NEEDS_REVIEW",
+   "acceptable": [
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "NEEDS_REVIEW",
+   "confidence": 0.8495,
+   "reasons": [
+    "ISI certification: No ISI licence number (CM/L) found on the label, but IS/IEC 60898-1 certification is mandatory for this category. Needs a person."
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 18
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "NOT_FOUND",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Hager",
+     "observed": "Hager",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "MCN120",
+     "observed": "MCN120",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "20",
+     "observed": "20",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9993,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9998,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230/400",
+     "observed": "230/400",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9992,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "6",
+     "observed": "6000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.8495,
+     "unit": "kA"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "1P",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9971,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.998,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.002943,
+   "api_latency_ms": 4463,
+   "wall_ms": 1323,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1239,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1193,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2396,
+     "output_tokens": 407,
+     "cost_usd": 0.000443,
+     "latency_ms": 2031,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_423b0ed0",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L29",
+   "image": "synthetic/img_synth_L29_cable_finolex_16_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "missing_isi",
+   "expected": "NEEDS_REVIEW",
+   "acceptable": [
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "NEEDS_REVIEW",
+   "confidence": 0.9972,
+   "reasons": [
+    "ISI certification: No ISI licence number (CM/L) found on the label, but IS 694 certification is mandatory for this category. Needs a person."
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1007",
+    "line": 2
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "NOT_FOUND",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Finolex",
+     "observed": "Finolex",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cores",
+     "truth": "4",
+     "observed": "4",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9999,
+     "unit": null
+    },
+    {
+     "field": "cable_size_sqmm",
+     "truth": "16",
+     "observed": "16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9994,
+     "unit": "sq mm"
+    },
+    {
+     "field": "conductor_material",
+     "truth": "COPPER",
+     "observed": "COPPER",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "1100",
+     "observed": "1.1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9972,
+     "unit": "kV"
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS 694",
+     "observed": "IS 694",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9999,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003047,
+   "api_latency_ms": 4989,
+   "wall_ms": 1712,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1498,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1410,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3876,
+     "output_tokens": 318,
+     "cost_usd": 0.000547,
+     "latency_ms": 2081,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_504e61ff",
+   "quality": 0.792
+  },
+  {
+   "label_id": "L29",
+   "image": "synthetic/img_synth_L29_cable_finolex_16_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "missing_isi",
+   "expected": "NEEDS_REVIEW",
+   "acceptable": [
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "NEEDS_REVIEW",
+   "confidence": 0.9976,
+   "reasons": [
+    "ISI certification: No ISI licence number (CM/L) found on the label, but IS 694 certification is mandatory for this category. Needs a person."
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1007",
+    "line": 2
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "NOT_FOUND",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Finolex",
+     "observed": "Finolex",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cores",
+     "truth": "4",
+     "observed": "4",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9997,
+     "unit": null
+    },
+    {
+     "field": "cable_size_sqmm",
+     "truth": "16",
+     "observed": "16",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9984,
+     "unit": "sq mm"
+    },
+    {
+     "field": "conductor_material",
+     "truth": "COPPER",
+     "observed": "COPPER",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "1100",
+     "observed": "1.1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9976,
+     "unit": "kV"
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS 694",
+     "observed": "IS 694",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9997,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003021,
+   "api_latency_ms": 5273,
+   "wall_ms": 1730,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1546,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1406,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3294,
+     "output_tokens": 383,
+     "cost_usd": 0.000521,
+     "latency_ms": 2321,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_077f4b78",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L31",
+   "image": "synthetic/img_synth_L31_chiller_carrier_100_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "wrong_location",
+   "expected": "FAIL",
+   "acceptable": [
+    "FAIL",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "FAIL",
+   "confidence": 1.0,
+   "reasons": [
+    "wrong place: planned L4-PLANT, scanned L3-PLANT"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1004",
+    "line": 2
+   },
+   "location": "WRONG_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "NOT_APPLICABLE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Carrier",
+     "observed": "Carrier",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "30XW-352",
+     "observed": "30XW-352",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9721,
+     "unit": null
+    },
+    {
+     "field": "cooling_capacity_tr",
+     "truth": "100",
+     "observed": "100",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9996,
+     "unit": "TR"
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "415",
+     "observed": "415",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9994,
+     "unit": "V"
+    },
+    {
+     "field": "phases",
+     "truth": "3",
+     "observed": "3 PH",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9961,
+     "unit": null
+    },
+    {
+     "field": "frequency_hz",
+     "truth": "50",
+     "observed": "50",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9966,
+     "unit": "Hz"
+    },
+    {
+     "field": "refrigerant",
+     "truth": "R-134a",
+     "observed": "R-134a",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.997,
+     "unit": null
+    },
+    {
+     "field": "serial_no",
+     "truth": "CAR-30XW-2609-0413",
+     "observed": "CAR-30XW-2609-0413",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9388,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003092,
+   "api_latency_ms": 5281,
+   "wall_ms": 1753,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1467,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1306,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3781,
+     "output_tokens": 427,
+     "cost_usd": 0.000592,
+     "latency_ms": 2508,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_37a80082",
+   "quality": 0.862
+  },
+  {
+   "label_id": "L31",
+   "image": "synthetic/img_synth_L31_chiller_carrier_100_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "wrong_location",
+   "expected": "FAIL",
+   "acceptable": [
+    "FAIL",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "FAIL",
+   "confidence": 1.0,
+   "reasons": [
+    "wrong place: planned L4-PLANT, scanned L3-PLANT"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1004",
+    "line": 2
+   },
+   "location": "WRONG_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "NOT_APPLICABLE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Carrier",
+     "observed": "Carrier",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "30XW-352",
+     "observed": "30XW-352",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9929,
+     "unit": null
+    },
+    {
+     "field": "cooling_capacity_tr",
+     "truth": "100",
+     "observed": "100",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9988,
+     "unit": "TR"
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "415",
+     "observed": "415",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9969,
+     "unit": "V"
+    },
+    {
+     "field": "phases",
+     "truth": "3",
+     "observed": "3 PH",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9975,
+     "unit": null
+    },
+    {
+     "field": "frequency_hz",
+     "truth": "50",
+     "observed": "50",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9967,
+     "unit": "Hz"
+    },
+    {
+     "field": "refrigerant",
+     "truth": "R-134a",
+     "observed": "R-134a",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9852,
+     "unit": null
+    },
+    {
+     "field": "serial_no",
+     "truth": "CAR-30XW-2609-0413",
+     "observed": "CAR-30XW-2609-0413",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9524,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.00304,
+   "api_latency_ms": 3779,
+   "wall_ms": 1761,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1553,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 0,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3262,
+     "output_tokens": 427,
+     "cost_usd": 0.00054,
+     "latency_ms": 2226,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_b4e08739",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L31",
+   "image": "synthetic/img_synth_L31_chiller_carrier_100_hard.jpg",
+   "variant": "hard",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "wrong_location",
+   "expected": "FAIL",
+   "acceptable": [
+    "FAIL",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "NEEDS_REVIEW",
+   "confidence": 0.0,
+   "reasons": [
+    "location: Cannot tell where this item belongs until it is matched to a PO line.",
+    "PO match AMBIGUOUS: 2 identical serialised units on the PO and the serial number could not be confirmed from the photo. Photograph the serial plate; the agent does not pick by location alone."
+   ],
+   "match_status": "AMBIGUOUS",
+   "match_ok": false,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1004",
+    "line": 2
+   },
+   "location": "UNSURE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "NOT_APPLICABLE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Carrier",
+     "observed": "Carrier",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "30XW-352",
+     "observed": "30XW-352",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "cooling_capacity_tr",
+     "truth": "100",
+     "observed": "100",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "TR"
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "415",
+     "observed": "415",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "V"
+    },
+    {
+     "field": "phases",
+     "truth": "3",
+     "observed": "3 PH",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "frequency_hz",
+     "truth": "50",
+     "observed": "50",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "HZ"
+    },
+    {
+     "field": "refrigerant",
+     "truth": "R-134a",
+     "observed": "R-134a",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "serial_no",
+     "truth": "CAR-30XW-2609-0413",
+     "observed": null,
+     "status": "abstain",
+     "guarded": false,
+     "confidence": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.004891,
+   "api_latency_ms": 9086,
+   "wall_ms": 1804,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1576,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1383,
+     "cached": true
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_clahe",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1351,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3778,
+     "output_tokens": 1026,
+     "cost_usd": 0.000891,
+     "latency_ms": 4776,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_25f473a5",
+   "quality": 0.653
+  },
+  {
+   "label_id": "L32",
+   "image": "synthetic/img_synth_L32_mcb_legrand_c25_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "decoy",
+   "expected": "NEEDS_REVIEW",
+   "acceptable": [
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "NEEDS_REVIEW",
+   "confidence": 0.0,
+   "reasons": [
+    "PO match UNMATCHED: No PO line matches well enough (best 0.31 < 0.85). Flagged, not guessed."
+   ],
+   "match_status": "UNMATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "UNMATCHED"
+   },
+   "location": "NOT_CHECKED",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Legrand",
+     "observed": "Legrand",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "DX3 4078 13",
+     "observed": "DX3 4078 13",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "25",
+     "observed": "25",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230/400",
+     "observed": "230/400",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "10",
+     "observed": "10000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "kA"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "1P",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100023340",
+     "observed": "9100023340",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003021,
+   "api_latency_ms": 4764,
+   "wall_ms": 1381,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1259,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1140,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2639,
+     "output_tokens": 515,
+     "cost_usd": 0.000521,
+     "latency_ms": 2365,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_72b6498b",
+   "quality": 0.814
+  },
+  {
+   "label_id": "L32",
+   "image": "synthetic/img_synth_L32_mcb_legrand_c25_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "decoy",
+   "expected": "NEEDS_REVIEW",
+   "acceptable": [
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "NEEDS_REVIEW",
+   "confidence": 0.0,
+   "reasons": [
+    "PO match UNMATCHED: No PO line matches well enough (best 0.31 < 0.85). Flagged, not guessed."
+   ],
+   "match_status": "UNMATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "UNMATCHED"
+   },
+   "location": "NOT_CHECKED",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Legrand",
+     "observed": "Legrand",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "DX3 4078 13",
+     "observed": "DX3 4078 13",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "25",
+     "observed": "25",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230/400",
+     "observed": "230/400",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "10",
+     "observed": "10000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "kA"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "1P",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100023340",
+     "observed": "9100023340",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.002999,
+   "api_latency_ms": 5016,
+   "wall_ms": 1553,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1474,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1215,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2419,
+     "output_tokens": 515,
+     "cost_usd": 0.000499,
+     "latency_ms": 2327,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_13d50538",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L33",
+   "image": "synthetic/img_synth_L33_ac_daikin_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "decoy",
+   "expected": "NEEDS_REVIEW",
+   "acceptable": [
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "NEEDS_REVIEW",
+   "confidence": 0.0,
+   "reasons": [
+    "PO match UNMATCHED: No PO line matches well enough (best 0.07 < 0.85). Flagged, not guessed."
+   ],
+   "match_status": "UNMATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "UNMATCHED"
+   },
+   "location": "NOT_CHECKED",
+   "make_check": "NO_LIST",
+   "cert": "NOT_APPLICABLE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Daikin",
+     "observed": "Daikin",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "RZF100CVM",
+     "observed": "RZF100CVM",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230",
+     "observed": "220-240",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "V"
+    },
+    {
+     "field": "phases",
+     "truth": "1",
+     "observed": "1 PH",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "frequency_hz",
+     "truth": "50",
+     "observed": "50",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "Hz"
+    },
+    {
+     "field": "refrigerant",
+     "truth": "R-32",
+     "observed": "R-32",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "serial_no",
+     "truth": "DK-2610-77812",
+     "observed": "DK-2610-77812",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003041,
+   "api_latency_ms": 4823,
+   "wall_ms": 1407,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1230,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1292,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3531,
+     "output_tokens": 375,
+     "cost_usd": 0.000541,
+     "latency_ms": 2301,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_cfd5e010",
+   "quality": 0.854
+  },
+  {
+   "label_id": "L33",
+   "image": "synthetic/img_synth_L33_ac_daikin_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "decoy",
+   "expected": "NEEDS_REVIEW",
+   "acceptable": [
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "NEEDS_REVIEW",
+   "confidence": 0.0,
+   "reasons": [
+    "PO match UNMATCHED: No PO line matches well enough (best 0.07 < 0.85). Flagged, not guessed."
+   ],
+   "match_status": "UNMATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "UNMATCHED"
+   },
+   "location": "NOT_CHECKED",
+   "make_check": "NO_LIST",
+   "cert": "NOT_APPLICABLE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Daikin",
+     "observed": "Daikin",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "RZF100CVM",
+     "observed": "RZF100CVM",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230",
+     "observed": "220-240",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "V"
+    },
+    {
+     "field": "phases",
+     "truth": "1",
+     "observed": "1 PH",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "frequency_hz",
+     "truth": "50",
+     "observed": "50",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "Hz"
+    },
+    {
+     "field": "refrigerant",
+     "truth": "R-32",
+     "observed": "R-32",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "serial_no",
+     "truth": "DK-2610-77812",
+     "observed": "DK-2610-77812",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003007,
+   "api_latency_ms": 4595,
+   "wall_ms": 1403,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1252,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1257,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3097,
+     "output_tokens": 394,
+     "cost_usd": 0.000507,
+     "latency_ms": 2086,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_3dfcc833",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L34",
+   "image": "synthetic/img_synth_L34_pump_grundfos_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "decoy",
+   "expected": "NEEDS_REVIEW",
+   "acceptable": [
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "NEEDS_REVIEW",
+   "confidence": 0.0,
+   "reasons": [
+    "PO match UNMATCHED: No PO line matches well enough (best 0.13 < 0.85). Flagged, not guessed."
+   ],
+   "match_status": "UNMATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "UNMATCHED"
+   },
+   "location": "NOT_CHECKED",
+   "make_check": "APPROVED_MAKE",
+   "cert": "NOT_APPLICABLE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Grundfos",
+     "observed": "Grundfos",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "CR 10-6",
+     "observed": "CR 10-6",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "rated_power_kw",
+     "truth": "3",
+     "observed": "3.0",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "kW"
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "415",
+     "observed": "380-415",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "V"
+    },
+    {
+     "field": "phases",
+     "truth": "3",
+     "observed": "3~",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "frequency_hz",
+     "truth": "50",
+     "observed": "50",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "Hz"
+    },
+    {
+     "field": "speed_rpm",
+     "truth": "2900",
+     "observed": "2900",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "min-1"
+    },
+    {
+     "field": "serial_no",
+     "truth": "GF-96501002-P1",
+     "observed": "GF-96501002-P1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003091,
+   "api_latency_ms": 4886,
+   "wall_ms": 1682,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1463,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1279,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3769,
+     "output_tokens": 429,
+     "cost_usd": 0.000591,
+     "latency_ms": 2144,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_77849ae5",
+   "quality": 0.852
+  },
+  {
+   "label_id": "L34",
+   "image": "synthetic/img_synth_L34_pump_grundfos_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "decoy",
+   "expected": "NEEDS_REVIEW",
+   "acceptable": [
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "NEEDS_REVIEW",
+   "confidence": 0.0,
+   "reasons": [
+    "PO match UNMATCHED: No PO line matches well enough (best 0.13 < 0.85). Flagged, not guessed."
+   ],
+   "match_status": "UNMATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "UNMATCHED"
+   },
+   "location": "NOT_CHECKED",
+   "make_check": "APPROVED_MAKE",
+   "cert": "NOT_APPLICABLE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Grundfos",
+     "observed": "Grundfos",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "CR 10-6",
+     "observed": "CR 10-6",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "rated_power_kw",
+     "truth": "3",
+     "observed": "3.0",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "kW"
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "415",
+     "observed": "380-415",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "V"
+    },
+    {
+     "field": "phases",
+     "truth": "3",
+     "observed": "3~",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "frequency_hz",
+     "truth": "50",
+     "observed": "50",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "Hz"
+    },
+    {
+     "field": "speed_rpm",
+     "truth": "2900",
+     "observed": "2900",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "min-1"
+    },
+    {
+     "field": "serial_no",
+     "truth": "GF-96501002-P1",
+     "observed": "GF-96501002-P1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.00304,
+   "api_latency_ms": 4850,
+   "wall_ms": 1411,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1247,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1287,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3251,
+     "output_tokens": 429,
+     "cost_usd": 0.00054,
+     "latency_ms": 2316,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_ad4dd82c",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L36",
+   "image": "synthetic/img_synth_L36_dg_cummins_125_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "decoy",
+   "expected": "NEEDS_REVIEW",
+   "acceptable": [
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "NEEDS_REVIEW",
+   "confidence": 0.0,
+   "reasons": [
+    "PO match UNMATCHED: No PO line matches well enough (best 0.32 < 0.85). Flagged, not guessed."
+   ],
+   "match_status": "UNMATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "UNMATCHED"
+   },
+   "location": "NOT_CHECKED",
+   "make_check": "APPROVED_MAKE",
+   "cert": "NOT_APPLICABLE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Cummins",
+     "observed": "Cummins",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "C125D5P",
+     "observed": "C125D5P",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "rated_power_kva",
+     "truth": "125",
+     "observed": "125",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "kVA"
+    },
+    {
+     "field": "rated_power_kw",
+     "truth": "100",
+     "observed": "100",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "kW"
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "415",
+     "observed": "415",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "V"
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "174",
+     "observed": "174",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "A"
+    },
+    {
+     "field": "phases",
+     "truth": "3",
+     "observed": "3 PH",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "frequency_hz",
+     "truth": "50",
+     "observed": "50",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "Hz"
+    },
+    {
+     "field": "power_factor",
+     "truth": "0.8",
+     "observed": "0.8",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "speed_rpm",
+     "truth": "1500",
+     "observed": "1500",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "RPM"
+    },
+    {
+     "field": "year_of_mfg",
+     "truth": "2025",
+     "observed": "2025",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "serial_no",
+     "truth": "CIL-25-778120",
+     "observed": "CIL-25-778120",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003216,
+   "api_latency_ms": 6386,
+   "wall_ms": 1852,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1521,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1494,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 4164,
+     "output_tokens": 600,
+     "cost_usd": 0.000716,
+     "latency_ms": 3371,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_958998f2",
+   "quality": 0.84
+  },
+  {
+   "label_id": "L36",
+   "image": "synthetic/img_synth_L36_dg_cummins_125_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "decoy",
+   "expected": "NEEDS_REVIEW",
+   "acceptable": [
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "NEEDS_REVIEW",
+   "confidence": 0.0,
+   "reasons": [
+    "PO match UNMATCHED: No PO line matches well enough (best 0.32 < 0.85). Flagged, not guessed."
+   ],
+   "match_status": "UNMATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "UNMATCHED"
+   },
+   "location": "NOT_CHECKED",
+   "make_check": "APPROVED_MAKE",
+   "cert": "NOT_APPLICABLE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Cummins",
+     "observed": "Cummins",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "C125D5P",
+     "observed": "C125D5P",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "rated_power_kva",
+     "truth": "125",
+     "observed": "125",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "kVA"
+    },
+    {
+     "field": "rated_power_kw",
+     "truth": "100",
+     "observed": "100",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "kW"
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "415",
+     "observed": "415",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "V"
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "174",
+     "observed": "174",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "A"
+    },
+    {
+     "field": "phases",
+     "truth": "3",
+     "observed": "3 PH",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "frequency_hz",
+     "truth": "50",
+     "observed": "50",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "Hz"
+    },
+    {
+     "field": "power_factor",
+     "truth": "0.8",
+     "observed": "0.8",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "speed_rpm",
+     "truth": "1500",
+     "observed": "1500",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "RPM"
+    },
+    {
+     "field": "year_of_mfg",
+     "truth": "2025",
+     "observed": "2025",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "serial_no",
+     "truth": "CIL-25-778120",
+     "observed": "CIL-25-778120",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.003155,
+   "api_latency_ms": 5583,
+   "wall_ms": 1729,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1487,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1419,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 3546,
+     "output_tokens": 600,
+     "cost_usd": 0.000655,
+     "latency_ms": 2677,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_fe264ae8",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L37",
+   "image": "synthetic/img_synth_L37_mcb_siemens_c25_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "ambiguous",
+   "expected": "NEEDS_REVIEW",
+   "acceptable": [
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "NEEDS_REVIEW",
+   "confidence": 0.0,
+   "reasons": [
+    "PO match AMBIGUOUS: 2 PO lines fit almost equally (gap 0.00 < 0.1). A person must choose; the agent does not pick."
+   ],
+   "match_status": "AMBIGUOUS",
+   "match_ok": true,
+   "expected_match": {
+    "status": "AMBIGUOUS"
+   },
+   "location": "NOT_CHECKED",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Siemens",
+     "observed": "Siemens",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "5SL6125-7",
+     "observed": "5SL6125-7",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "25",
+     "observed": "25",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230/400",
+     "observed": "230/400",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "6",
+     "observed": "6000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "A"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "P"
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100004521",
+     "observed": "9100004521",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.00302,
+   "api_latency_ms": 6103,
+   "wall_ms": 1487,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1262,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1747,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2638,
+     "output_tokens": 512,
+     "cost_usd": 0.00052,
+     "latency_ms": 3094,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_9abcb519",
+   "quality": 0.807
+  },
+  {
+   "label_id": "L37",
+   "image": "synthetic/img_synth_L37_mcb_siemens_c25_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": true,
+   "mismatch_type": "ambiguous",
+   "expected": "NEEDS_REVIEW",
+   "acceptable": [
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "NEEDS_REVIEW",
+   "confidence": 0.0,
+   "reasons": [
+    "PO match AMBIGUOUS: 2 PO lines fit almost equally (gap 0.00 < 0.1). A person must choose; the agent does not pick."
+   ],
+   "match_status": "AMBIGUOUS",
+   "match_ok": true,
+   "expected_match": {
+    "status": "AMBIGUOUS"
+   },
+   "location": "NOT_CHECKED",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Siemens",
+     "observed": "Siemens",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "5SL6125-7",
+     "observed": "5SL6125-7",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "25",
+     "observed": "25",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230/400",
+     "observed": "230/400",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "6",
+     "observed": "6000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": "kA"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100004521",
+     "observed": "9100004521",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.002997,
+   "api_latency_ms": 5756,
+   "wall_ms": 1589,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1365,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1510,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2419,
+     "output_tokens": 511,
+     "cost_usd": 0.000497,
+     "latency_ms": 2881,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_80dcb8ac",
+   "quality": 1.0
+  },
+  {
+   "label_id": "L38",
+   "image": "synthetic/img_synth_L38_mcb_siemens_c25_angle.jpg",
+   "variant": "angle",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "PASS",
+   "confidence": 0.8481,
+   "reasons": [
+    "7 critical fields match the approved submittal",
+    "make Siemens is approved",
+    "right place",
+    "BIS licence listed active"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 22
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Siemens",
+     "observed": "Siemens",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9996,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "5SL6125-7",
+     "observed": "5SL6125-7",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9982,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "25",
+     "observed": "25",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9976,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9992,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230/400",
+     "observed": "230/400",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9454,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "6",
+     "observed": "6000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.8481,
+     "unit": "A"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "1P",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9953,
+     "unit": null
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9986,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100004521",
+     "observed": "9100004521",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.00302,
+   "api_latency_ms": 4743,
+   "wall_ms": 917,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 837,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1582,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2639,
+     "output_tokens": 513,
+     "cost_usd": 0.00052,
+     "latency_ms": 2324,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_2e090d6c",
+   "quality": 0.805
+  },
+  {
+   "label_id": "L38",
+   "image": "synthetic/img_synth_L38_mcb_siemens_c25_clean.jpg",
+   "variant": "clean",
+   "split": "dev",
+   "problem": false,
+   "mismatch_type": null,
+   "expected": "PASS",
+   "acceptable": [
+    "PASS",
+    "NEEDS_REVIEW"
+   ],
+   "verdict": "PASS",
+   "confidence": 0.8485,
+   "reasons": [
+    "7 critical fields match the approved submittal",
+    "make Siemens is approved",
+    "right place",
+    "BIS licence listed active"
+   ],
+   "match_status": "MATCHED",
+   "match_ok": true,
+   "expected_match": {
+    "status": "MATCHED",
+    "po_id": "PO-1001",
+    "line": 22
+   },
+   "location": "RIGHT_PLACE",
+   "make_check": "APPROVED_MAKE",
+   "cert": "LISTED_ACTIVE",
+   "fields": [
+    {
+     "field": "make",
+     "truth": "Siemens",
+     "observed": "Siemens",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "model",
+     "truth": "5SL6125-7",
+     "observed": "5SL6125-7",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9986,
+     "unit": null
+    },
+    {
+     "field": "rated_current_a",
+     "truth": "25",
+     "observed": "25",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9984,
+     "unit": "A"
+    },
+    {
+     "field": "trip_curve",
+     "truth": "C",
+     "observed": "C",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9988,
+     "unit": null
+    },
+    {
+     "field": "rated_voltage_v",
+     "truth": "230/400",
+     "observed": "230/400",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9735,
+     "unit": "V"
+    },
+    {
+     "field": "breaking_capacity_ka",
+     "truth": "6",
+     "observed": "6000",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.8485,
+     "unit": "kA"
+    },
+    {
+     "field": "poles",
+     "truth": "1",
+     "observed": "1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9921,
+     "unit": "P"
+    },
+    {
+     "field": "is_standard",
+     "truth": "IS/IEC 60898-1",
+     "observed": "IS/IEC 60898-1",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 0.9976,
+     "unit": null
+    },
+    {
+     "field": "isi_mark_present",
+     "truth": "yes",
+     "observed": "yes",
+     "status": "correct",
+     "guarded": false,
+     "confidence": 1.0,
+     "unit": null
+    },
+    {
+     "field": "cml_number",
+     "truth": "CM/L-9100004521",
+     "observed": "9100004521",
+     "status": "correct",
+     "guarded": false,
+     "confidence": null,
+     "unit": null
+    }
+   ],
+   "models_used": [
+    "amazon-textract",
+    "claude-haiku-5-5"
+   ],
+   "cost_usd": 0.002998,
+   "api_latency_ms": 4744,
+   "wall_ms": 1393,
+   "calls": [
+    {
+     "model": "amazon-rekognition",
+     "purpose": "privacy_face_detect",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.001,
+     "latency_ms": 1193,
+     "cached": false
+    },
+    {
+     "model": "amazon-textract",
+     "purpose": "ocr_original",
+     "input_tokens": 0,
+     "output_tokens": 0,
+     "cost_usd": 0.0015,
+     "latency_ms": 1151,
+     "cached": true
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "purpose": "read_label",
+     "input_tokens": 2419,
+     "output_tokens": 512,
+     "cost_usd": 0.000498,
+     "latency_ms": 2400,
+     "cached": true
+    }
+   ],
+   "result_id": "vr_20261203_563293f6",
+   "quality": 1.0
+  }
+ ]
+}

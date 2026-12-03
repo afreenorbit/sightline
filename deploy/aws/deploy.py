@@ -41,7 +41,13 @@ def log(*a):
 
 
 def read_key() -> str:
-    for line in (ROOT / ".env").read_text(encoding="utf-8").splitlines():
+    for name in ("ANTHROPIC_API_KEY", "CLAUDE_API_KEY"):
+        if os.getenv(name, "").strip():
+            return os.environ[name].strip()
+    env = ROOT / ".env"
+    if not env.exists():
+        sys.exit("Set ANTHROPIC_API_KEY (or CLAUDE_API_KEY) in the environment or in .env")
+    for line in env.read_text(encoding="utf-8").splitlines():
         k, _, v = line.partition("=")
         if k.strip() in {"ANTHROPIC_API_KEY", "CLAUDE_API_KEY"} and v.strip():
             return v.strip().strip('"').strip("'")

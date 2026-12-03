@@ -1,0 +1,71 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "ts": {
+      "title": "Ts",
+      "type": "string"
+    },
+    "actor": {
+      "enum": [
+        "agent",
+        "human"
+      ],
+      "title": "Actor",
+      "type": "string"
+    },
+    "action": {
+      "enum": [
+        "read_label",
+        "find_record",
+        "verify",
+        "bis_lookup",
+        "review_decision",
+        "ocr",
+        "vision",
+        "privacy",
+        "check_delivery",
+        "location_check"
+      ],
+      "title": "Action",
+      "type": "string"
+    },
+    "input_ref": {
+      "title": "Input Ref",
+      "type": "string"
+    },
+    "output_ref": {
+      "default": "",
+      "title": "Output Ref",
+      "type": "string"
+    },
+    "model": {
+      "default": "",
+      "title": "Model",
+      "type": "string"
+    },
+    "cost_usd": {
+      "default": 0.0,
+      "title": "Cost Usd",
+      "type": "number"
+    },
+    "latency_ms": {
+      "default": 0,
+      "title": "Latency Ms",
+      "type": "integer"
+    },
+    "detail": {
+      "additionalProperties": true,
+      "default": {},
+      "title": "Detail",
+      "type": "object"
+    }
+  },
+  "required": [
+    "ts",
+    "actor",
+    "action",
+    "input_ref"
+  ],
+  "title": "ActionLogEntry",
+  "type": "object"
+}

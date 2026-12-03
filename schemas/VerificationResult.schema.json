@@ -1,0 +1,1012 @@
+{
+  "$defs": {
+    "AssetRegisterRow": {
+      "additionalProperties": false,
+      "properties": {
+        "tag": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Tag"
+        },
+        "project_id": {
+          "title": "Project Id",
+          "type": "string"
+        },
+        "po_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Po Id"
+        },
+        "po_line": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Po Line"
+        },
+        "submittal_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Submittal Id"
+        },
+        "equipment_type": {
+          "title": "Equipment Type",
+          "type": "string"
+        },
+        "make": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Make"
+        },
+        "model": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model"
+        },
+        "serial_no": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Serial No"
+        },
+        "location": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Location"
+        },
+        "verdict": {
+          "enum": [
+            "PASS",
+            "FAIL",
+            "NEEDS_REVIEW"
+          ],
+          "title": "Verdict",
+          "type": "string"
+        },
+        "photo": {
+          "title": "Photo",
+          "type": "string"
+        },
+        "verified_at": {
+          "title": "Verified At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "project_id",
+        "equipment_type",
+        "verdict",
+        "photo",
+        "verified_at"
+      ],
+      "title": "AssetRegisterRow",
+      "type": "object"
+    },
+    "BBox": {
+      "additionalProperties": false,
+      "description": "Normalised 0-1 box, origin top-left.",
+      "properties": {
+        "x": {
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "title": "Y",
+          "type": "number"
+        },
+        "w": {
+          "title": "W",
+          "type": "number"
+        },
+        "h": {
+          "title": "H",
+          "type": "number"
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "w",
+        "h"
+      ],
+      "title": "BBox",
+      "type": "object"
+    },
+    "Certification": {
+      "additionalProperties": false,
+      "properties": {
+        "cml_number": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cml Number"
+        },
+        "format_valid": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Format Valid"
+        },
+        "isi_required": {
+          "default": false,
+          "title": "Isi Required",
+          "type": "boolean"
+        },
+        "lookup_status": {
+          "default": "NOT_APPLICABLE",
+          "enum": [
+            "LISTED_ACTIVE",
+            "LISTED_INACTIVE",
+            "NOT_FOUND",
+            "LOOKUP_UNAVAILABLE",
+            "NOT_APPLICABLE"
+          ],
+          "title": "Lookup Status",
+          "type": "string"
+        },
+        "lookup_mode": {
+          "default": "off",
+          "title": "Lookup Mode",
+          "type": "string"
+        },
+        "statement": {
+          "default": "",
+          "title": "Statement",
+          "type": "string"
+        },
+        "source": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Evidence"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "title": "Certification",
+      "type": "object"
+    },
+    "Evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": [
+            "photo",
+            "document",
+            "bis_record",
+            "rule",
+            "location_tag"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "image_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Image Id"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/BBox"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "raw_text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Raw Text"
+        },
+        "doc": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Doc"
+        },
+        "page": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Page"
+        },
+        "row": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Row"
+        },
+        "url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Url"
+        },
+        "retrieved_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Retrieved At"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "required": [
+        "type"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    },
+    "ExtractedField": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value"
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unit"
+        },
+        "raw_text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Raw Text"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/BBox"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "ocr_confidence": {
+          "default": 0.0,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Ocr Confidence",
+          "type": "number"
+        },
+        "vision_confidence": {
+          "default": "low",
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ],
+          "title": "Vision Confidence",
+          "type": "string"
+        },
+        "agreement": {
+          "default": false,
+          "title": "Agreement",
+          "type": "boolean"
+        },
+        "confusion_dependent": {
+          "default": false,
+          "title": "Confusion Dependent",
+          "type": "boolean"
+        },
+        "guarded": {
+          "default": false,
+          "title": "Guarded",
+          "type": "boolean"
+        },
+        "source": {
+          "const": "photo",
+          "default": "photo",
+          "title": "Source",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "ExtractedField",
+      "type": "object"
+    },
+    "FieldVerdict": {
+      "additionalProperties": false,
+      "properties": {
+        "field": {
+          "title": "Field",
+          "type": "string"
+        },
+        "observed": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Observed"
+        },
+        "expected": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Expected"
+        },
+        "status": {
+          "enum": [
+            "MATCH",
+            "MISMATCH",
+            "UNSURE",
+            "NOT_IN_SUBMITTAL",
+            "NOT_ON_LABEL"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "critical": {
+          "default": false,
+          "title": "Critical",
+          "type": "boolean"
+        },
+        "confidence": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "rule": {
+          "title": "Rule",
+          "type": "string"
+        },
+        "explanation": {
+          "default": "",
+          "title": "Explanation",
+          "type": "string"
+        },
+        "evidence": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "field",
+        "status",
+        "confidence",
+        "rule"
+      ],
+      "title": "FieldVerdict",
+      "type": "object"
+    },
+    "LocationCheck": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "RIGHT_PLACE",
+            "WRONG_PLACE",
+            "NOT_CHECKED",
+            "UNSURE"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "scanned_location": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Scanned Location"
+        },
+        "planned_location": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Planned Location"
+        },
+        "explanation": {
+          "default": "",
+          "title": "Explanation",
+          "type": "string"
+        },
+        "evidence": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "status"
+      ],
+      "title": "LocationCheck",
+      "type": "object"
+    },
+    "MakeCheck": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "APPROVED_MAKE",
+            "UNAPPROVED_MAKE",
+            "UNSURE",
+            "NO_LIST"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "observed_make": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Observed Make"
+        },
+        "canonical_make": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Canonical Make"
+        },
+        "approved_makes": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Approved Makes",
+          "type": "array"
+        },
+        "explanation": {
+          "default": "",
+          "title": "Explanation",
+          "type": "string"
+        },
+        "evidence": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "status"
+      ],
+      "title": "MakeCheck",
+      "type": "object"
+    },
+    "MatchCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "po_id": {
+          "title": "Po Id",
+          "type": "string"
+        },
+        "line": {
+          "title": "Line",
+          "type": "integer"
+        },
+        "submittal_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Submittal Id"
+        },
+        "score": {
+          "title": "Score",
+          "type": "number"
+        },
+        "model": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model"
+        },
+        "make": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Make"
+        }
+      },
+      "required": [
+        "po_id",
+        "line",
+        "score"
+      ],
+      "title": "MatchCandidate",
+      "type": "object"
+    },
+    "MatchResult": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "MATCHED",
+            "AMBIGUOUS",
+            "UNMATCHED"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "po_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Po Id"
+        },
+        "line": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Line"
+        },
+        "submittal_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Submittal Id"
+        },
+        "match_score": {
+          "default": 0.0,
+          "title": "Match Score",
+          "type": "number"
+        },
+        "candidates": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/MatchCandidate"
+          },
+          "title": "Candidates",
+          "type": "array"
+        },
+        "explanation": {
+          "default": "",
+          "title": "Explanation",
+          "type": "string"
+        },
+        "evidence": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "status"
+      ],
+      "title": "MatchResult",
+      "type": "object"
+    },
+    "Overall": {
+      "additionalProperties": false,
+      "properties": {
+        "verdict": {
+          "enum": [
+            "PASS",
+            "FAIL",
+            "NEEDS_REVIEW"
+          ],
+          "title": "Verdict",
+          "type": "string"
+        },
+        "confidence": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "needs_human_review": {
+          "title": "Needs Human Review",
+          "type": "boolean"
+        },
+        "reasons": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Reasons",
+          "type": "array"
+        },
+        "next_action": {
+          "default": "",
+          "title": "Next Action",
+          "type": "string"
+        }
+      },
+      "required": [
+        "verdict",
+        "confidence",
+        "needs_human_review"
+      ],
+      "title": "Overall",
+      "type": "object"
+    },
+    "ReviewDecision": {
+      "additionalProperties": false,
+      "properties": {
+        "result_id": {
+          "title": "Result Id",
+          "type": "string"
+        },
+        "decision": {
+          "enum": [
+            "CONFIRM_PASS",
+            "CONFIRM_FAIL",
+            "RESHOOT"
+          ],
+          "title": "Decision",
+          "type": "string"
+        },
+        "reviewer": {
+          "title": "Reviewer",
+          "type": "string"
+        },
+        "note": {
+          "default": "",
+          "title": "Note",
+          "type": "string"
+        },
+        "decided_at": {
+          "title": "Decided At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "result_id",
+        "decision",
+        "reviewer",
+        "decided_at"
+      ],
+      "title": "ReviewDecision",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "result_id": {
+      "title": "Result Id",
+      "type": "string"
+    },
+    "reading_id": {
+      "title": "Reading Id",
+      "type": "string"
+    },
+    "project_id": {
+      "title": "Project Id",
+      "type": "string"
+    },
+    "image_id": {
+      "title": "Image Id",
+      "type": "string"
+    },
+    "created_at": {
+      "title": "Created At",
+      "type": "string"
+    },
+    "equipment_type": {
+      "default": "other",
+      "title": "Equipment Type",
+      "type": "string"
+    },
+    "match": {
+      "$ref": "#/$defs/MatchResult"
+    },
+    "observed_fields": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/ExtractedField"
+      },
+      "title": "Observed Fields",
+      "type": "array"
+    },
+    "field_verdicts": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/FieldVerdict"
+      },
+      "title": "Field Verdicts",
+      "type": "array"
+    },
+    "make_check": {
+      "$ref": "#/$defs/MakeCheck"
+    },
+    "certification": {
+      "$ref": "#/$defs/Certification"
+    },
+    "location_check": {
+      "$ref": "#/$defs/LocationCheck"
+    },
+    "overall": {
+      "$ref": "#/$defs/Overall"
+    },
+    "asset_register_row": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/AssetRegisterRow"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "review": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ReviewDecision"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "models_used": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Models Used",
+      "type": "array"
+    },
+    "cost_usd": {
+      "default": 0.0,
+      "title": "Cost Usd",
+      "type": "number"
+    },
+    "latency_ms": {
+      "default": 0,
+      "title": "Latency Ms",
+      "type": "integer"
+    },
+    "thresholds": {
+      "additionalProperties": {
+        "type": "number"
+      },
+      "default": {},
+      "title": "Thresholds",
+      "type": "object"
+    }
+  },
+  "required": [
+    "result_id",
+    "reading_id",
+    "project_id",
+    "image_id",
+    "created_at",
+    "match",
+    "make_check",
+    "certification",
+    "location_check",
+    "overall"
+  ],
+  "title": "VerificationResult",
+  "type": "object"
+}

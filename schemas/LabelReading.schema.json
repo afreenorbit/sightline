@@ -1,0 +1,401 @@
+{
+  "$defs": {
+    "BBox": {
+      "additionalProperties": false,
+      "description": "Normalised 0-1 box, origin top-left.",
+      "properties": {
+        "x": {
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "title": "Y",
+          "type": "number"
+        },
+        "w": {
+          "title": "W",
+          "type": "number"
+        },
+        "h": {
+          "title": "H",
+          "type": "number"
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "w",
+        "h"
+      ],
+      "title": "BBox",
+      "type": "object"
+    },
+    "ExtractedField": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value"
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unit"
+        },
+        "raw_text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Raw Text"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/BBox"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "ocr_confidence": {
+          "default": 0.0,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Ocr Confidence",
+          "type": "number"
+        },
+        "vision_confidence": {
+          "default": "low",
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ],
+          "title": "Vision Confidence",
+          "type": "string"
+        },
+        "agreement": {
+          "default": false,
+          "title": "Agreement",
+          "type": "boolean"
+        },
+        "confusion_dependent": {
+          "default": false,
+          "title": "Confusion Dependent",
+          "type": "boolean"
+        },
+        "guarded": {
+          "default": false,
+          "title": "Guarded",
+          "type": "boolean"
+        },
+        "source": {
+          "const": "photo",
+          "default": "photo",
+          "title": "Source",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "ExtractedField",
+      "type": "object"
+    },
+    "ImageQuality": {
+      "additionalProperties": false,
+      "properties": {
+        "blur": {
+          "description": "0 sharp .. 1 very blurred",
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Blur",
+          "type": "number"
+        },
+        "glare": {
+          "description": "fraction of saturated pixels, scaled",
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Glare",
+          "type": "number"
+        },
+        "score": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Score",
+          "type": "number"
+        },
+        "width": {
+          "default": 0,
+          "title": "Width",
+          "type": "integer"
+        },
+        "height": {
+          "default": 0,
+          "title": "Height",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "blur",
+        "glare",
+        "score"
+      ],
+      "title": "ImageQuality",
+      "type": "object"
+    },
+    "ModelCall": {
+      "additionalProperties": false,
+      "properties": {
+        "model": {
+          "title": "Model",
+          "type": "string"
+        },
+        "purpose": {
+          "title": "Purpose",
+          "type": "string"
+        },
+        "input_tokens": {
+          "default": 0,
+          "title": "Input Tokens",
+          "type": "integer"
+        },
+        "output_tokens": {
+          "default": 0,
+          "title": "Output Tokens",
+          "type": "integer"
+        },
+        "cost_usd": {
+          "default": 0.0,
+          "title": "Cost Usd",
+          "type": "number"
+        },
+        "latency_ms": {
+          "default": 0,
+          "title": "Latency Ms",
+          "type": "integer"
+        },
+        "cached": {
+          "default": false,
+          "title": "Cached",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "model",
+        "purpose"
+      ],
+      "title": "ModelCall",
+      "type": "object"
+    },
+    "OcrToken": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "bbox": {
+          "$ref": "#/$defs/BBox"
+        },
+        "conf": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Conf",
+          "type": "number"
+        }
+      },
+      "required": [
+        "text",
+        "bbox",
+        "conf"
+      ],
+      "title": "OcrToken",
+      "type": "object"
+    },
+    "PrivacyReport": {
+      "additionalProperties": false,
+      "properties": {
+        "faces_found": {
+          "default": 0,
+          "title": "Faces Found",
+          "type": "integer"
+        },
+        "faces_blurred": {
+          "default": 0,
+          "title": "Faces Blurred",
+          "type": "integer"
+        },
+        "rejected": {
+          "default": false,
+          "title": "Rejected",
+          "type": "boolean"
+        },
+        "detector": {
+          "default": "none",
+          "title": "Detector",
+          "type": "string"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "title": "PrivacyReport",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "reading_id": {
+      "title": "Reading Id",
+      "type": "string"
+    },
+    "image_id": {
+      "title": "Image Id",
+      "type": "string"
+    },
+    "image_sha256": {
+      "title": "Image Sha256",
+      "type": "string"
+    },
+    "equipment_type": {
+      "default": "other",
+      "enum": [
+        "dg_set",
+        "mcb",
+        "rccb",
+        "mccb",
+        "ups",
+        "transformer",
+        "motor_pump",
+        "ac_unit",
+        "chiller",
+        "cable",
+        "panel",
+        "other"
+      ],
+      "title": "Equipment Type",
+      "type": "string"
+    },
+    "fields": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/ExtractedField"
+      },
+      "title": "Fields",
+      "type": "array"
+    },
+    "unclear_fields": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Unclear Fields",
+      "type": "array"
+    },
+    "unreadable_regions": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/BBox"
+      },
+      "title": "Unreadable Regions",
+      "type": "array"
+    },
+    "image_quality": {
+      "$ref": "#/$defs/ImageQuality"
+    },
+    "privacy": {
+      "$ref": "#/$defs/PrivacyReport",
+      "default": {
+        "faces_found": 0,
+        "faces_blurred": 0,
+        "rejected": false,
+        "detector": "none",
+        "note": null
+      }
+    },
+    "ocr_tokens": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/OcrToken"
+      },
+      "title": "Ocr Tokens",
+      "type": "array"
+    },
+    "injection_text_detected": {
+      "default": false,
+      "title": "Injection Text Detected",
+      "type": "boolean"
+    },
+    "models_used": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Models Used",
+      "type": "array"
+    },
+    "calls": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/ModelCall"
+      },
+      "title": "Calls",
+      "type": "array"
+    },
+    "cost_usd": {
+      "default": 0.0,
+      "title": "Cost Usd",
+      "type": "number"
+    },
+    "latency_ms": {
+      "default": 0,
+      "title": "Latency Ms",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "reading_id",
+    "image_id",
+    "image_sha256",
+    "image_quality"
+  ],
+  "title": "LabelReading",
+  "type": "object"
+}

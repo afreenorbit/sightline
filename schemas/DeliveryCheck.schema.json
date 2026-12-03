@@ -1,0 +1,110 @@
+{
+  "$defs": {
+    "DeliveryLine": {
+      "additionalProperties": false,
+      "properties": {
+        "po_id": {
+          "title": "Po Id",
+          "type": "string"
+        },
+        "line": {
+          "title": "Line",
+          "type": "integer"
+        },
+        "item": {
+          "title": "Item",
+          "type": "string"
+        },
+        "ordered_qty": {
+          "title": "Ordered Qty",
+          "type": "integer"
+        },
+        "received_ok": {
+          "title": "Received Ok",
+          "type": "integer"
+        },
+        "received_flagged": {
+          "title": "Received Flagged",
+          "type": "integer"
+        },
+        "status": {
+          "enum": [
+            "COMPLETE",
+            "SHORT",
+            "OVER",
+            "NEEDS_REVIEW"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "result_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Result Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "po_id",
+        "line",
+        "item",
+        "ordered_qty",
+        "received_ok",
+        "received_flagged",
+        "status"
+      ],
+      "title": "DeliveryLine",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "check_id": {
+      "title": "Check Id",
+      "type": "string"
+    },
+    "project_id": {
+      "title": "Project Id",
+      "type": "string"
+    },
+    "po_id": {
+      "title": "Po Id",
+      "type": "string"
+    },
+    "lines": {
+      "items": {
+        "$ref": "#/$defs/DeliveryLine"
+      },
+      "title": "Lines",
+      "type": "array"
+    },
+    "unmatched_result_ids": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Unmatched Result Ids",
+      "type": "array"
+    },
+    "summary": {
+      "title": "Summary",
+      "type": "string"
+    },
+    "needs_human_review": {
+      "title": "Needs Human Review",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "check_id",
+    "project_id",
+    "po_id",
+    "lines",
+    "summary",
+    "needs_human_review"
+  ],
+  "title": "DeliveryCheck",
+  "type": "object"
+}

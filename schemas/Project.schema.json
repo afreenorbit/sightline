@@ -1,0 +1,405 @@
+{
+  "$defs": {
+    "ApprovedMakes": {
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "title": "Category",
+          "type": "string"
+        },
+        "item": {
+          "title": "Item",
+          "type": "string"
+        },
+        "makes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Makes",
+          "type": "array"
+        },
+        "source": {
+          "$ref": "#/$defs/SourceRef"
+        }
+      },
+      "required": [
+        "category",
+        "item",
+        "makes",
+        "source"
+      ],
+      "title": "ApprovedMakes",
+      "type": "object"
+    },
+    "Location": {
+      "additionalProperties": false,
+      "properties": {
+        "location_id": {
+          "title": "Location Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "level": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Level"
+        },
+        "drawing": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SourceRef"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "location_id",
+        "name"
+      ],
+      "title": "Location",
+      "type": "object"
+    },
+    "PoLine": {
+      "additionalProperties": false,
+      "properties": {
+        "po_id": {
+          "title": "Po Id",
+          "type": "string"
+        },
+        "line": {
+          "title": "Line",
+          "type": "integer"
+        },
+        "item": {
+          "title": "Item",
+          "type": "string"
+        },
+        "category": {
+          "enum": [
+            "dg_set",
+            "mcb",
+            "rccb",
+            "mccb",
+            "ups",
+            "transformer",
+            "motor_pump",
+            "ac_unit",
+            "chiller",
+            "cable",
+            "panel",
+            "other"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "qty": {
+          "default": 1,
+          "title": "Qty",
+          "type": "integer"
+        },
+        "make": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Make"
+        },
+        "model": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model"
+        },
+        "submittal_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Submittal Id"
+        },
+        "install_location": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Install Location"
+        },
+        "asset_tag": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Asset Tag"
+        },
+        "expected_delivery": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Expected Delivery"
+        },
+        "delivered_serials": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Delivered Serials",
+          "type": "array"
+        },
+        "delivery_source": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SourceRef"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "source": {
+          "$ref": "#/$defs/SourceRef"
+        }
+      },
+      "required": [
+        "po_id",
+        "line",
+        "item",
+        "category",
+        "source"
+      ],
+      "title": "PoLine",
+      "type": "object"
+    },
+    "SourceRef": {
+      "additionalProperties": false,
+      "properties": {
+        "doc": {
+          "title": "Doc",
+          "type": "string"
+        },
+        "page": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Page"
+        },
+        "row": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Row"
+        },
+        "url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Url"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "required": [
+        "doc"
+      ],
+      "title": "SourceRef",
+      "type": "object"
+    },
+    "Submittal": {
+      "additionalProperties": false,
+      "properties": {
+        "submittal_id": {
+          "title": "Submittal Id",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "approved",
+            "approved_as_noted",
+            "pending",
+            "rejected"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "category": {
+          "enum": [
+            "dg_set",
+            "mcb",
+            "rccb",
+            "mccb",
+            "ups",
+            "transformer",
+            "motor_pump",
+            "ac_unit",
+            "chiller",
+            "cable",
+            "panel",
+            "other"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "fields": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Fields",
+          "type": "object"
+        },
+        "field_sources": {
+          "additionalProperties": {
+            "$ref": "#/$defs/SourceRef"
+          },
+          "default": {},
+          "title": "Field Sources",
+          "type": "object"
+        },
+        "doc": {
+          "$ref": "#/$defs/SourceRef"
+        }
+      },
+      "required": [
+        "submittal_id",
+        "status",
+        "category",
+        "fields",
+        "doc"
+      ],
+      "title": "Submittal",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "project_id": {
+      "title": "Project Id",
+      "type": "string"
+    },
+    "name": {
+      "title": "Name",
+      "type": "string"
+    },
+    "description": {
+      "default": "",
+      "title": "Description",
+      "type": "string"
+    },
+    "disclosure": {
+      "default": "",
+      "title": "Disclosure",
+      "type": "string"
+    },
+    "approved_makes": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/ApprovedMakes"
+      },
+      "title": "Approved Makes",
+      "type": "array"
+    },
+    "po_lines": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/PoLine"
+      },
+      "title": "Po Lines",
+      "type": "array"
+    },
+    "submittals": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Submittal"
+      },
+      "title": "Submittals",
+      "type": "array"
+    },
+    "locations": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Location"
+      },
+      "title": "Locations",
+      "type": "array"
+    }
+  },
+  "required": [
+    "project_id",
+    "name"
+  ],
+  "title": "Project",
+  "type": "object"
+}

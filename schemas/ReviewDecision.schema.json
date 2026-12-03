@@ -1,0 +1,39 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "result_id": {
+      "title": "Result Id",
+      "type": "string"
+    },
+    "decision": {
+      "enum": [
+        "CONFIRM_PASS",
+        "CONFIRM_FAIL",
+        "RESHOOT"
+      ],
+      "title": "Decision",
+      "type": "string"
+    },
+    "reviewer": {
+      "title": "Reviewer",
+      "type": "string"
+    },
+    "note": {
+      "default": "",
+      "title": "Note",
+      "type": "string"
+    },
+    "decided_at": {
+      "title": "Decided At",
+      "type": "string"
+    }
+  },
+  "required": [
+    "result_id",
+    "decision",
+    "reviewer",
+    "decided_at"
+  ],
+  "title": "ReviewDecision",
+  "type": "object"
+}

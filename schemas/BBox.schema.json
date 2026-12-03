@@ -1,0 +1,30 @@
+{
+  "additionalProperties": false,
+  "description": "Normalised 0-1 box, origin top-left.",
+  "properties": {
+    "x": {
+      "title": "X",
+      "type": "number"
+    },
+    "y": {
+      "title": "Y",
+      "type": "number"
+    },
+    "w": {
+      "title": "W",
+      "type": "number"
+    },
+    "h": {
+      "title": "H",
+      "type": "number"
+    }
+  },
+  "required": [
+    "x",
+    "y",
+    "w",
+    "h"
+  ],
+  "title": "BBox",
+  "type": "object"
+}

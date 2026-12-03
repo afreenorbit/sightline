@@ -1,0 +1,131 @@
+{
+  "$defs": {
+    "BBox": {
+      "additionalProperties": false,
+      "description": "Normalised 0-1 box, origin top-left.",
+      "properties": {
+        "x": {
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "title": "Y",
+          "type": "number"
+        },
+        "w": {
+          "title": "W",
+          "type": "number"
+        },
+        "h": {
+          "title": "H",
+          "type": "number"
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "w",
+        "h"
+      ],
+      "title": "BBox",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "title": "Name",
+      "type": "string"
+    },
+    "value": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Value"
+    },
+    "unit": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Unit"
+    },
+    "raw_text": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Raw Text"
+    },
+    "bbox": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/BBox"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "ocr_confidence": {
+      "default": 0.0,
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Ocr Confidence",
+      "type": "number"
+    },
+    "vision_confidence": {
+      "default": "low",
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ],
+      "title": "Vision Confidence",
+      "type": "string"
+    },
+    "agreement": {
+      "default": false,
+      "title": "Agreement",
+      "type": "boolean"
+    },
+    "confusion_dependent": {
+      "default": false,
+      "title": "Confusion Dependent",
+      "type": "boolean"
+    },
+    "guarded": {
+      "default": false,
+      "title": "Guarded",
+      "type": "boolean"
+    },
+    "source": {
+      "const": "photo",
+      "default": "photo",
+      "title": "Source",
+      "type": "string"
+    }
+  },
+  "required": [
+    "name"
+  ],
+  "title": "ExtractedField",
+  "type": "object"
+}

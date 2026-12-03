@@ -5,7 +5,7 @@
 Creates (idempotent):
   IAM OIDC provider  token.actions.githubusercontent.com
   IAM role           sightline-github-deploy
-      trust:  only pushes to refs/heads/main of afreenorbit/sightline
+      trust:  only pushes to refs/heads/main of afreenorbit/sightline (pinned by its immutable IDs)
       allow:  push images to the sightline ECR repo, update the sightline Lambda,
               write web assets to the web bucket, invalidate the Sightline CloudFront distribution
 No long-lived AWS keys are created or stored in GitHub.
@@ -19,6 +19,9 @@ import boto3
 from botocore.exceptions import ClientError
 
 REPO = "afreenorbit/sightline"
+# GitHub's OIDC `sub` now carries immutable owner/repo IDs (owner@id/repo@id). Both forms are accepted, main only.
+SUBS = [f"repo:{REPO}:ref:refs/heads/main",
+        "repo:afreenorbit@131018705/sightline@1482071106:ref:refs/heads/main"]
 ROLE = "sightline-github-deploy"
 STATE = pathlib.Path(__file__).with_name("state.json")
 
@@ -43,7 +46,7 @@ def main() -> None:
     trust = {"Version": "2012-10-17", "Statement": [{
         "Effect": "Allow", "Principal": {"Federated": arn}, "Action": "sts:AssumeRoleWithWebIdentity",
         "Condition": {"StringEquals": {f"{url}:aud": "sts.amazonaws.com",
-                                       f"{url}:sub": f"repo:{REPO}:ref:refs/heads/main"}}}]}
+                                       f"{url}:sub": SUBS}}}]}
     try:
         iam.create_role(RoleName=ROLE, AssumeRolePolicyDocument=json.dumps(trust), MaxSessionDuration=3600,
                         Description=f"GitHub Actions deploy for {REPO} (main only)")

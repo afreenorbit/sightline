@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 860" font-family="Inter, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070d18"/><stop offset="1" stop-color="#0d1a2e"/></linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#37d3a4"/><stop offset="1" stop-color="#1fb6ff"/></linearGradient>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7fa3c7"/></marker>
+    <marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#37d3a4"/></marker>
+    <style>
+      .box{fill:#111d31;stroke:#2a3d5c;stroke-width:1.5}
+      .aws{fill:#1d1a12;stroke:#ff9900;stroke-width:1.5}
+      .cl{fill:#18122a;stroke:#b48cff;stroke-width:1.5}
+      .det{fill:#0f2420;stroke:#37d3a4;stroke-width:1.5}
+      .t{fill:#e8eef8;font-size:15px;font-weight:700}
+      .s{fill:#a9b8cf;font-size:12px}
+      .k{fill:#ff9900;font-size:10.5px;font-weight:700;letter-spacing:1.2px}
+      .kc{fill:#b48cff;font-size:10.5px;font-weight:700;letter-spacing:1.2px}
+      .kt{fill:#37d3a4;font-size:10.5px;font-weight:700;letter-spacing:1.2px}
+      .h{fill:#71829c;font-size:12px;font-weight:700;letter-spacing:2px}
+      .ln{stroke:#7fa3c7;stroke-width:1.6;fill:none}
+      .lt{stroke:#37d3a4;stroke-width:2;fill:none}
+      .lab{fill:#7fa3c7;font-size:11px}
+    </style>
+  </defs>
+  <rect width="1400" height="860" fill="url(#bg)"/>
+  <text x="40" y="52" fill="#e8eef8" font-size="28" font-weight="700" font-family="Space Grotesk, Inter, sans-serif">Sightline on AWS</text>
+  <text x="40" y="78" class="s" font-size="14">One serverless stack in ap-south-1 (Mumbai). The model reads; deterministic code decides; a person has the last word.</text>
+
+  <!-- clients -->
+  <text x="40" y="128" class="h">CLIENTS</text>
+  <rect x="40" y="140" width="220" height="74" rx="12" class="box"/><text x="58" y="170" class="t">📱 Site engineer</text><text x="58" y="192" class="s">phone browser: camera + location tag</text>
+  <rect x="40" y="228" width="220" height="74" rx="12" class="box"/><text x="58" y="258" class="t">🤖 Agent (e.g. Amber)</text><text x="58" y="280" class="s">MCP client: 10 tools at /mcp</text>
+  <rect x="40" y="316" width="220" height="74" rx="12" class="box"/><text x="58" y="346" class="t">🧑‍⚖️ QA reviewer</text><text x="58" y="368" class="s">review queue, final decision</text>
+
+  <!-- cloudfront -->
+  <rect x="320" y="200" width="200" height="120" rx="14" class="aws"/><text x="338" y="226" class="k">AMAZON CLOUDFRONT</text>
+  <text x="338" y="252" class="t">HTTPS front door</text><text x="338" y="274" class="s">/assets/* → S3 (OAC)</text><text x="338" y="292" class="s">/* → Lambda + secret</text><text x="338" y="310" class="s">origin header</text>
+  <path d="M260 177 C290 177 290 240 318 240" class="ln" marker-end="url(#a)"/>
+  <path d="M260 265 L318 265" class="ln" marker-end="url(#a)"/>
+  <path d="M260 353 C290 353 290 290 318 290" class="ln" marker-end="url(#a)"/>
+
+  <rect x="320" y="352" width="200" height="72" rx="12" class="aws"/><text x="338" y="376" class="k">AMAZON S3 · WEB</text><text x="338" y="400" class="s">hero video + poster (private,</text><text x="338" y="416" class="s">served only via CloudFront)</text>
+  <path d="M420 320 L420 350" class="ln" marker-end="url(#a)"/>
+
+  <!-- lambda big box -->
+  <rect x="570" y="110" width="790" height="440" rx="18" fill="#0b1526" stroke="#ff9900" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="592" y="138" class="k">AWS LAMBDA · CONTAINER IMAGE (ECR) · FUNCTION URL · MANGUM</text>
+  <text x="592" y="160" class="s">FastAPI REST  ·  MCP server (stateless streamable HTTP)  ·  mobile web UI  —  same functions, same JSON schemas</text>
+  <path d="M520 260 L568 260" class="ln" marker-end="url(#a)"/>
+
+  <!-- pipeline -->
+  <text x="592" y="196" class="h">READ  (perception)</text>
+  <rect x="592" y="208" width="140" height="92" rx="12" class="aws"/><text x="604" y="230" class="k">REKOGNITION</text><text x="604" y="254" class="t">Privacy</text><text x="604" y="274" class="s">blur faces; face</text><text x="604" y="290" class="s">&gt; 5% frame → reject</text>
+  <rect x="748" y="208" width="140" height="92" rx="12" class="aws"/><text x="760" y="230" class="k">TEXTRACT</text><text x="760" y="254" class="t">OCR</text><text x="760" y="274" class="s">words + boxes;</text><text x="760" y="290" class="s">contrast retry</text>
+  <rect x="904" y="208" width="150" height="92" rx="12" class="cl"/><text x="916" y="230" class="kc">CLAUDE HAIKU 5.5</text><text x="916" y="254" class="t">Read fields</text><text x="916" y="274" class="s">structured JSON;</text><text x="916" y="290" class="s">Sonnet 5.5 if weak</text>
+  <rect x="1070" y="208" width="140" height="92" rx="12" class="det"/><text x="1082" y="230" class="kt">AGREEMENT GUARD</text><text x="1082" y="254" class="t">No invention</text><text x="1082" y="274" class="s">value kept only if</text><text x="1082" y="290" class="s">OCR found it too</text>
+  <rect x="1226" y="208" width="118" height="92" rx="12" class="box"/><text x="1238" y="230" class="h" font-size="10.5">QUALITY</text><text x="1238" y="254" class="t">Blur/glare</text><text x="1238" y="274" class="s">caps confidence</text><text x="1238" y="290" class="s">on poor photos</text>
+  <path d="M732 254 L746 254" class="lt" marker-end="url(#at)"/><path d="M888 254 L902 254" class="lt" marker-end="url(#at)"/><path d="M1054 254 L1068 254" class="lt" marker-end="url(#at)"/><path d="M1210 254 L1224 254" class="lt" marker-end="url(#at)"/>
+
+  <text x="592" y="336" class="h">DECIDE  (plain code, auditable)</text>
+  <rect x="592" y="348" width="170" height="92" rx="12" class="det"/><text x="604" y="370" class="kt">MATCH</text><text x="604" y="394" class="t">PO line + submittal</text><text x="604" y="414" class="s">never auto-picks between</text><text x="604" y="430" class="s">look-alikes → AMBIGUOUS</text>
+  <rect x="776" y="348" width="170" height="92" rx="12" class="det"/><text x="788" y="370" class="kt">RULES</text><text x="788" y="394" class="t">Field by field</text><text x="788" y="414" class="s">units, ranges, tolerances,</text><text x="788" y="430" class="s">O/0 I/1 confusables</text>
+  <rect x="960" y="348" width="186" height="92" rx="12" class="det"/><text x="972" y="370" class="kt">MAKE · ISI · PLACE</text><text x="972" y="394" class="t">Records checks</text><text x="972" y="414" class="s">approved makes, BIS licence,</text><text x="972" y="430" class="s">planned vs scanned location</text>
+  <rect x="1160" y="348" width="184" height="92" rx="12" class="det"/><text x="1172" y="370" class="kt">VERDICT</text><text x="1172" y="394" class="t">PASS · FAIL · REVIEW</text><text x="1172" y="414" class="s">confidence per field;</text><text x="1172" y="430" class="s">uncertain → a person</text>
+  <path d="M762 394 L774 394" class="lt" marker-end="url(#at)"/><path d="M946 394 L958 394" class="lt" marker-end="url(#at)"/><path d="M1146 394 L1158 394" class="lt" marker-end="url(#at)"/>
+  <path d="M1140 300 C1140 324 680 318 677 346" class="lt" marker-end="url(#at)"/>
+
+  <rect x="592" y="462" width="752" height="70" rx="12" class="box"/>
+  <text x="608" y="488" class="t">Project records (in the image)</text>
+  <text x="608" y="510" class="s">PO lines · approved submittals (field, page) · approved-makes lists (IIT Kanpur public tender PDFs, page/row) ·</text>
+  <text x="608" y="526" class="s">BIS licence snapshot (CAPTCHA-protected portal: no scraping) · location register / drawing references</text>
+
+  <!-- storage -->
+  <text x="570" y="590" class="h">STATE &amp; SECRETS</text>
+  <rect x="570" y="602" width="250" height="100" rx="14" class="aws"/><text x="588" y="626" class="k">AMAZON DYNAMODB</text><text x="588" y="650" class="t">On-demand single table</text><text x="588" y="670" class="s">readings, results, reviews,</text><text x="588" y="686" class="s">action log, idempotency keys</text>
+  <rect x="840" y="602" width="250" height="100" rx="14" class="aws"/><text x="858" y="626" class="k">AMAZON S3 · DATA</text><text x="858" y="650" class="t">Label photos</text><text x="858" y="670" class="s">stored only after face blur;</text><text x="858" y="686" class="s">private, encrypted, 90-day expiry</text>
+  <rect x="1110" y="602" width="250" height="100" rx="14" class="aws"/><text x="1128" y="626" class="k">SSM PARAMETER STORE</text><text x="1128" y="650" class="t">Claude API key</text><text x="1128" y="670" class="s">SecureString, read at cold</text><text x="1128" y="686" class="s">start; never in image or repo</text>
+  <path d="M695 550 L695 600" class="ln" marker-end="url(#a)"/><path d="M965 550 L965 600" class="ln" marker-end="url(#a)"/><path d="M1235 550 L1235 600" class="ln" marker-end="url(#a)"/>
+
+  <rect x="570" y="722" width="790" height="60" rx="12" class="aws"/>
+  <text x="588" y="746" class="k">IAM · CLOUDWATCH LOGS · ECR</text>
+  <text x="588" y="768" class="s">One least-privilege role: Textract + Rekognition read calls, one table, one bucket, one parameter · logs kept 14 days</text>
+
+  <!-- outputs -->
+  <text x="40" y="460" class="h">WHAT COMES BACK</text>
+  <rect x="40" y="472" width="480" height="230" rx="14" class="box"/>
+  <text x="58" y="500" class="t">VerificationResult (JSON schema)</text>
+  <text x="58" y="526" class="s">• verdict + confidence + next action</text>
+  <text x="58" y="548" class="s">• every field: label value, approved value, rule, confidence</text>
+  <text x="58" y="570" class="s">• evidence: photo box · PO row · submittal page · makes-list</text>
+  <text x="70" y="588" class="s">page/row · BIS record + retrieval date · location tag</text>
+  <text x="58" y="612" class="s">• make check · ISI/BIS licence · right place</text>
+  <text x="58" y="634" class="s">• models used, cost (USD) and latency for the run</text>
+  <text x="58" y="656" class="s">• asset-register row on PASS; review queue otherwise</text>
+  <text x="58" y="680" class="s">• every step in the action log (agent and human)</text>
+  <path d="M568 500 L522 540" class="ln" marker-end="url(#a)"/>
+  <text x="40" y="740" class="s" font-size="12.5">Measured: $0.004 per check on average (Haiku + Textract + Rekognition),</text>
+  <text x="40" y="758" class="s" font-size="12.5">median 5.6 s from photo to verdict; 0 false PASS in 88 synthetic checks.</text>
+  <text x="40" y="820" class="s" font-size="11.5" fill="#71829c">Local mode: the same code with LocalStore (files) and OFFLINE=1 replay of recorded Textract/Claude responses — no keys needed.</text>
+</svg>

@@ -31,7 +31,7 @@ a:hover{text-decoration:underline;text-underline-offset:3px}
 .hero::before,.hero::after{display:none}
 .hero video,.hero .poster{z-index:0;inset:112px clamp(22px,4vw,64px) 138px auto;width:44%;height:auto;object-fit:cover;border-radius:4px;box-shadow:18px 18px 0 #dfe7df}
 .hero video{z-index:1}
-.hero-in{position:relative;z-index:2;padding:185px clamp(22px,4vw,64px) 118px;max-width:760px;width:56%}
+.hero-in{position:relative;z-index:2;padding:185px clamp(22px,4vw,64px) 118px;max-width:700px;width:56%}
 .eyebrow{border:0;border-radius:0;background:none;padding:0;color:var(--teal);font:700 12px var(--mono);letter-spacing:.1em}
 .eyebrow i{display:none}
 h1{font:700 clamp(58px,6vw,102px)/.98 var(--disp);letter-spacing:-.085em;max-width:800px;margin:24px 0 30px}
@@ -94,7 +94,7 @@ h2.big{font-size:clamp(36px,4.4vw,66px);line-height:1.07;letter-spacing:-.065em;
 .step p{font-size:14px;line-height:1.55;margin-top:12px}
 
 /* Product work surface keeps its own dark palette for clear state contrast. */
-#app{--bg:#132620;--bg2:#132620;--panel:#1b322b;--panel2:#263d34;--line:#365148;--line2:#4a655a;--tx:#f4f6f2;--tx2:#c4d2ca;--mute:#a8b9ad;--teal:#9ad7ba;--teal2:#9ad7ba;--amber:#f0bd84;--pass:#9ad7ba;--fail:#ffaaa0;--rev:#f0bd84;background:#132620;border:0}
+#app{--bg:#132620;--bg2:#132620;--panel:#1b322b;--panel2:#263d34;--line:#365148;--line2:#4a655a;--tx:#f4f6f2;--tx2:#c4d2ca;--mute:#a8b9ad;--teal:#9ad7ba;--teal2:#9ad7ba;--amber:#f0bd84;--pass:#9ad7ba;--fail:#ffaaa0;--rev:#f0bd84;background:#132620;color:var(--tx);border:0}
 #app .kicker{color:#9ad7ba}
 #app ::selection{background:#9ad7ba;color:#10251b;text-shadow:none}
 #app .big{color:#fff}
@@ -145,6 +145,8 @@ footer .logo{color:#fff}
 footer .wrap{align-items:flex-start}
 footer .wrap>span:last-child{max-width:780px;line-height:1.6}
 dialog{background:#fff;color:var(--tx);border-radius:8px}
+body.shot #example{display:none}
+body.shot .top{background:#f5f6f2;border-color:#dce1db}
 
 @media(max-width:1100px){
   .hero{min-height:780px}

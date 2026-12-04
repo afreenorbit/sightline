@@ -157,6 +157,12 @@ def decide(m: MatchResult, verdicts: list[FieldVerdict], mk: MakeCheck, cert: Ce
             ok_model = ms in {"MATCH", "MISMATCH", "UNSURE"}  # MISMATCH/UNSURE are already handled above
         if not ok_model:
             review.append("model not confirmed against the submittal")
+        # Without a confirmed model number, identity rests on the ratings, so every approved rating has to be
+        # read. Otherwise a 32 A breaker photographed with its rating out of frame passes for the 16 A one.
+        if ms != "MATCH":
+            unseen = [v.field for v in crit if v.status == "NOT_ON_LABEL" and v.field not in {"make", "model"}]
+            if unseen:
+                review.append(f"not seen on the photo: {', '.join(unseen)} (no model number, so every approved rating must be read)")
 
     missing = sum(1 for v in crit if v.status == "NOT_ON_LABEL")
     confs = [v.confidence for v in crit if v.status in {"MATCH", "MISMATCH"}]

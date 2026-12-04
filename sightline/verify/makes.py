@@ -14,20 +14,30 @@ def _k(s: str) -> str:
     return re.sub(r"[^A-Z0-9&]", "", s.upper())
 
 
-def _alias_index() -> dict[str, str]:
+def _alias_index(side: str = "label") -> dict[str, str]:
     idx = {}
-    for canon, aliases in load_yaml("sightline/verify/make_aliases.yaml").items():
+    table = load_yaml("sightline/verify/make_aliases.yaml")
+    for canon, aliases in table.items():
+        if canon.startswith("_"):
+            continue
         idx[_k(canon)] = canon
         for a in aliases:
             idx[_k(a)] = canon
+    if side == "document":          # typos in tender documents; never applied to a label
+        for typo, canon in (table.get("_document_typos") or {}).items():
+            idx[_k(typo)] = canon
     return idx
 
 
-def canonical(make: Optional[str]) -> Optional[str]:
-    """Exact alias lookup only. Unknown spellings return None (never guessed)."""
+def canonical(make: Optional[str], side: str = "label") -> Optional[str]:
+    """Exact alias lookup only. Unknown spellings return None (never guessed).
+
+    side="label" for what was read off the equipment, "document" for project records (which may
+    carry known typos). A misspelt brand on a label is a look-alike until a person says otherwise.
+    """
     if not make:
         return None
-    idx = _alias_index()
+    idx = _alias_index(side)
     k = _k(make)
     if k in idx:
         return idx[k]
@@ -64,7 +74,7 @@ def check(project: Project, category: str, observed_make: Optional[str]) -> Make
                          explanation=f"The project has no approved-makes list for category '{category}'.")
     ev = [Evidence(type="document", doc=entry.source.doc, page=entry.source.page, row=entry.source.row,
                    url=entry.source.url, note=f"Approved makes for '{entry.item}': {', '.join(entry.makes)}")]
-    approved_canon = {canonical(m) or m: m for m in entry.makes}
+    approved_canon = {canonical(m, "document") or m: m for m in entry.makes}
     if not observed_make:
         return MakeCheck(status="UNSURE", approved_makes=entry.makes, evidence=ev,
                          explanation="The make could not be read from the photo (or was not confirmed by OCR).")
@@ -73,7 +83,7 @@ def check(project: Project, category: str, observed_make: Optional[str]) -> Make
         return MakeCheck(status="APPROVED_MAKE", observed_make=observed_make, canonical_make=canon, approved_makes=entry.makes,
                          evidence=ev, explanation=f"'{observed_make}' is {canon}, which is on the approved list (row {entry.source.row}).")
     if canon is None:
-        near = looks_like(observed_make, list(approved_canon) + entry.makes)
+        near = looks_like(observed_make, list(approved_canon))   # real brand names, not document typos
         if near:
             return MakeCheck(status="UNSURE", observed_make=observed_make, approved_makes=entry.makes, evidence=ev,
                              explanation=f"'{observed_make}' looks like approved make '{near}' but is not the same spelling. "

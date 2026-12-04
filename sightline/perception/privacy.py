@@ -53,7 +53,11 @@ def protect(img: Image.Image) -> tuple[Image.Image, PrivacyReport, list[ModelCal
             calls.append(ModelCall(model="amazon-rekognition", purpose="privacy_face_detect",
                                    cost_usd=0.001, latency_ms=int((time.time() - t0) * 1000)))
         except Exception:
-            boxes, detector = [], "none"
+            # Fail closed. The Haar cascade misses small faces (adversarial A08), so falling back to it
+            # silently would store and send a photo with a face in it. Refuse the photo instead.
+            return img, PrivacyReport(rejected=True, detector="none",
+                                      note="The face check is unavailable right now, so the photo was not stored or read. "
+                                           "Try again in a minute."), calls
     if detector == "none" and mode in {"opencv", "auto", "rekognition"}:
         boxes = _opencv_boxes(img)
         detector = "opencv-haar"

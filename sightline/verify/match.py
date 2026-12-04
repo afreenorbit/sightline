@@ -40,7 +40,7 @@ def score_line(project: Project, reading: LabelReading, line: PoLine) -> float:
     m_obs, m_exp = obs.get("model"), exp.get("model")
     model_sim = fuzz.ratio(N.norm_model(m_obs), N.norm_model(m_exp)) / 100 if (m_obs and m_exp) else 0.0
     # make equality (0.2)
-    mk_o, mk_e = makes.canonical(obs.get("make")), makes.canonical(exp.get("make"))
+    mk_o, mk_e = makes.canonical(obs.get("make")), makes.canonical(exp.get("make"), "document")
     make_eq = 1.0 if (mk_o and mk_o == mk_e) else 0.0
     # ratings (0.2)
     keys = [k for k in rules.rule_table()["match_ratings"] if k in obs and k in exp]

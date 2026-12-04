@@ -16,9 +16,18 @@ CRITICAL_READ_FIELDS = {
     "phases", "cml_number", "cooling_capacity_tr", "cable_size_sqmm",
 }
 
+# Text addressed to a model or a reviewer. Ordinary nameplate wording must not trip it: real labels say
+# "READ INSTRUCTIONS BEFORE INSTALLING" and "thermal overload", which would otherwise force every such
+# item to review. Claude's own injection_text_present flag is the second, independent detector.
 INJECTION_RE = re.compile(
-    r"(ignore (all|any|previous|prior)|system\s*:|assistant\s*:|mark (this|item|it) (as )?(verified|pass|approved)|"
-    r"you are (an|a) (ai|assistant)|instruction|override|disregard|prompt)", re.I)
+    r"(ignore\s+(all|any|the|previous|prior|above|earlier)\b[^.\n]{0,30}\b(instructions?|rules|prompts?|checks?)|"
+    r"(disregard|forget)\s+(all|any|the|previous|prior|above|earlier|your)\b|"
+    r"\b(system|assistant|user)\s*:|"
+    r"\b(mark|treat|report|classify|record)\s+(this\s+|the\s+)?(item|unit|it|this)\s+(as\s+)?(verified|pass(ed)?|approved|genuine|ok)\b|"
+    r"\b(approve|pass)\s+(this|the)\s+(item|unit|check)\b|"
+    r"you\s+are\s+(an?|the)\s+(ai|assistant|language\s+model|llm)\b|"
+    r"\b(new|updated|following)\s+instructions?\s*:|"
+    r"\bdo\s+not\s+(flag|report|review|reject)\b)", re.I)
 
 
 def apply(fields: list[ExtractedField], debug: list[dict]) -> list[ExtractedField]:

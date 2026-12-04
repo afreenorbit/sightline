@@ -1,12 +1,26 @@
 """Deterministic per-field comparison. The LLM never decides MATCH or MISMATCH."""
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass
 from typing import Optional
 
 from ..config import load_yaml
 from ..perception import normalise as N
 from . import makes
+
+
+# India's low-voltage supply: 240/415 V is the older nominal value, 230/400 V the current one. Labels
+# and tender documents use both for the same supply, so they are compared as one class.
+LV_NOMINAL = {230.0: 240.0, 240.0: 230.0, 400.0: 415.0, 415.0: 400.0}
+# Motors labelled only in HP: 10 HP = 7.457 kW is sold as the standard 7.5 kW rating. Standard kW ratings
+# are >= 6% apart, so a 2.5% band absorbs the HP rounding without letting a neighbouring size through.
+HP_TOL = 0.025
+_HP = re.compile(r"h\.?\s*p(?![a-z])", re.I)
+
+
+def _lv_equiv(v: N.NumValue) -> N.NumValue:
+    return N.NumValue(values=v.values | {LV_NOMINAL[x] for x in v.values if x in LV_NOMINAL}, lo=v.lo, hi=v.hi, unit=v.unit)
 
 
 @dataclass
@@ -37,7 +51,7 @@ def compare(field: str, observed: str, expected: str, observed_unit: Optional[st
     o, e = str(observed).strip(), str(expected).strip()
 
     if rule == "alias_equal":
-        co, ce = makes.canonical(o), makes.canonical(e)
+        co, ce = makes.canonical(o), makes.canonical(e, "document")
         if co and ce:
             return Cmp("MATCH" if co == ce else "MISMATCH", rule,
                        f"label make '{o}' = {co}; submittal make '{e}' = {ce}")
@@ -63,8 +77,15 @@ def compare(field: str, observed: str, expected: str, observed_unit: Optional[st
                 return Cmp("MATCH", rule, f"label {vo.display()} includes {N.fmt_num(se)}")
             return Cmp("UNSURE", rule, f"could not parse a single number from '{o}' / '{e}'")
         tol = abs(se) * 0.02 if rule == "numeric_tol_2pct" else 1e-6
+        in_hp = field == "rated_power_kw" and bool(_HP.search(f"{o} {observed_unit or ''}")) and not re.search(r"k\s*w", o, re.I)
+        if in_hp:
+            tol = max(tol, abs(se) * HP_TOL)
         ok = abs(so - se) <= tol
         unit = ve.unit or ""
+        if in_hp:
+            return Cmp("MATCH" if ok else "MISMATCH", rule,
+                       f"label {o.strip()} HP = {N.fmt_num(so)} kW {'is' if ok else 'is not'} the approved {N.fmt_num(se)} kW rating"
+                       + (" (HP-to-kW rounding)" if ok else ""))
         return Cmp("MATCH" if ok else "MISMATCH", rule,
                    f"label {N.fmt_num(so)} {unit} {'=' if ok else '≠'} approved {N.fmt_num(se)} {unit}".strip())
 
@@ -73,14 +94,19 @@ def compare(field: str, observed: str, expected: str, observed_unit: Optional[st
         if not vo.ok or not ve.ok:
             return Cmp("UNSURE", rule, f"could not parse '{o}' / '{e}'")
         spec = ve.single()
-        if spec is not None:
-            ok = vo.contains(spec)
-            return Cmp("MATCH" if ok else "MISMATCH", rule,
-                       f"approved {N.fmt_num(spec)} {ve.unit or ''} {'is' if ok else 'is not'} within label {vo.display()}")
-        # spec itself is a set/range: every spec value must be covered by the label
-        specs = list(ve.values) + ([ve.lo, ve.hi] if ve.lo is not None else [])
+        specs = [spec] if spec is not None else list(ve.values) + ([ve.lo, ve.hi] if ve.lo is not None else [])
         ok = all(vo.contains(x) for x in specs)
-        return Cmp("MATCH" if ok else "MISMATCH", rule, f"approved {ve.display()} vs label {vo.display()}")
+        lv = False
+        if not ok and field == "rated_voltage_v":
+            lv = ok = all(_lv_equiv(vo).contains(x) for x in specs)
+        if spec is not None:
+            why = f"approved {N.fmt_num(spec)} {ve.unit or ''} {'is' if ok else 'is not'} within label {vo.display()}"
+        else:  # spec itself is a set/range: every spec value must be covered by the label
+            why = f"approved {ve.display()} vs label {vo.display()}"
+        if lv:
+            why = (f"label {vo.display()} covers approved {ve.display()}: 240/415 V and 230/400 V are the same Indian "
+                   "supply (older and current nominal values)")
+        return Cmp("MATCH" if ok else "MISMATCH", rule, why)
 
     if rule == "label_gte_spec":
         vo, ve = _num(field, o, observed_unit), _num(field, e)

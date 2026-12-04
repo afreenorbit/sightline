@@ -1,21 +1,26 @@
-# Canonical make -> spellings seen on labels and in tender documents. Small and honest:
+# Canonical make -> genuine spellings (accepted on labels and in documents). Small and honest:
 # a make not listed here is never assumed equal to another make.
-Schneider Electric: [Schneider, Schneider Electric, Schnider, SE]
+#
+# Misspellings are NOT aliases. Counterfeit goods copy a brand with one letter changed ("Seimens"),
+# so a misspelt make on a LABEL must go to a person (makes.looks_like -> UNSURE). Tender documents do
+# contain typos (the IITK list says "Kirlosker"); those are mapped under _document_typos and are only
+# applied to project documents, never to what was read off a label.
+Schneider Electric: [Schneider, Schneider Electric, SE]
 L&T: [L&T, L & T, Larsen & Toubro, Larsen and Toubro, Lauritz Knudsen, LK]
-Siemens: [Siemens, Siemens Ltd, Seimens]
+Siemens: [Siemens, Siemens Ltd, Siemens India]
 ABB: [ABB, ABB India]
 Legrand: [Legrand, eLegrand]
 Hager: [Hager]
 Havells: [Havells, Havells India]
-Cummins: [Cummins, Cummins Power, Cummins India, Commins Power]
-Kirloskar: [Kirloskar, Kirlosker, Kirloskar Oil Engines, KOEL]
+Cummins: [Cummins, Cummins Power, Cummins India]
+Kirloskar: [Kirloskar, Kirloskar Oil Engines, KOEL]
 Kirloskar Brothers: [Kirloskar Brothers, KBL]
 Caterpillar: [Caterpillar, CAT]
 Sterling Generators: [Sterling Generator, Sterling Generators, Sterling & Wilson, Sterling and Wilson]
 Greaves Cotton: [Greaves Cotton, Greaves]
 Baudouin: [Baudouin]
 CG Power: [CGL, Crompton Greaves, Crompton Greaves Ltd, CG Power, CG]
-Crompton: [Crompton, Cromption, Crompton Greaves Consumer]
+Crompton: [Crompton, Crompton Greaves Consumer]
 Stamford: [Stamford, STAMFORD]
 KEI: [KEI, KEI Industries]
 Polycab: [Polycab]
@@ -31,3 +36,10 @@ Daikin: [Daikin]
 Trane: [Trane]
 Blue Star: [Blue Star, Bluestar]
 Grundfos: [Grundfos]
+
+_document_typos:
+  Seimens: Siemens
+  Schnider: Schneider Electric
+  Kirlosker: Kirloskar
+  Commins Power: Cummins
+  Cromption: Crompton

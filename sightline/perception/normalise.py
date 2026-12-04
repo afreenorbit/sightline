@@ -87,7 +87,7 @@ UNIT_SCALES: dict[str, dict[str, float]] = {
     "kA": {"ka": 1, "a": 0.001},
     "sqmm": {"sqmm": 1, "mm2": 1, "mm²": 1, "sq.mm": 1, "sqmm.": 1, "sq": 1},
     "%": {"%": 1},
-    "rpm": {"rpm": 1, "r/min": 1, "min-1": 1},
+    "rpm": {"rpm": 1, "r/min": 1, "min-1": 1, "/min": 1},
     "TR": {"tr": 1, "ton": 1, "tons": 1},
     "min": {"min": 1, "mins": 1, "minutes": 1},
 }
@@ -106,7 +106,15 @@ NUMERIC_FIELDS = set(FIELD_UNITS)
 def _unit_token(s: str) -> str:
     s = s.strip().lower().replace(" ", "")
     s = s.replace("²", "2").replace("sq.mm", "sqmm").replace("sq mm", "sqmm")
-    return s
+    return s.replace(".", "")          # 'H.P.' -> 'hp', 'Amp.' -> 'amp'
+
+
+# Suffixes that qualify a value without changing its unit: delta/star windings ('415D', '690Y'), AC/DC.
+_QUALIFIERS = {"d", "y", "delta", "star", "δ", "△", "ac", "dc"}
+_TOLERANCE = re.compile(r"\+\s*/?\s*-\s*\d+(?:[.,]\d+)?\s*%")              # '±10%', '+/-10 %'
+_THOUSANDS = re.compile(r"(?<![\d.,])([1-9]\d{0,2}(?:,\d{3})+)(?![\d,])")    # '10,000', '1,250' (not '0,75')
+# Keep compound units together: H.P., r/min and min-1 must not become H, r or a second number.
+_UNIT_SUFFIX = r"min-1(?!\d)|(?:[a-zA-Z%²]+\.?)+(?:/[a-zA-Z]+)?|/[a-zA-Z]+"
 
 
 def parse_numeric(text: Optional[str], field_name: str, unit_hint: Optional[str] = None) -> NumValue:
@@ -119,7 +127,16 @@ def parse_numeric(text: Optional[str], field_name: str, unit_hint: Optional[str]
     if unit_hint and not re.search(r"[a-zA-Z%]", s):
         s = f"{s} {unit_hint}"
     s = s.replace("–", "-").replace("—", "-").replace("~", " ").replace("±", "+-")
+    s = _TOLERANCE.sub(" ", s)                                    # a tolerance is not a rated value
+    s = re.sub(r"sq\.?\s*mm\.?|mm\s*2(?!\d)|mm²", "sqmm", s, flags=re.I)  # 'sq mm', 'sq. mm', 'mm 2' are one unit
+    s = _THOUSANDS.sub(lambda m: m.group(1).replace(",", ""), s)  # digit grouping, not a decimal comma
     scales = UNIT_SCALES.get(base or "", {})
+    if field_name == "cable_size_sqmm":
+        # Sheaths print '3.5C x 95 sqmm': the size is the number next to the unit, not the core count.
+        m = re.search(rf"({_NUM})\s*sqmm", s, re.I)
+        if m:
+            nv.values.add(round(_f(m.group(1)), 6))
+            return nv
 
     # Find a trailing unit applying to the whole expression.
     unit_m = re.search(r"([a-zA-Z%²/\-.]+\d?)\s*$", s)
@@ -129,8 +146,21 @@ def parse_numeric(text: Optional[str], field_name: str, unit_hint: Optional[str]
         tok_clean = tok.rstrip(".")
         if tok_clean in scales:
             whole_scale = scales[tok_clean]
-        elif tok_clean.endswith("ac") or tok_clean.endswith("dc"):
-            whole_scale = scales.get(tok_clean[:-2], 1.0)
+        elif (tok_clean.endswith("ac") or tok_clean.endswith("dc")) and tok_clean[:-2] in scales:
+            whole_scale = scales[tok_clean[:-2]]
+        elif tok_clean not in _QUALIFIERS and re.search(r"[a-z]", tok_clean):
+            # A unit we do not know (e.g. a new spelling of HP) must never be read as the base unit:
+            # '30 H.P.' taken as 30 kW would pass a 22 kW motor. Unparsed -> UNSURE -> a person.
+            return nv
+
+    nums = re.findall(rf"({_NUM})\s*({_UNIT_SUFFIX})?", s, re.I)
+    # Validate every explicit unit, including those before a range separator or annotation. Checking
+    # only the final unit lets '16 xyz / 32 A' silently become '16/32 A' and pass for a 16 A breaker.
+    for _, u in nums:
+        ut = _unit_token(u) if u else ""
+        if base and ut and ut not in scales and ut not in _QUALIFIERS:
+            if not ((ut.endswith("ac") or ut.endswith("dc")) and ut[:-2] in scales):
+                return nv
 
     # Range lo-hi
     rng = re.search(rf"({_NUM})\s*(?:[a-zA-Z]*)\s*(?:-|to)\s*({_NUM})", s)
@@ -141,7 +171,6 @@ def parse_numeric(text: Optional[str], field_name: str, unit_hint: Optional[str]
         nv.lo, nv.hi = lo, hi
         return nv
 
-    nums = re.findall(rf"({_NUM})\s*([a-zA-Z%²]*)", s)
     for n, u in nums:
         if n.startswith("-"):
             n = n[1:]
@@ -149,6 +178,8 @@ def parse_numeric(text: Optional[str], field_name: str, unit_hint: Optional[str]
         ut = _unit_token(u) if u else ""
         if base and ut in scales:
             scale = scales[ut]
+        elif base and (ut.endswith("ac") or ut.endswith("dc")) and ut[:-2] in scales:
+            scale = scales[ut[:-2]]
         try:
             nv.values.add(round(_f(n) * scale, 6))
         except ValueError:

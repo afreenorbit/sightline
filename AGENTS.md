@@ -4,7 +4,7 @@ Guide for coding agents (and people) working in this repo. Read this first; [REA
 
 ## What this is
 
-**Sightline**: Kaya AI Grand Challenge entry (Track 02 Contextual Intelligence, Students division; deadline **6 Dec 2026, 11:45 PM IST**). A photo of an equipment label → is it the approved item, from an approved make, with a listed ISI licence, in the right place? Every answer cites evidence and carries a confidence; uncertain items go to a person. Exposed as an MCP server (10 tools), REST API and mobile web UI, deployed on AWS.
+**Sightline**: Kaya AI Grand Challenge entry (Track 02 Contextual Intelligence, Students division; deadline **6 Dec 2026, 11:45 PM IST**). A photo of an equipment label → is it the approved item, from an approved make, with a listed ISI licence, in the right place? Every answer cites evidence and carries a confidence; uncertain items go to a person. Exposed as an MCP server (15 tools), REST API and mobile web UI, deployed on AWS.
 
 ## The rule that must not break
 
@@ -20,7 +20,7 @@ Guide for coding agents (and people) working in this repo. Read this first; [REA
 
 ```bash
 pip install -r requirements.txt -r requirements-dev.txt
-OFFLINE=1 python -m pytest -q                     # 121 tests, ~30 s, no keys, no cost
+OFFLINE=1 python -m pytest -q                     # 195 tests, ~30 s, no keys, no cost
 OFFLINE=1 PRIVACY_PROVIDER=opencv uvicorn sightline.api:app --port 8000   # app at /, API docs at /docs, MCP at /mcp
 python -m sightline.mcp_server                    # MCP over stdio
 python -m eval.run_eval --regrade && python -m eval.report   # re-score saved results, rewrite eval/report.md (no API calls)
@@ -61,10 +61,11 @@ python deploy/aws/deploy.py                       # idempotent AWS deploy (needs
 
 | Area | State |
 |---|---|
-| Perception, verify engine, service, REST, MCP (10 tools) | ✅ done |
+| Perception, verify engine, service, REST, MCP (15 tools) | ✅ done |
+| Track 02: next steps, NCR draft, room status, decision log from a site-walk recording (live Haiku run: 6 of 6 decisions) | ✅ done |
 | Synthetic data (88 photos), adversarial (9), public real photos (60) | ✅ done |
 | Evaluation: 0 false PASS dev+test, 9/9 adversarial, hand audit 0 invented | ✅ done (`eval/report.md`) |
-| 121 offline tests, JSON Schemas | ✅ done |
+| 195 offline tests, JSON Schemas | ✅ done |
 | Web UI (dark cinematic redesign, hero video, `ui-refresh.css` polish) | ✅ done; UI work continues in parallel |
 | Lambda container image (tested in the runtime emulator) | ✅ done |
 | README, architecture diagram, build plan, build log, data notes, deploy guide | ✅ done |

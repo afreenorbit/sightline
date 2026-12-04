@@ -26,6 +26,7 @@ class Store(Protocol):
     def put_decision(self, d: SiteDecision) -> None: ...
     def get_decision(self, decision_id: str) -> Optional[SiteDecision]: ...
     def list_decisions(self, project_id: str) -> list[SiteDecision]: ...
+    def delete_decision(self, d: SiteDecision) -> None: ...
 
 
 class LocalStore:
@@ -84,6 +85,9 @@ class LocalStore:
     def list_decisions(self, project_id):
         out = [SiteDecision.model_validate_json(p.read_text(encoding="utf-8")) for p in (self.root / "decisions").glob("*.json")]
         return sorted((d for d in out if d.project_id == project_id), key=lambda d: (d.recording_id, d.start_s))
+
+    def delete_decision(self, d):
+        (self.root / "decisions" / f"{d.decision_id}.json").unlink(missing_ok=True)
 
     def get_idem(self, key):
         p = self.root / "idem" / f"{key}.txt"
@@ -185,6 +189,10 @@ class AwsStore:
                 break
             kw["ExclusiveStartKey"] = resp["LastEvaluatedKey"]
         return [SiteDecision.model_validate_json(i["data"]) for i in items]
+
+    def delete_decision(self, d):
+        self.t.delete_item(Key={"pk": f"DECISION#{d.decision_id}", "sk": "R"})
+        self.t.delete_item(Key={"pk": f"PROJECT#{d.project_id}", "sk": f"DECISION#{d.recording_id}#{d.start_s:09.2f}#{d.decision_id}"})
 
     def get_idem(self, key):
         return self._get(f"IDEM#{key}", "R")

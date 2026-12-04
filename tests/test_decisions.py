@@ -172,3 +172,18 @@ def test_a_make_after_the_verb_is_not_cut_away():
     p = records.load("demo_dc_extension")
     assert resolve.resolve("the pump in the basement has a faded label", "RESHOOT", [], p, [])[0] == "AMBIGUOUS"
     assert resolve.resolve("the pump in the basement is the Kirloskar one", "RESHOOT", [], p, [])[0] == "UNMATCHED"
+
+
+def test_a_new_run_drops_stale_pending_decisions_but_keeps_human_ones(monkeypatch, stub_reader, checked):
+    first = service.extract_decisions("demo_dc_extension", "walk_01").decisions
+    move = next(d for d in first if d.decision_type == "MOVE")
+    hold = next(d for d in first if d.decision_type == "HOLD")
+    service.confirm_decision(move.decision_id, True, "site engineer (demo)")
+    rest = [c for c in MODEL_SAYS if c["decision_type"] not in ("MOVE", "HOLD")]
+    monkeypatch.setattr(reader, "read", lambda t, model=None: reader.DecisionRead(
+        "m", {"decisions": rest}, ModelCall(model="m", purpose="extract_decisions")))
+    again = {d.decision_id: d for d in service.extract_decisions("demo_dc_extension", "walk_01").decisions}
+    assert again[move.decision_id].status == "CONFIRMED"           # a person's decision stays
+    assert hold.decision_id not in again                           # a pending one this run did not find is gone
+    stored = {d.decision_id for d in service.decision_log("demo_dc_extension", "walk_01").decisions}
+    assert stored == set(again)

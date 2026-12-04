@@ -298,6 +298,7 @@
       <button data-tab="review">Review queue <span class="count" id="qcount" hidden></span></button>
       <button data-tab="register">Asset register</button>
       <button data-tab="delivery">Delivery check</button>
+      <button data-tab="walk">Site walk</button>
       <button data-tab="about">System</button>
     </div>
 
@@ -380,6 +381,27 @@
           <button class="btn go" id="dgo">Count delivery</button>
         </div>
         <div id="dres"><div class="card empty">Choose a PO and the checks to count.</div></div>
+      </div>
+    </div>
+
+    <div class="tab" id="tab-walk">
+      <div class="walk">
+        <div class="card walk-rec">
+          <div class="walk-head"><h3>Site walk recording</h3><select id="wrec" aria-label="Recording"></select></div>
+          <p class="hint" id="wsrc"></p>
+          <audio id="waudio" controls preload="metadata"></audio>
+          <ol class="tx" id="wtx" aria-label="Transcript"></ol>
+          <p class="hint">Select a line to play it. Highlighted words are quoted in a decision.</p>
+        </div>
+        <div class="walk-log">
+          <div class="card walk-bar">
+            <div><h3>What was decided</h3><p class="hint" id="wsum">Nothing listed yet.</p></div>
+            <button class="btn go" id="wgo">Find the decisions</button>
+          </div>
+          <div class="walk-who"><label for="wreviewer">Your name (recorded when you confirm or reject a decision)</label>
+            <input type="text" id="wreviewer" placeholder="e.g. Site QA engineer" maxlength="60"></div>
+          <div id="wlog"></div>
+        </div>
       </div>
     </div>
 
@@ -487,7 +509,7 @@ $("#mcp-url").textContent = location.origin + "/mcp";
 // ---------------------------------------------------------------- tabs
 $$("#tabs button").forEach(b => b.onclick = () => { $$("#tabs button").forEach(x => x.classList.toggle("on", x === b));
   $$(".tab").forEach(t => t.classList.toggle("on", t.id === "tab-" + b.dataset.tab));
-  ({review: loadQueue, register: loadRegister, delivery: loadDelivery, about: loadHealth})[b.dataset.tab]?.(); });
+  ({review: loadQueue, register: loadRegister, delivery: loadDelivery, walk: loadWalk, about: loadHealth})[b.dataset.tab]?.(); });
 
 // ---------------------------------------------------------------- project + inputs
 async function init() {
@@ -668,6 +690,158 @@ async function loadQueue() {
   $$("#queue [data-open]").forEach(b => b.onclick = () => openResult(b.dataset.open));
 }
 async function openResult(id) { const r = await api("/v1/results/" + encodeURIComponent(id)); $("#dlg-t").textContent = r.result_id; dlg.showModal(); renderResult(r, $("#dlg-b")); }
+
+// ---------------------------------------------------------------- site walk: recording -> decision log
+// The model lists candidate decisions; code keeps only verbatim quotes, links them to order lines and checks, and a
+// person confirms each one. Every decision plays back from the moment it was said.
+const DTYPE = {MOVE: "Move", HOLD: "Hold", RELEASE_HOLD: "Release hold", REJECT_AND_RETURN: "Reject and return", REPLACE: "Replace",
+  ACCEPT_BY_CONCESSION: "Accept by concession", RESHOOT: "Re-shoot photo", OTHER: "Other"};
+const RESOLVED = {MATCHED: "Linked to an order line", AMBIGUOUS: "More than one possible item", UNMATCHED: "Not matched to an order line"};
+const DSTATUS = {PENDING_CONFIRMATION: "Waiting for a person", CONFIRMED: "Confirmed", REJECTED: "Rejected"};
+const mmss = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+let WALK = null, WLOG = null, STOP_AT = null;
+
+function syncReviewer(src) { localStorage.setItem("sl_reviewer", src.value); ["#reviewer", "#wreviewer"].forEach(s => { if ($(s) !== src) $(s).value = src.value; }); }
+$("#wreviewer").value = localStorage.getItem("sl_reviewer") || "";
+$("#wreviewer").addEventListener("input", e => syncReviewer(e.target));
+$("#reviewer").addEventListener("input", e => syncReviewer(e.target));
+
+async function loadWalk() {
+  if (!$("#wrec").options.length) {
+    const recs = await api("/v1/recordings");
+    if (!recs.length) { $("#wtx").innerHTML = ""; $("#wsrc").textContent = "No recordings in this deployment."; $("#wgo").disabled = true; return; }
+    $("#wrec").innerHTML = recs.map(r => `<option value="${esc(r.recording_id)}">${esc(r.title || r.recording_id)}</option>`).join("");
+    $("#wrec").onchange = () => openRecording($("#wrec").value);
+    $("#wrec").hidden = recs.length < 2;
+  }
+  if (!WALK || WALK.recording_id !== $("#wrec").value) await openRecording($("#wrec").value);
+}
+
+async function openRecording(id) {
+  WALK = await api("/v1/recordings/" + encodeURIComponent(id));
+  WLOG = null;
+  const a = $("#waudio");
+  a.hidden = !WALK.audio;
+  if (WALK.audio) a.src = "/v1/recordings/" + encodeURIComponent(id) + "/audio";
+  const other = PID && WALK.project_id !== PID ? ` Recorded on project ${WALK.project_id}, so its decisions are matched to that project.` : "";
+  $("#wsrc").textContent = `${WALK.segments.length} lines, ${mmss(WALK.segments.at(-1)?.end_s || 0)}. ${WALK.source}.${other}`;
+  renderTranscript();
+  try { renderLog(await api(`/v1/decisions?project_id=${encodeURIComponent(WALK.project_id)}&recording_id=${encodeURIComponent(id)}`)); }
+  catch (e) { renderLog(null, e.message); }
+}
+
+function renderTranscript() {
+  const quotes = (WLOG?.decisions || []);
+  $("#wtx").innerHTML = WALK.segments.map(s => {
+    // mark each decision quote inside the line it was said in
+    const marks = quotes.map(d => ({d, i: s.text.indexOf(d.quote)})).filter(m => m.i >= 0).sort((x, y) => x.i - y.i);
+    let html = "", at = 0;
+    for (const {d, i} of marks) {
+      if (i < at) continue;
+      html += esc(s.text.slice(at, i)) + `<mark data-dec="${esc(d.decision_id)}" class="m-${esc(d.status)}" title="${esc(DTYPE[d.decision_type] || d.decision_type)}">${esc(d.quote)}</mark>`;
+      at = i + d.quote.length;
+    }
+    html += esc(s.text.slice(at));
+    return `<li data-seg="${esc(s.seg_id)}" data-t="${s.start_s}" data-e="${s.end_s}"><button type="button" class="ts" aria-label="Play from ${mmss(s.start_s)}">${mmss(s.start_s)}</button>
+      <div><span class="spk">${esc(s.speaker)}</span><p>${html}</p></div></li>`;
+  }).join("");
+  $$("#wtx li").forEach(li => li.onclick = e => {
+    const m = e.target.closest("mark");
+    if (m) { const c = $(`.dec[data-dec="${CSS.escape(m.dataset.dec)}"]`); if (c) { c.scrollIntoView({block: "center", behavior: "smooth"}); flash(c); } return; }
+    playSpan(+li.dataset.t, +li.dataset.e);
+  });
+}
+const flash = el => { el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash"); };
+
+function playSpan(start, end) {
+  const a = $("#waudio"); if (a.hidden) return;
+  STOP_AT = end; a.currentTime = start; a.play().catch(() => {});
+}
+$("#waudio").addEventListener("timeupdate", () => {
+  const a = $("#waudio"), t = a.currentTime;
+  if (STOP_AT !== null && t >= STOP_AT + .1) { a.pause(); STOP_AT = null; }
+  let now = null;
+  $$("#wtx li").forEach(li => { const on = t >= +li.dataset.t && t < +li.dataset.e && !a.paused; li.classList.toggle("now", on); if (on) now = li; });
+  $$(".dec").forEach(c => c.classList.toggle("now", !a.paused && t >= +c.dataset.t && t < +c.dataset.e));
+  if (now) { const box = $("#wtx"), top = now.offsetTop - box.offsetTop;
+    if (top < box.scrollTop || top + now.offsetHeight > box.scrollTop + box.clientHeight) box.scrollTop = top - 12; }
+});
+$("#waudio").addEventListener("pause", () => { $$("#wtx li.now, .dec.now").forEach(x => x.classList.remove("now")); });
+
+function decisionCard(d) {
+  const linkRow = k => `<li><b>${esc(k.po_id)} line ${k.line}</b> ${esc(k.item)}${k.asset_tag ? ` · <span class="mono">${esc(k.asset_tag)}</span>` : ""}
+    ${k.planned_location ? ` · planned ${esc(k.planned_location)}` : ""}
+    ${k.result_verdict ? ` · last check ${pill(k.result_verdict)}` : " · not checked yet"}
+    ${k.result_id ? ` <button type="button" class="linkish" data-open="${esc(k.result_id)}">evidence</button>` : ""}
+    ${k.ncr_ref ? ` · <span class="mono">${esc(k.ncr_ref)}</span>` : ""}</li>`;
+  const items = d.links.length ? d.links : d.candidates;
+  const conflict = d.notes.some(n => /contradict|fail/i.test(n) && !/^Agrees/.test(n));
+  const decided = d.status !== "PENDING_CONFIRMATION";
+  return `<article class="card dec s-${esc(d.status)}${conflict ? " conflict" : ""}" data-dec="${esc(d.decision_id)}" data-t="${d.start_s}" data-e="${d.end_s}">
+    <header><span class="dtype">${esc(DTYPE[d.decision_type] || d.decision_type)}</span>
+      <span class="dstat">${esc(DSTATUS[d.status])}</span><span class="conf" title="confidence">${Math.round(d.confidence * 100)}%</span></header>
+    <h4>${esc(d.summary)}</h4>
+    <button type="button" class="quote" data-play aria-label="Play this moment, ${mmss(d.start_s)}">
+      <span class="play" aria-hidden="true"></span><q>${esc(d.quote)}</q>
+      <span class="when">${mmss(d.start_s)} · ${esc(d.speaker)}</span></button>
+    <div class="dres">${pill(d.resolution, RESOLVED[d.resolution])}${d.resolution !== "MATCHED" && d.resolution_note ? ` <span class="rnote">${esc(d.resolution_note)}</span>` : ""}</div>
+    ${items.length ? `<ul class="dlinks">${items.map(linkRow).join("")}</ul>` : ""}
+    ${d.notes.length ? `<ul class="dnotes">${d.notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul>` : ""}
+    ${decided ? `<p class="dby">${esc(DSTATUS[d.status])} by <b>${esc(d.confirmed_by)}</b>, ${esc((d.confirmed_at || "").slice(0, 16).replace("T", " "))} UTC. The agent never changes this.</p>`
+      : `<div class="actions"><button class="btn ok" data-c="1">Confirm</button><button class="btn no" data-c="0">Reject</button></div>`}
+  </article>`;
+}
+
+function renderLog(log, err) {
+  WLOG = log && log.decisions ? log : null;
+  const n = WLOG ? WLOG.decisions.length : 0;
+  $("#wgo").textContent = n ? "Find them again" : "Find the decisions";
+  if (err) { $("#wsum").textContent = err; $("#wlog").innerHTML = ""; renderTranscript(); return; }
+  if (!n) {
+    $("#wsum").textContent = "Nothing listed yet.";
+    $("#wlog").innerHTML = `<div class="card empty">Play the walk, then let SiteParakh list what was decided. Each decision is quoted word for word, linked to the moment it was said and to the order line it is about. A person confirms each one.</div>`;
+  } else {
+    const meta = [WLOG.models_used.join(", "), WLOG.cost_usd ? `$${WLOG.cost_usd.toFixed(4)}` : "", WLOG.latency_ms ? `${(WLOG.latency_ms / 1000).toFixed(1)} s` : ""].filter(Boolean).join(" · ");
+    $("#wsum").textContent = WLOG.summary + (meta ? ` Read by ${meta}.` : "");
+    const dropped = WLOG.dropped || [];
+    $("#wlog").innerHTML = WLOG.decisions.slice().sort((x, y) => x.start_s - y.start_s).map(decisionCard).join("")
+      + (dropped.length ? `<details class="card dropped"><summary>${dropped.length} not listed: ${dropped.some(x => /quote not found/.test(x.dropped_because)) ? "the guard removed a decision whose words are not in the recording" : "folded into another decision"}</summary>
+        <ul>${dropped.map(x => `<li><q>${esc(x.quote)}</q> <span class="ev">${esc(x.dropped_because)}</span></li>`).join("")}</ul></details>` : "");
+  }
+  renderTranscript();
+  $$("#wlog .dec").forEach(c => {
+    // this page's $ / $$ take one argument (document-wide), so scope to the card explicitly
+    c.querySelector("[data-play]").onclick = () => playSpan(+c.dataset.t, +c.dataset.e);
+    c.querySelectorAll("[data-open]").forEach(b => b.onclick = () => openResult(b.dataset.open));
+    c.querySelectorAll("[data-c]").forEach(b => b.onclick = () => decide(c.dataset.dec, b.dataset.c === "1", b));
+  });
+}
+
+async function decide(id, confirm, b) {
+  const who = $("#wreviewer").value.trim();
+  if (!who) { $("#wreviewer").focus(); $("#wreviewer").setAttribute("aria-invalid", "true"); $(".walk-who").classList.add("need"); return; }
+  $(".walk-who").classList.remove("need"); $("#wreviewer").removeAttribute("aria-invalid");
+  b.disabled = true;
+  try {
+    const d = await api(`/v1/decisions/${encodeURIComponent(id)}/confirm`, {method: "POST", headers: {"content-type": "application/json"},
+      body: JSON.stringify({confirm, reviewer: who})});
+    WLOG.decisions = WLOG.decisions.map(x => x.decision_id === d.decision_id ? d : x);
+    // the server re-counts what is still waiting; keep this run's model, cost and dropped list
+    try { const fresh = await api(`/v1/decisions?project_id=${encodeURIComponent(WALK.project_id)}&recording_id=${encodeURIComponent(WALK.recording_id)}`);
+      WLOG = {...WLOG, decisions: fresh.decisions, summary: fresh.summary}; } catch (e) {}
+    renderLog(WLOG);
+    flash($(`.dec[data-dec="${CSS.escape(id)}"]`));
+  } catch (e) { b.disabled = false; $("#wsum").textContent = e.message; }
+}
+
+$("#wgo").onclick = async () => {
+  if (!WALK) return;
+  const b = $("#wgo"); b.disabled = true; const label = b.textContent; b.textContent = "Reading the transcript…";
+  try { renderLog(await api("/v1/decisions/extract", {method: "POST", headers: {"content-type": "application/json"},
+          body: JSON.stringify({project_id: WALK.project_id, recording_id: WALK.recording_id})})); }
+  catch (e) { $("#wsum").textContent = e.message; b.textContent = label; }
+  finally { b.disabled = false; }
+};
 
 // ---------------------------------------------------------------- register + history
 async function loadRegister() {

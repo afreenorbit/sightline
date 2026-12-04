@@ -191,6 +191,17 @@ def extract_decisions(project_id: str, recording_id: Optional[str] = None, trans
             d = d.model_copy(update={"status": prev.status, "confirmed_by": prev.confirmed_by, "confirmed_at": prev.confirmed_at})
         st.put_decision(d)
         out.append(d)
+    # A decision an earlier run listed but this run does not is removed while it is still pending; one a person has
+    # already confirmed or rejected stays in the log, because the agent never undoes a human decision.
+    ids = {d.decision_id for d in out}
+    for old in st.list_decisions(project_id):
+        if old.recording_id != t.recording_id or old.decision_id in ids:
+            continue
+        if old.status == "PENDING_CONFIRMATION":
+            st.delete_decision(old)
+        else:
+            out.append(old)
+    out.sort(key=lambda d: d.start_s)
     summary, review = decision_resolve.summarise(out)
     log("agent", "extract_decisions", t.recording_id, project_id, model=rd.model, cost_usd=rd.call.cost_usd,
         latency_ms=rd.call.latency_ms, decisions=len(out), dropped=len(dropped), summary=summary)

@@ -548,5 +548,14 @@ section.blk{padding-top:clamp(72px,7.5vw,108px);padding-bottom:clamp(72px,7.5vw,
 /* Long tool names keep their line; the description drops under them instead of being squeezed into a column. */
 .legend div{flex-wrap:wrap;row-gap:2px}.legend code{white-space:nowrap}
 
+/* Marks motion.js draws on a console result. They had no styles, so the revision cloud round a failed check was
+   filled solid black and the reviewer's note sat as plain text beside the stamp. */
+.rcloud{z-index:3}.rcloud path{fill:none;stroke:var(--red);stroke-width:2;stroke-linejoin:round}
+.rcloud.rev path{stroke:#B98500}
+.vnote{font:600 26px/1 var(--hand);transform:rotate(-4deg);white-space:nowrap;margin-left:-6px}
+.v-PASS .vnote{color:var(--pass)}.v-FAIL .vnote{color:var(--red-ink)}.v-NEEDS_REVIEW .vnote{color:var(--rev-ink)}
+.stamp-ghost{position:absolute;pointer-events:none}
+.redu{background:linear-gradient(var(--red),var(--red)) 0 100%/calc(var(--u,1)*100%) 2px no-repeat;padding-bottom:1px}
+
 /* phones: late so it wins over the section rules above */
 @media(max-width:560px){.legend{grid-template-columns:minmax(0,1fr)}.legend div:nth-child(odd){padding-right:0}h2.big{font-size:clamp(30px,8.4vw,40px)}.code pre{font-size:12px}}

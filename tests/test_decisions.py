@@ -135,3 +135,40 @@ def test_uploaded_vtt_works(stub_reader):
     assert log.recording_id.startswith("upload_") and log.decisions
     with pytest.raises(ValueError):
         service.extract_decisions("demo_dc_extension", transcript_vtt="not a transcript")
+
+
+def test_follow_up_said_as_its_own_line_is_folded_in(monkeypatch, checked):
+    """Live Haiku returned "Procurement raises the return by Monday." as a second reject; code folds it back."""
+    said = [cand("REJECT_AND_RETURN", "Reject them and return them to the vendor.", ["s05", "s06"], "the Havells MCBs"),
+            cand("REJECT_AND_RETURN", "Procurement raises the return by Monday.", ["s07"], "the Havells MCBs",
+                 due="Monday", actor="Procurement")]
+    monkeypatch.setattr(reader, "read", lambda t, model=None: reader.DecisionRead(
+        "m", {"decisions": said}, ModelCall(model="m", purpose="extract_decisions")))
+    log = service.extract_decisions("demo_dc_extension", "walk_01")
+    assert len(log.decisions) == 1
+    d = log.decisions[0]
+    assert d.resolution == "MATCHED" and (d.due_said, d.actor_role) == ("Monday", "Procurement")
+    assert d.seg_ids == ["s05", "s06", "s07"] and abs(d.start_s - 38.0) < .1
+    assert log.dropped[0]["dropped_because"].startswith("follow-up")
+
+
+def _one(monkeypatch, c):
+    monkeypatch.setattr(reader, "read", lambda t, model=None: reader.DecisionRead(
+        "m", {"decisions": [c]}, ModelCall(model="m", purpose="extract_decisions")))
+    return service.extract_decisions("demo_dc_extension", "walk_01").decisions[0]
+
+
+def test_description_after_the_verb_does_not_block_the_match(monkeypatch):
+    """Live Haiku said the item was 'That pump in the basement has a faded label'; the item is the pump."""
+    d = _one(monkeypatch, cand("RESHOOT", "I will take a new photo tomorrow.", ["s08"],
+                               "That pump in the basement has a faded label", due="tomorrow"))
+    assert d.resolution == "AMBIGUOUS" and sorted(f"{k.po_id}/{k.line}" for k in d.candidates) == ["PO-1006/1", "PO-1006/2"]
+
+
+def test_a_make_after_the_verb_is_not_cut_away():
+    """Cutting 'is the Kirloskar one' would drop a make that narrows the item; the words stay, so it is not matched."""
+    from sightline.decisions import resolve
+    from sightline import records
+    p = records.load("demo_dc_extension")
+    assert resolve.resolve("the pump in the basement has a faded label", "RESHOOT", [], p, [])[0] == "AMBIGUOUS"
+    assert resolve.resolve("the pump in the basement is the Kirloskar one", "RESHOOT", [], p, [])[0] == "UNMATCHED"

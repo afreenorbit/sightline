@@ -1,0 +1,90 @@
+{
+ "model": "claude-haiku-5-5",
+ "prompt_version": "fea83c7e7c",
+ "purpose": "extract_decisions",
+ "data": {
+  "decisions": [
+   {
+    "decision_type": "MOVE",
+    "quote": "We move that chiller up to the level four plant room on Thursday.",
+    "seg_ids": [
+     "s02",
+     "s03"
+    ],
+    "reference_said": "The chiller in the level three plant room",
+    "to_location_said": "the level four plant room",
+    "due_said": "Thursday",
+    "actor_said": null,
+    "confidence": "high"
+   },
+   {
+    "decision_type": "HOLD",
+    "quote": "Until it is moved, keep it on hold.",
+    "seg_ids": [
+     "s02",
+     "s04"
+    ],
+    "reference_said": "The chiller in the level three plant room",
+    "to_location_said": null,
+    "due_said": null,
+    "actor_said": null,
+    "confidence": "high"
+   },
+   {
+    "decision_type": "REJECT_AND_RETURN",
+    "quote": "Reject them and return them to the vendor.",
+    "seg_ids": [
+     "s05",
+     "s06",
+     "s07"
+    ],
+    "reference_said": "the Havells MCBs",
+    "to_location_said": null,
+    "due_said": "Monday",
+    "actor_said": "Procurement",
+    "confidence": "high"
+   },
+   {
+    "decision_type": "RESHOOT",
+    "quote": "I will take a new photo tomorrow.",
+    "seg_ids": [
+     "s08"
+    ],
+    "reference_said": "That pump in the basement has a faded label",
+    "to_location_said": null,
+    "due_said": "tomorrow",
+    "actor_said": "S2",
+    "confidence": "medium"
+   },
+   {
+    "decision_type": "ACCEPT_BY_CONCESSION",
+    "quote": "we accept it on concession if the consultant signs off.",
+    "seg_ids": [
+     "s09"
+    ],
+    "reference_said": "the fire pump jockey set",
+    "to_location_said": null,
+    "due_said": null,
+    "actor_said": null,
+    "confidence": "high"
+   },
+   {
+    "decision_type": "RELEASE_HOLD",
+    "quote": "Release the hold on DGSET-0203 in the DG yard, it passed.",
+    "seg_ids": [
+     "s10"
+    ],
+    "reference_said": "DGSET-0203 in the DG yard",
+    "to_location_said": null,
+    "due_said": null,
+    "actor_said": null,
+    "confidence": "high"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1830,
+  "output_tokens": 650
+ },
+ "latency_ms": 7004
+}

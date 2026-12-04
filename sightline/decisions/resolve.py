@@ -69,12 +69,39 @@ def ground(cands: list[dict], t: Transcript) -> tuple[list[dict], list[dict]]:
         cited.sort(key=lambda s: s.start_s)
         context = " ".join(_n(s.text) for s in cited)
         c = {**c, "home": home, "cited": cited, "ungrounded": []}
+        # "I will take a new photo": the actor is the speaker. A speaker label ("S2") is in the transcript, so it is
+        # grounded; it is written out in full ("S2 MEP supervisor") so the log names a role, not a code.
+        spk = next((s.speaker for s in cited if c.get("actor_said") and
+                    re.fullmatch(re.escape(_n(c["actor_said"])) + r"(\s.*)?", _n(s.speaker))), None)
+        if spk:
+            c["actor_said"] = spk
         for k in ("reference_said", "to_location_said", "due_said", "actor_said"):
-            if c.get(k) and _n(c[k]) not in context:
+            if c.get(k) and _n(c[k]) not in context and not (k == "actor_said" and c[k] == spk):
                 c["ungrounded"].append(f"{k.removesuffix('_said')} '{c[k]}' is not in the cited words")
                 c[k] = None
         kept.append(c)
     return kept, dropped
+
+
+def fold_follow_ups(kept: list[dict], t: Transcript) -> tuple[list[dict], list[dict]]:
+    """"Agreed. Procurement raises the return by Monday." names no item; it only adds who and when to the decision
+    said just before it. The prompt asks the model to merge these, but models don't always, so code does it: a
+    candidate with no grounded item, of the same type as a decision in the same or the previous segment, gives that
+    decision its who/when (never overwriting one already said) and is not listed on its own."""
+    order = {s.seg_id: k for k, s in enumerate(t.segments)}
+    out, folded = [], []
+    for c in kept:
+        prev = next((p for p in reversed(out) if p["decision_type"] == c["decision_type"]
+                     and 0 <= order[c["home"].seg_id] - order[p["home"].seg_id] <= 1), None)
+        clash = prev and any(c.get(k) and prev.get(k) and _n(c[k]) != _n(prev[k]) for k in ("due_said", "actor_said"))
+        if prev is None or c.get("reference_said") or clash:
+            out.append(c)
+            continue
+        for k in ("due_said", "actor_said"):
+            prev[k] = prev.get(k) or c.get(k)
+        prev["cited"] = sorted({s.seg_id: s for s in prev["cited"] + c["cited"]}.values(), key=lambda s: s.start_s)
+        folded.append({**c, "dropped_because": f"follow-up: its who/when were added to \"{prev['quote']}\""})
+    return out, folded
 
 
 # ---------- 2. resolve ----------
@@ -139,6 +166,13 @@ def resolve(ref: Optional[str], dtype: str, to_locs: list[str], project: Project
         hit = [l for l in project.po_lines if _alnum(l.po_id).endswith(m.group(1)) and l.line == int(m.group(2))]
         if hit:
             return "MATCHED", hit, [], f"{hit[0].po_id} line {hit[0].line} said"
+    # "that pump in the basement has a faded label": the words after the first verb describe the item, they don't
+    # name it. They are cut, unless they carry a make or a place, which could narrow the item; then nothing is cut
+    # and the extra words keep it unmatched rather than letting the cut widen the match.
+    head, verb, tail = (x.strip() for x in (re.split(r"\b(has|have|had|is|are|was|were|came|come|got|needs?|looks?)\b", t, maxsplit=1) + ["", ""])[:3])
+    makes_any = {_n(m) for a in project.approved_makes for m in a.makes} | {_n(l.make) for l in project.po_lines if l.make}
+    if verb and head and not locations_in(tail, project) and not any(m and _has(tail, m) for m in makes_any):
+        t = head
     kinds = {cat for word, cat in KINDS.items() if _has(t, word)}
     if not kinds:
         return "UNMATCHED", [], [], f"'{ref}' does not name a kind of equipment on this project"
@@ -237,6 +271,8 @@ def summarise(decisions: list[SiteDecision]) -> tuple[str, bool]:
 
 def build(cands: list[dict], t: Transcript, project: Project, results: list[VerificationResult]) -> tuple[list[SiteDecision], list[dict]]:
     kept, dropped = ground(cands, t)
+    kept, folded = fold_follow_ups(kept, t)
+    dropped += folded
     by_line = _results_by_line(results)
     out = []
     for c in kept:

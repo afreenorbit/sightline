@@ -1,12 +1,14 @@
-# Sightline
+# SiteParakh
 
 ### Know what is actually installed.
 
-Sightline checks an equipment label against what a project approved, at the moment of installation. One photo becomes a clear **PASS**, **FAIL**, or **NEEDS REVIEW**, with evidence for the decision.
+SiteParakh checks an equipment label against what a project approved, at the moment of installation. One photo becomes a clear **PASS**, **FAIL**, or **NEEDS REVIEW**, with evidence for the decision.
+
+*Parakh* is Hindi for a test or an assay. The repository and Python package are still called `sightline`, the project's earlier name.
 
 **[Try the live demo](https://dzmiyttaowyci.cloudfront.net/)** · [Evaluation results](eval/report.md) · [Deployment details](deploy/aws/README.md)
 
-![Sightline's updated landing page](docs/img/ui_hero.jpg)
+![SiteParakh landing page](docs/img/ui_hero.jpg)
 
 ## The problem
 
@@ -15,20 +17,22 @@ Equipment is approved in purchase orders, submittals, make lists, and location p
 ## Our solution
 
 1. **Capture the label.** A site engineer takes a photo or selects a synthetic demo label. Faces are blurred before the photo is stored or read.
-2. **Check the evidence.** Sightline reads label fields, ties each value to words on the photo, and compares them with the matching PO line, approved submittal, approved make list, licence snapshot, and planned location.
+2. **Check the evidence.** SiteParakh reads label fields, ties each value to words on the photo, and compares them with the matching PO line, approved submittal, approved make list, licence snapshot, and planned location.
 3. **Act on a traceable result.** Plain rules issue the verdict. Uncertain readings go to a person; a reviewer has the last word. The result shows the observed value, approved value, and source for each check.
 
-The same checks are available in the mobile web app, REST API, and MCP server. [See the architecture and implementation notes](docs/BUILD_PLAN.md).
+After a check, SiteParakh also says what should happen next and who does it, drafts a non-conformance report for a FAIL, shows what a room is still missing, and turns a recorded site walk into a decision log in which every decision links to the moment it was said and the order line it is about. A person confirms each one.
+
+The same checks are available in the mobile web app, the REST API, and an MCP server with **15 tools**. [See the architecture and implementation notes](docs/BUILD_PLAN.md).
 
 ## See the difference
 
-This synthetic chiller label matches the approved model, but its scanned site tag says **Level 3** while the PO plans **Level 4**. Sightline flags the location before the installation is accepted.
+This synthetic chiller label matches the approved model, but its scanned site tag says **Level 3** while the PO plans **Level 4**. SiteParakh flags the location before the installation is accepted.
 
 | Before the check: a label on site | After the check: a decision with sources |
 |---|---|
-| ![Synthetic chiller nameplate](sightline/web/assets/example-chiller-label.jpg) | ![Updated Sightline console showing a wrong-place result](docs/img/ui_check_fail.jpg) |
+| ![Synthetic chiller nameplate](sightline/web/assets/example-chiller-label.jpg) | ![SiteParakh console showing a wrong-place result](docs/img/ui_check_fail.jpg) |
 
-![Updated Sightline example explaining the wrong-floor problem](docs/img/ui_example.jpg)
+![SiteParakh example explaining the wrong-floor problem](docs/img/ui_example.jpg)
 
 **Impact:** a mismatch can be raised while the item is still accessible. The team gets a next action and an evidence record for review, rather than relying on memory at handover. This is the intended workflow benefit; we have not measured time or rework savings on live projects.
 
@@ -44,7 +48,7 @@ The verification numbers are from a synthetic project, not a field deployment. T
 
 ## Try the demo
 
-Open **[Sightline](https://dzmiyttaowyci.cloudfront.net/)** and select **Try a live check**. Choose a project and location, then take or upload a label photo. To explore without a photo, choose one of the synthetic examples: an approved DG set, a chiller on the wrong floor, an unapproved make, or suspicious text printed on a label. Open **Review queue** to see how a person confirms a flagged item.
+Open **[SiteParakh](https://dzmiyttaowyci.cloudfront.net/)** and select **Check equipment**. Choose a project and location, then take or upload a label photo. To explore without a photo, choose one of the synthetic examples: an approved DG set, a chiller on the wrong floor, an unapproved make, or suspicious text printed on a label. Open **Review queue** to see how a person confirms a flagged item.
 
 The demo labels and BIS licence snapshot are clearly marked as synthetic. The snapshot is not a live BIS lookup and the app does not claim an item is genuine.
 

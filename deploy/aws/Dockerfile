@@ -11,6 +11,7 @@ COPY data/projects ${LAMBDA_TASK_ROOT}/data/projects
 COPY data/bis_snapshot ${LAMBDA_TASK_ROOT}/data/bis_snapshot
 COPY data/images ${LAMBDA_TASK_ROOT}/data/images
 COPY data/truth ${LAMBDA_TASK_ROOT}/data/truth
+COPY data/recordings ${LAMBDA_TASK_ROOT}/data/recordings
 COPY cache ${LAMBDA_TASK_ROOT}/cache
 
 ENV STORE=aws CACHE_WRITE=0 VAR_DIR=/tmp/var SIGHTLINE_PUBLIC=1 PYTHONUTF8=1

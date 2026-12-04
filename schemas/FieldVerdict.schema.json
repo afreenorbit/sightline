@@ -39,7 +39,8 @@
             "document",
             "bis_record",
             "rule",
-            "location_tag"
+            "location_tag",
+            "recording"
           ],
           "title": "Type",
           "type": "string"
@@ -138,6 +139,30 @@
           ],
           "default": null,
           "title": "Retrieved At"
+        },
+        "start_s": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Start S"
+        },
+        "end_s": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "End S"
         },
         "note": {
           "anyOf": [

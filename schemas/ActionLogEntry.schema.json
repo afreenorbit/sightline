@@ -24,7 +24,11 @@
         "vision",
         "privacy",
         "check_delivery",
-        "location_check"
+        "location_check",
+        "draft_ncr",
+        "room_status",
+        "extract_decisions",
+        "decision_confirmation"
       ],
       "title": "Action",
       "type": "string"

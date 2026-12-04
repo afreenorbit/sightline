@@ -9,7 +9,7 @@ from ..config import thresholds
 from ..perception import normalise as N
 from ..schemas import (AssetRegisterRow, Certification, Evidence, ExtractedField, FieldVerdict, LabelReading,
                        LocationCheck, MakeCheck, MatchResult, Overall, PoLine, Project, VerificationResult)
-from . import bis, confidence, makes, match, rules
+from . import actions, bis, confidence, makes, match, rules
 
 SKIP_FIELDS = {"cml_number"}  # handled by the certification block
 MODEL_OPTIONAL = {"mcb", "rccb", "cable"}
@@ -222,10 +222,13 @@ def verify(reading: LabelReading, project: Project, po_id: Optional[str] = None,
                                submittal_id=line.submittal_id, equipment_type=line.category, make=get("make"), model=get("model"),
                                serial_no=get("serial_no"), location=location_id or line.install_location, verdict=ov.verdict,
                                photo=photo_ref or reading.image_id, verified_at=_now())
-    return VerificationResult(
+    res = VerificationResult(
         result_id=f"vr_{dt.datetime.now(dt.timezone.utc).strftime('%Y%m%d')}_{uuid.uuid4().hex[:8]}",
         reading_id=reading.reading_id, project_id=project.project_id, image_id=reading.image_id, created_at=_now(),
         equipment_type=category, match=m, observed_fields=reading.fields, field_verdicts=verdicts, make_check=mk,
         certification=cert, location_check=loc, overall=ov, asset_register_row=row, models_used=reading.models_used,
         cost_usd=reading.cost_usd, latency_ms=reading.latency_ms, thresholds=th,
     )
+    # What happens next is derived from the finished verdict; it never feeds back into it.
+    res.next_steps = actions.next_steps(res, project, reading.image_quality.score, reading.injection_text_detected)
+    return res

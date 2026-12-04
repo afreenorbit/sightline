@@ -13,9 +13,13 @@ from typing import Optional
 from . import records
 from .perception import pipeline
 from .perception.imageio import sha256
-from .schemas import (Certification, DeliveryCheck, DeliveryLine, LabelReading, ReviewDecision, VerificationResult)
+from .decisions import reader as decision_reader
+from .decisions import resolve as decision_resolve
+from .decisions import transcript as transcripts
+from .schemas import (Certification, DecisionLog, DeliveryCheck, DeliveryLine, LabelReading, NcrDraft, ReviewDecision,
+                      RoomStatus, SiteDecision, VerificationResult)
 from .store import get_store, log
-from .verify import bis, engine, match
+from .verify import actions, bis, engine, match
 
 
 class NotFound(Exception):
@@ -134,15 +138,88 @@ def review(result_id: str, decision: str, reviewer: str, note: str = "") -> Veri
     d = ReviewDecision(result_id=result_id, decision=decision, reviewer=reviewer, note=note,
                        decided_at=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"))
     r = r.model_copy(update={"review": d})
+    r = r.model_copy(update={"next_steps": actions.next_steps(r, records.load(r.project_id))})
     get_store().put_result(r)
     log("human", "review_decision", result_id, decision, reviewer=reviewer, note=note)
     return r
 
 
-def _final(r: VerificationResult) -> str:
-    if r.review:
-        return {"CONFIRM_PASS": "PASS", "CONFIRM_FAIL": "FAIL", "RESHOOT": "NEEDS_REVIEW"}[r.review.decision]
-    return r.overall.verdict
+_final = actions.final_verdict
+
+
+def draft_ncr(result_id: str) -> NcrDraft:
+    """Non-conformance report for a FAIL. A draft until a person confirms the FAIL; the agent never issues it."""
+    r = get_result(result_id)
+    ncr = actions.draft_ncr(r, records.load(r.project_id))
+    log("agent", "draft_ncr", result_id, ncr.ncr_ref, status=ncr.status, items=len(ncr.non_conformances))
+    return ncr
+
+
+def room_status(project_id: str, location_id: str) -> RoomStatus:
+    """What is planned for a scanned location, and what has been checked there."""
+    p = records.load(project_id)
+    try:
+        rs = actions.room_status(p, location_id, get_store().list_results(project_id))
+    except KeyError as e:
+        raise NotFound(str(e).strip("'\"")) from None
+    log("agent", "room_status", location_id, project_id, summary=rs.summary)
+    return rs
+
+
+def extract_decisions(project_id: str, recording_id: Optional[str] = None, transcript_vtt: Optional[str] = None) -> DecisionLog:
+    """Decisions said out loud on a site walk, each tied to the moment and (where code can resolve it) the item."""
+    p = records.load(project_id)
+    if transcript_vtt:
+        rid = recording_id or "upload_" + hashlib.sha256(transcript_vtt.encode()).hexdigest()[:8]
+        t = transcripts.parse_vtt(transcript_vtt, rid, project_id)
+    elif recording_id:
+        try:
+            t = transcripts.load_recording(recording_id)
+        except FileNotFoundError as e:
+            raise NotFound(str(e)) from None
+        if t.project_id != project_id:
+            raise ValueError(f"recording {recording_id} belongs to project {t.project_id}")
+    else:
+        raise ValueError("give a recording_id or a transcript_vtt")
+    rd = decision_reader.read(t)
+    st = get_store()
+    found, dropped = decision_resolve.build(rd.data.get("decisions", []), t, p, st.list_results(project_id))
+    out = []
+    for d in found:
+        prev = st.get_decision(d.decision_id)
+        if prev is not None and prev.status != "PENDING_CONFIRMATION":   # never undo a person's confirmation
+            d = d.model_copy(update={"status": prev.status, "confirmed_by": prev.confirmed_by, "confirmed_at": prev.confirmed_at})
+        st.put_decision(d)
+        out.append(d)
+    summary, review = decision_resolve.summarise(out)
+    log("agent", "extract_decisions", t.recording_id, project_id, model=rd.model, cost_usd=rd.call.cost_usd,
+        latency_ms=rd.call.latency_ms, decisions=len(out), dropped=len(dropped), summary=summary)
+    return DecisionLog(project_id=project_id, recording_id=t.recording_id, decisions=out, dropped=dropped, models_used=[rd.model],
+                       cost_usd=rd.call.cost_usd, latency_ms=rd.call.latency_ms, summary=summary, needs_human_review=review)
+
+
+def decision_log(project_id: str, recording_id: Optional[str] = None) -> DecisionLog:
+    p = records.load(project_id)
+    st = get_store()
+    results = st.list_results(project_id)
+    ds = [decision_resolve.refresh(d, p, results) for d in st.list_decisions(project_id)
+          if recording_id is None or d.recording_id == recording_id]
+    summary, review = decision_resolve.summarise(ds)
+    return DecisionLog(project_id=project_id, recording_id=recording_id, decisions=ds, summary=summary, needs_human_review=review)
+
+
+def confirm_decision(decision_id: str, confirm: bool, reviewer: str, note: str = "") -> SiteDecision:
+    st = get_store()
+    d = st.get_decision(decision_id)
+    if d is None:
+        raise NotFound(f"decision {decision_id} not found")
+    if d.status != "PENDING_CONFIRMATION":
+        raise ValueError(f"{decision_id} already {d.status.lower()} by {d.confirmed_by}; the agent never changes a human decision")
+    d = d.model_copy(update={"status": "CONFIRMED" if confirm else "REJECTED", "confirmed_by": reviewer,
+                             "confirmed_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")})
+    st.put_decision(d)
+    log("human", "decision_confirmation", decision_id, d.status, reviewer=reviewer, note=note)
+    return d
 
 
 def asset_register(project_id: str) -> list[dict]:

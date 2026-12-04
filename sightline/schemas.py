@@ -33,6 +33,11 @@ LookupStatus = Literal[
 ]
 LocationStatus = Literal["RIGHT_PLACE", "WRONG_PLACE", "NOT_CHECKED", "UNSURE"]
 Verdict = Literal["PASS", "FAIL", "NEEDS_REVIEW"]
+NextAction = Literal[
+    "INSTALL", "HOLD", "MOVE_TO_PLANNED_LOCATION", "RAISE_NCR", "RETAKE_PHOTO", "CHECK_LICENCE_BY_HAND",
+    "CONFIRM_PO_LINE", "ENGINEER_CHECK",
+]
+RoomItemStatus = Literal["VERIFIED", "NEEDS_ATTENTION", "FOUND_ELSEWHERE", "NOT_SEEN_YET"]
 
 
 class _M(BaseModel):
@@ -179,7 +184,7 @@ class Project(_M):
 
 # ---------- verification ----------
 class Evidence(_M):
-    type: Literal["photo", "document", "bis_record", "rule", "location_tag"]
+    type: Literal["photo", "document", "bis_record", "rule", "location_tag", "recording"]
     image_id: Optional[str] = None
     bbox: Optional[BBox] = None
     raw_text: Optional[str] = None
@@ -188,6 +193,8 @@ class Evidence(_M):
     row: Optional[int] = None
     url: Optional[str] = None
     retrieved_at: Optional[str] = None
+    start_s: Optional[float] = None     # recordings: the moment it was said
+    end_s: Optional[float] = None
     note: Optional[str] = None
 
 
@@ -250,6 +257,16 @@ class LocationCheck(_M):
     evidence: list[Evidence] = []
 
 
+class NextStep(_M):
+    """One thing a role on site can do right away. Derived from the verdict by plain rules; never changes it."""
+    action: NextAction
+    owner: str                      # a role ("site engineer", "QA/QC engineer", "procurement"), never a named person
+    instruction: str
+    blocks_install: bool = False
+    because: str = ""
+    evidence: list[Evidence] = []
+
+
 class Overall(_M):
     verdict: Verdict
     confidence: float = Field(ge=0, le=1)
@@ -288,6 +305,7 @@ class VerificationResult(_M):
     certification: Certification
     location_check: LocationCheck
     overall: Overall
+    next_steps: list[NextStep] = []
     asset_register_row: Optional[AssetRegisterRow] = None
     review: Optional["ReviewDecision"] = None
     models_used: list[str] = []
@@ -309,7 +327,8 @@ class ActionLogEntry(_M):
     actor: Literal["agent", "human"]
     action: Literal[
         "read_label", "find_record", "verify", "bis_lookup", "review_decision",
-        "ocr", "vision", "privacy", "check_delivery", "location_check",
+        "ocr", "vision", "privacy", "check_delivery", "location_check", "draft_ncr", "room_status",
+        "extract_decisions", "decision_confirmation",
     ]
     input_ref: str
     output_ref: str = ""
@@ -340,13 +359,150 @@ class DeliveryCheck(_M):
     needs_human_review: bool
 
 
+class NcrItem(_M):
+    check: str                      # a field name, "make", "BIS licence" or "location"
+    approved: Optional[str] = None
+    found: Optional[str] = None
+    confidence: float = Field(ge=0, le=1)
+    evidence: list[Evidence] = []
+
+
+class NcrDraft(_M):
+    """A non-conformance report drafted from a FAIL. It is issued only after a person confirms the FAIL."""
+    ncr_ref: str
+    status: Literal["DRAFT_AWAITING_CONFIRMATION", "READY_TO_ISSUE"]
+    project_id: str
+    result_id: str
+    drafted_at: str
+    item: str
+    equipment_type: str
+    po_id: Optional[str] = None
+    po_line: Optional[int] = None
+    submittal_id: Optional[str] = None
+    asset_tag: Optional[str] = None
+    found_at: Optional[str] = None
+    planned_at: Optional[str] = None
+    summary: str
+    non_conformances: list[NcrItem]
+    disposition_options: list[str]
+    photo: str
+    confirmed_by: Optional[str] = None
+    disclosure: str = ""
+
+
+class RoomItem(_M):
+    po_id: str
+    line: int
+    item: str
+    asset_tag: Optional[str] = None
+    qty: int
+    verified: int
+    status: RoomItemStatus
+    note: str = ""
+    result_ids: list[str] = []
+    source: Evidence
+
+
+class RoomMisplaced(_M):
+    result_id: str
+    item: str
+    po_id: Optional[str] = None
+    po_line: Optional[int] = None
+    planned_location: Optional[str] = None
+
+
+class RoomStatus(_M):
+    """What is planned for one location (from its scanned tag), and what has been checked there."""
+    project_id: str
+    location_id: str
+    location_name: str
+    drawing: Optional[Evidence] = None
+    planned: list[RoomItem]
+    belongs_elsewhere: list[RoomMisplaced] = []
+    unidentified_result_ids: list[str] = []
+    summary: str
+    needs_human_review: bool
+
+
+DecisionType = Literal["MOVE", "ACCEPT_BY_CONCESSION", "REJECT_AND_RETURN", "REPLACE", "HOLD", "RELEASE_HOLD", "RESHOOT", "OTHER"]
+
+
+class TranscriptSegment(_M):
+    seg_id: str
+    start_s: float
+    end_s: float
+    speaker: str                    # a role label ("S1 site engineer"), never a person's name
+    text: str
+
+
+class Transcript(_M):
+    recording_id: str
+    project_id: str
+    title: str = ""
+    source: str = ""                # how the text was made, e.g. "text-to-speech script (synthetic voice)"
+    audio: Optional[str] = None
+    segments: list[TranscriptSegment]
+
+
+class DecisionLink(_M):
+    po_id: str
+    line: int
+    item: str
+    asset_tag: Optional[str] = None
+    planned_location: Optional[str] = None
+    result_id: Optional[str] = None
+    result_verdict: Optional[str] = None
+    ncr_ref: Optional[str] = None
+
+
+class SiteDecision(_M):
+    """A decision said out loud on site, tied to the moment it was said and, where code can resolve it, to the item."""
+    decision_id: str
+    project_id: str
+    recording_id: str
+    start_s: float
+    end_s: float
+    speaker: str
+    quote: str                      # verbatim from the transcript; the guard drops any decision whose quote is not there
+    seg_ids: list[str]
+    decision_type: DecisionType
+    summary: str
+    actor_role: Optional[str] = None
+    due_said: Optional[str] = None  # as said ("Thursday"); never turned into a date the speaker did not give
+    reference_said: str
+    to_location: Optional[str] = None
+    resolution: MatchStatus
+    links: list[DecisionLink] = []
+    candidates: list[DecisionLink] = []
+    resolution_note: str = ""
+    notes: list[str] = []           # conflicts with the checks, e.g. a concession for an item that failed on a rating
+    confidence: float = Field(ge=0, le=1)
+    status: Literal["PENDING_CONFIRMATION", "CONFIRMED", "REJECTED"] = "PENDING_CONFIRMATION"
+    confirmed_by: Optional[str] = None
+    confirmed_at: Optional[str] = None
+    evidence: list[Evidence] = []
+
+
+class DecisionLog(_M):
+    project_id: str
+    recording_id: Optional[str] = None
+    decisions: list[SiteDecision]
+    dropped: list[dict[str, Any]] = []     # candidates the guard removed (quote not in the transcript), kept for audit
+    models_used: list[str] = []
+    cost_usd: float = 0.0
+    latency_ms: int = 0
+    summary: str
+    needs_human_review: bool
+
+
 VerificationResult.model_rebuild()
 
 EXPORTED = {
     "BBox": BBox, "ExtractedField": ExtractedField, "LabelReading": LabelReading,
     "Project": Project, "FieldVerdict": FieldVerdict, "VerificationResult": VerificationResult,
     "ActionLogEntry": ActionLogEntry, "ReviewDecision": ReviewDecision,
-    "DeliveryCheck": DeliveryCheck,
+    "DeliveryCheck": DeliveryCheck, "NcrDraft": NcrDraft, "RoomStatus": RoomStatus,
+    "Transcript": Transcript, "SiteDecision": SiteDecision, "DecisionLog": DecisionLog,
 }
 
 

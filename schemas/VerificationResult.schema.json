@@ -243,7 +243,8 @@
             "document",
             "bis_record",
             "rule",
-            "location_tag"
+            "location_tag",
+            "recording"
           ],
           "title": "Type",
           "type": "string"
@@ -342,6 +343,30 @@
           ],
           "default": null,
           "title": "Retrieved At"
+        },
+        "start_s": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Start S"
+        },
+        "end_s": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "End S"
         },
         "note": {
           "anyOf": [
@@ -804,6 +829,59 @@
       "title": "MatchResult",
       "type": "object"
     },
+    "NextStep": {
+      "additionalProperties": false,
+      "description": "One thing a role on site can do right away. Derived from the verdict by plain rules; never changes it.",
+      "properties": {
+        "action": {
+          "enum": [
+            "INSTALL",
+            "HOLD",
+            "MOVE_TO_PLANNED_LOCATION",
+            "RAISE_NCR",
+            "RETAKE_PHOTO",
+            "CHECK_LICENCE_BY_HAND",
+            "CONFIRM_PO_LINE",
+            "ENGINEER_CHECK"
+          ],
+          "title": "Action",
+          "type": "string"
+        },
+        "owner": {
+          "title": "Owner",
+          "type": "string"
+        },
+        "instruction": {
+          "title": "Instruction",
+          "type": "string"
+        },
+        "blocks_install": {
+          "default": false,
+          "title": "Blocks Install",
+          "type": "boolean"
+        },
+        "because": {
+          "default": "",
+          "title": "Because",
+          "type": "string"
+        },
+        "evidence": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "action",
+        "owner",
+        "instruction"
+      ],
+      "title": "NextStep",
+      "type": "object"
+    },
     "Overall": {
       "additionalProperties": false,
       "properties": {
@@ -945,6 +1023,14 @@
     },
     "overall": {
       "$ref": "#/$defs/Overall"
+    },
+    "next_steps": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/NextStep"
+      },
+      "title": "Next Steps",
+      "type": "array"
     },
     "asset_register_row": {
       "anyOf": [

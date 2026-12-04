@@ -21,7 +21,10 @@ from . import records, service
 from .config import ROOT, settings
 from .mcp_server import mcp, transport_security
 from .perception.pipeline import PrivacyRejected
-from .schemas import DeliveryCheck, LabelReading, VerificationResult
+from .cache import OfflineMiss
+from .decisions import transcript as transcripts
+from .schemas import (DecisionLog, DeliveryCheck, LabelReading, NcrDraft, RoomStatus, SiteDecision, Transcript,
+                      VerificationResult)
 
 WEB = pathlib.Path(__file__).parent / "web"
 SAMPLES_DIR = ROOT / "data" / "images"
@@ -93,6 +96,11 @@ async def _pr(_r, e):
     return JSONResponse({"error": "privacy_rejected", "message": e.note}, status_code=422)
 
 
+@app.exception_handler(OfflineMiss)
+async def _om(_r, e):
+    return JSONResponse({"error": "offline_no_recording", "message": str(e)}, status_code=503)
+
+
 @app.exception_handler(ValueError)
 async def _ve(_r, e):
     return JSONResponse({"error": "bad_request", "message": str(e)}, status_code=400)
@@ -135,6 +143,16 @@ async def verify(project_id: str = Form(...), file: Optional[UploadFile] = File(
 @app.get("/v1/results/{result_id}", response_model=VerificationResult)
 def result(result_id: str):
     return service.get_result(result_id)
+
+
+@app.get("/v1/results/{result_id}/ncr", response_model=NcrDraft)
+def ncr(result_id: str):
+    return service.draft_ncr(result_id)
+
+
+@app.get("/v1/rooms/{location_id}", response_model=RoomStatus)
+def room(location_id: str, project_id: str):
+    return service.room_status(project_id, location_id)
 
 
 @app.get("/v1/readings/{reading_id}", response_model=LabelReading)
@@ -248,6 +266,60 @@ def project_doc(project_id: str, path: str):
     if base not in p.parents or p.suffix.lower() not in {".md", ".csv"} or not p.exists():
         raise HTTPException(404, "unknown document")
     return PlainTextResponse(p.read_text(encoding="utf-8"), media_type="text/plain; charset=utf-8")
+
+
+class DecisionsIn(BaseModel):
+    project_id: str
+    recording_id: Optional[str] = None
+    transcript_vtt: Optional[str] = None
+
+
+@app.post("/v1/decisions/extract", response_model=DecisionLog)
+def extract_decisions(body: DecisionsIn):
+    if body.transcript_vtt and len(body.transcript_vtt) > 200_000:
+        raise HTTPException(413, "transcript too long (200 kB max)")
+    return service.extract_decisions(body.project_id, body.recording_id, body.transcript_vtt)
+
+
+@app.get("/v1/decisions", response_model=DecisionLog)
+def decisions(project_id: str, recording_id: Optional[str] = None):
+    return service.decision_log(project_id, recording_id)
+
+
+class ConfirmIn(BaseModel):
+    confirm: bool
+    reviewer: str
+    note: str = ""
+
+
+@app.post("/v1/decisions/{decision_id}/confirm", response_model=SiteDecision)
+def confirm_decision(decision_id: str, body: ConfirmIn):
+    return service.confirm_decision(decision_id, body.confirm, body.reviewer.strip()[:60] or "anonymous", body.note[:500])
+
+
+@app.get("/v1/recordings")
+def recordings():
+    return [{"recording_id": r, "title": transcripts.load_recording(r).title} for r in transcripts.list_recordings()]
+
+
+@app.get("/v1/recordings/{recording_id}", response_model=Transcript)
+def recording(recording_id: str):
+    try:
+        return transcripts.load_recording(recording_id)
+    except FileNotFoundError:
+        raise HTTPException(404, "unknown recording") from None
+
+
+@app.get("/v1/recordings/{recording_id}/audio")
+def recording_audio(recording_id: str):
+    try:
+        t = transcripts.load_recording(recording_id)
+    except FileNotFoundError:
+        raise HTTPException(404, "unknown recording") from None
+    p = (ROOT / (t.audio or "")).resolve()
+    if transcripts.RECORDINGS not in p.parents or p.suffix.lower() != ".wav" or not p.exists():
+        raise HTTPException(404, "no audio for this recording")
+    return FileResponse(p, media_type="audio/wav")
 
 
 @app.get("/v1/samples")

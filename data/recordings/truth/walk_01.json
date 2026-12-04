@@ -1,0 +1,69 @@
+{
+ "recording_id": "walk_01",
+ "assumes_checked": [
+  "L25",
+  "L26",
+  "L31"
+ ],
+ "decisions": [
+  {
+   "seg": "s03",
+   "type": "MOVE",
+   "resolution": "MATCHED",
+   "po": [
+    "PO-1004/2"
+   ],
+   "to_location": "L4-PLANT",
+   "due_said": "Thursday"
+  },
+  {
+   "seg": "s04",
+   "type": "HOLD",
+   "resolution": "MATCHED",
+   "po": [
+    "PO-1004/2"
+   ]
+  },
+  {
+   "seg": "s06",
+   "type": "REJECT_AND_RETURN",
+   "resolution": "MATCHED",
+   "po": [
+    "PO-1001/16"
+   ],
+   "also_ok_segs": [
+    "s07"
+   ]
+  },
+  {
+   "seg": "s08",
+   "type": "RESHOOT",
+   "resolution": "AMBIGUOUS",
+   "po": [
+    "PO-1006/1",
+    "PO-1006/2"
+   ]
+  },
+  {
+   "seg": "s09",
+   "type": "ACCEPT_BY_CONCESSION",
+   "resolution": "UNMATCHED",
+   "po": []
+  },
+  {
+   "seg": "s10",
+   "type": "RELEASE_HOLD",
+   "resolution": "MATCHED",
+   "po": [
+    "PO-1002/3"
+   ],
+   "note": "conflicts with its FAIL check"
+  }
+ ],
+ "not_decisions": [
+  "s01",
+  "s02",
+  "s05",
+  "s11"
+ ]
+}

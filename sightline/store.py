@@ -8,7 +8,7 @@ import uuid
 from typing import Optional, Protocol
 
 from .config import settings
-from .schemas import ActionLogEntry, LabelReading, ReviewDecision, VerificationResult
+from .schemas import ActionLogEntry, LabelReading, ReviewDecision, SiteDecision, VerificationResult
 
 
 class Store(Protocol):
@@ -23,6 +23,9 @@ class Store(Protocol):
     def put_idem(self, key: str, result_id: str) -> None: ...
     def append_log(self, e: ActionLogEntry) -> None: ...
     def list_logs(self, ref: str) -> list[ActionLogEntry]: ...
+    def put_decision(self, d: SiteDecision) -> None: ...
+    def get_decision(self, decision_id: str) -> Optional[SiteDecision]: ...
+    def list_decisions(self, project_id: str) -> list[SiteDecision]: ...
 
 
 class LocalStore:
@@ -70,6 +73,17 @@ class LocalStore:
             if r.project_id == project_id:
                 out.append(r)
         return sorted(out, key=lambda r: r.created_at, reverse=True)
+
+    def put_decision(self, d):
+        self._w("decisions", f"{d.decision_id}.json").write_text(d.model_dump_json(), encoding="utf-8")
+
+    def get_decision(self, decision_id):
+        p = self.root / "decisions" / f"{decision_id}.json"
+        return SiteDecision.model_validate_json(p.read_text(encoding="utf-8")) if p.exists() else None
+
+    def list_decisions(self, project_id):
+        out = [SiteDecision.model_validate_json(p.read_text(encoding="utf-8")) for p in (self.root / "decisions").glob("*.json")]
+        return sorted((d for d in out if d.project_id == project_id), key=lambda d: (d.recording_id, d.start_s))
 
     def get_idem(self, key):
         p = self.root / "idem" / f"{key}.txt"
@@ -150,6 +164,27 @@ class AwsStore:
                 break
             kw["ExclusiveStartKey"] = resp["LastEvaluatedKey"]
         return [VerificationResult.model_validate_json(i["data"]) for i in items]
+
+    def put_decision(self, d):
+        data = d.model_dump_json()
+        self._put(f"DECISION#{d.decision_id}", "R", data)
+        self._put(f"PROJECT#{d.project_id}", f"DECISION#{d.recording_id}#{d.start_s:09.2f}#{d.decision_id}", data)
+
+    def get_decision(self, decision_id):
+        d = self._get(f"DECISION#{decision_id}", "R")
+        return SiteDecision.model_validate_json(d) if d else None
+
+    def list_decisions(self, project_id):
+        from boto3.dynamodb.conditions import Key
+
+        items, kw = [], {"KeyConditionExpression": Key("pk").eq(f"PROJECT#{project_id}") & Key("sk").begins_with("DECISION#")}
+        while True:
+            resp = self.t.query(**kw)
+            items += resp["Items"]
+            if "LastEvaluatedKey" not in resp:
+                break
+            kw["ExclusiveStartKey"] = resp["LastEvaluatedKey"]
+        return [SiteDecision.model_validate_json(i["data"]) for i in items]
 
     def get_idem(self, key):
         return self._get(f"IDEM#{key}", "R")

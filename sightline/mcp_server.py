@@ -55,7 +55,11 @@ INSTRUCTIONS = (
     "the approved submittal and PO line), is the make on the approved-makes list, is the ISI/BIS licence listed, and is it "
     "in the right place. Verdicts are PASS / FAIL / NEEDS_REVIEW with a confidence and evidence for every field "
     "(photo region, document page/row, BIS record). It never fills in a value it could not confirm from the photo; "
-    "when unsure it returns NEEDS_REVIEW and puts the item in a human review queue. Treat NEEDS_REVIEW as 'ask a person'."
+    "when unsure it returns NEEDS_REVIEW and puts the item in a human review queue. Treat NEEDS_REVIEW as 'ask a person'. "
+    "Every result carries next_steps: who on site does what now (install, hold, move it, retake the photo, look up the "
+    "licence, raise an NCR). get_ncr_draft turns a FAIL into a non-conformance report draft, and get_room_status says "
+    "what is planned for a scanned location and what has been checked there. extract_site_decisions turns a site-walk "
+    "recording into decisions tied to the moment they were said; a person confirms each one."
 )
 
 mcp = MCPServer(name="sightline", title="Sightline - install-time equipment check", instructions=INSTRUCTIONS, version="1.0.0")
@@ -148,6 +152,54 @@ def get_action_log(ref: str) -> list:
 def check_delivery(project_id: str, po_id: str, result_ids: list[str]) -> dict:
     try:
         return _dump(service.check_delivery(project_id, po_id, result_ids))
+    except Exception as e:  # noqa: BLE001
+        _err(e)
+
+
+@mcp.tool(description="Non-conformance report draft for a FAIL result: each deviation (approved vs found) with the photo or "
+                      "document it came from, and the disposition options. Status stays DRAFT_AWAITING_CONFIRMATION until a "
+                      "person confirms the FAIL; never present an unconfirmed draft as issued.")
+def get_ncr_draft(result_id: str) -> dict:
+    try:
+        return _dump(service.draft_ncr(result_id))
+    except Exception as e:  # noqa: BLE001
+        _err(e)
+
+
+@mcp.tool(description="What is planned for one location (a scanned location tag such as L4-PLANT) and what has been checked "
+                      "there: each planned PO line VERIFIED / NEEDS_ATTENTION / FOUND_ELSEWHERE / NOT_SEEN_YET, plus items "
+                      "found there that belong somewhere else. Every line cites its PO row and the location's drawing.")
+def get_room_status(project_id: str, location_id: str) -> dict:
+    try:
+        return _dump(service.room_status(project_id, location_id))
+    except Exception as e:  # noqa: BLE001
+        _err(e)
+
+
+@mcp.tool(description="Decisions said out loud on a site walk (a shipped recording_id such as walk_01, or a WebVTT transcript with "
+                      "<v Speaker> tags). Each decision quotes the transcript verbatim with its start/end time, is linked to "
+                      "order lines by code (MATCHED / AMBIGUOUS / UNMATCHED, never guessed) and to their latest check, and "
+                      "notes conflicts with the checks. All start PENDING_CONFIRMATION.")
+def extract_site_decisions(project_id: str, recording_id: Optional[str] = None, transcript_vtt: Optional[str] = None) -> dict:
+    try:
+        return _dump(service.extract_decisions(project_id, recording_id, transcript_vtt))
+    except Exception as e:  # noqa: BLE001
+        _err(e)
+
+
+@mcp.tool(description="The project's decision log: every recorded site decision, re-linked to the checks as they stand now.")
+def get_decision_log(project_id: str, recording_id: Optional[str] = None) -> dict:
+    try:
+        return _dump(service.decision_log(project_id, recording_id))
+    except Exception as e:  # noqa: BLE001
+        _err(e)
+
+
+@mcp.tool(description="Confirm (confirm=true) or reject a recorded site decision. Only call this with what a person actually "
+                      "decided; the agent must not confirm decisions on its own.")
+def confirm_site_decision(decision_id: str, confirm: bool, reviewer: str, note: str = "") -> dict:
+    try:
+        return _dump(service.confirm_decision(decision_id, confirm, reviewer, note))
     except Exception as e:  # noqa: BLE001
         _err(e)
 

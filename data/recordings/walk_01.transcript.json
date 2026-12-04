@@ -1,0 +1,86 @@
+{
+ "recording_id": "walk_01",
+ "project_id": "demo_dc_extension",
+ "title": "Site walk: plant rooms, L1 electrical room, DG yard (DEMO)",
+ "source": "SYNTHETIC: text-to-speech voices reading a written script (synth/build_recordings.py); timings measured from the generated audio",
+ "audio": "data/recordings/walk_01.wav",
+ "segments": [
+  {
+   "seg_id": "s01",
+   "start_s": 0.0,
+   "end_s": 5.18,
+   "speaker": "S1 site engineer",
+   "text": "Recording the walk of the plant rooms and the electrical room, fifth of December."
+  },
+  {
+   "seg_id": "s02",
+   "start_s": 5.63,
+   "end_s": 12.83,
+   "speaker": "S2 MEP supervisor",
+   "text": "The chiller in the level three plant room is the one ordered for level four. The crane crew put it on the wrong floor."
+  },
+  {
+   "seg_id": "s03",
+   "start_s": 13.28,
+   "end_s": 21.52,
+   "speaker": "S1 site engineer",
+   "text": "Okay. We move that chiller up to the level four plant room on Thursday. The crane is booked for Thursday morning."
+  },
+  {
+   "seg_id": "s04",
+   "start_s": 21.97,
+   "end_s": 28.27,
+   "speaker": "S3 QA/QC engineer",
+   "text": "Until it is moved, keep it on hold. Nobody connects it."
+  },
+  {
+   "seg_id": "s05",
+   "start_s": 28.72,
+   "end_s": 37.6,
+   "speaker": "S2 MEP supervisor",
+   "text": "In the level one electrical room, the Havells MCBs came instead of Siemens. Can we keep them? Same rating."
+  },
+  {
+   "seg_id": "s06",
+   "start_s": 38.05,
+   "end_s": 46.56,
+   "speaker": "S3 QA/QC engineer",
+   "text": "No. Havells is not on the approved makes list. Reject them and return them to the vendor."
+  },
+  {
+   "seg_id": "s07",
+   "start_s": 47.01,
+   "end_s": 51.48,
+   "speaker": "S1 site engineer",
+   "text": "Agreed. Procurement raises the return by Monday."
+  },
+  {
+   "seg_id": "s08",
+   "start_s": 51.93,
+   "end_s": 57.57,
+   "speaker": "S2 MEP supervisor",
+   "text": "That pump in the basement has a faded label. I will take a new photo tomorrow."
+  },
+  {
+   "seg_id": "s09",
+   "start_s": 58.02,
+   "end_s": 64.15,
+   "speaker": "S1 site engineer",
+   "text": "And for the fire pump jockey set, we accept it on concession if the consultant signs off."
+  },
+  {
+   "seg_id": "s10",
+   "start_s": 64.6,
+   "end_s": 73.22,
+   "speaker": "S3 QA/QC engineer",
+   "text": "Last one. Release the hold on DGSET-0203 in the DG yard, it passed."
+  },
+  {
+   "seg_id": "s11",
+   "start_s": 73.67,
+   "end_s": 76.53,
+   "speaker": "S2 MEP supervisor",
+   "text": "Okay. Lunch at one?"
+  }
+ ]
+}

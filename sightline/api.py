@@ -332,8 +332,19 @@ def sample(name: str):
     return FileResponse(_sample_path(name), media_type="image/jpeg")
 
 
+class _WebFiles(StaticFiles):
+    """The UI's HTML, CSS and JS revalidate on every visit (ETag), so a deploy never leaves a stale page or a page
+    paired with an older stylesheet. Images and video keep normal caching."""
+
+    async def get_response(self, path, scope):
+        resp = await super().get_response(path, scope)
+        if path in ("", ".", "/") or path.endswith((".html", ".css", ".js")):
+            resp.headers["Cache-Control"] = "no-cache"
+        return resp
+
+
 if WEB.exists():
-    app.mount("/", StaticFiles(directory=WEB, html=True), name="web")
+    app.mount("/", _WebFiles(directory=WEB, html=True), name="web")
 
 
 try:  # AWS Lambda entry point

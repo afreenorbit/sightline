@@ -786,3 +786,22 @@ body.shot #story{display:none}
   .tstage{grid-template-columns:minmax(0,1fr)}.tchecks{grid-template-columns:repeat(2,minmax(0,1fr))}.tchecks div{min-width:0;overflow-wrap:anywhere}
 }
 @media(prefers-reduced-motion:reduce){.pending-icon{animation:none;border-top-color:var(--blue);border-right-color:var(--blue)}}
+
+/* Navigation: page-order labels, current-section marker, and a menu on narrow screens */
+.fblock{grid-template-columns:auto 1fr auto auto}
+.fblock a{color:var(--ink-2)}
+.mcp-links{margin-top:12px;font-size:14px}
+.top nav a[aria-current="true"]:not(.cta){color:var(--ink);box-shadow:inset 0 -2px 0 var(--blue);border-radius:4px 4px 0 0}
+.top nav a.ext{color:var(--mute)}
+.menu-btn{display:none;margin-left:auto;align-items:center;gap:6px;font:600 14px var(--disp);color:var(--ink);background:transparent;border:1.5px solid var(--rule-2);border-radius:6px;padding:7px 12px;cursor:pointer}
+.menu-btn:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media(max-width:1120px){
+  .top{flex-wrap:wrap}
+  .menu-btn{display:inline-flex}
+  .top nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:2px;margin:6px 0 4px;padding-top:6px;border-top:1px solid var(--rule)}
+  .top.open nav{display:flex}
+  .top nav a,.top nav a:not(.cta),.top nav a.story-nav{display:block;padding:11px 10px;font-size:15px}
+  .top nav a.cta{margin:6px 0 0;text-align:center;justify-content:center}
+  .top nav a[aria-current="true"]:not(.cta){box-shadow:inset 3px 0 0 var(--blue);border-radius:0}
+}
+@media(max-width:800px){.fblock{grid-template-columns:1fr}}

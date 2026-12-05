@@ -30,7 +30,7 @@ The brief's own three situations map to: the chiller on the wrong floor → L31 
 | Requirement | Met by | Where |
 |---|---|---|
 | Structured JSON output | Pydantic models, exported JSON Schemas | `sightline/schemas.py`, `schemas/` |
-| Callable by another agent | MCP server, 10 tools (stdio + streamable HTTP `/mcp`); REST + OpenAPI | `sightline/mcp_server.py`, `sightline/api.py` |
+| Callable by another agent | MCP server, 15 tools (stdio + streamable HTTP `/mcp`); REST + OpenAPI | `sightline/mcp_server.py`, `sightline/api.py` |
 | Sources for every answer | `evidence[]` on every field verdict, make, licence and location check | `sightline/verify/` |
 | Confidence + human handoff | Per-field + overall confidence; NEEDS_REVIEW; review queue; FAILs confirmed by a person | `verify/confidence.py`, `verify/engine.py`, `service.review` |
 | Never invent vendors/models | No-invention guard: values must align to OCR text, otherwise dropped | `perception/guard.py`, `perception/align.py` |
@@ -101,7 +101,7 @@ See [data/README.md](../data/README.md). In short:
 | Live AWS | https://dzmiyttaowyci.cloudfront.net: health, UI, hero video from S3, verify PASS (L07) and FAIL (L25 unapproved make), MCP `tools/list` + `verify_item` (L31 wrong place → FAIL), review queue, a never-seen photo checked live (Textract + Haiku, PASS, $0.003, 8.4 s), direct Lambda URL refused (403) | ✅ 3 Dec |
 | Manual QA | phone upload, camera capture, review flow, CSV export | ✅ locally (browser pane) |
 
-`OFFLINE=1 pytest -q tests` → **192 passed** (5 Dec: +50 real-label-format tests from the flaw hunt, +11 next-step / NCR / room tests, +10 decision-log tests).
+`OFFLINE=1 pytest -q tests` → **198 passed** (5 Dec: real-label-format, next-step / NCR / room, decision-log, and REST / MCP integration checks).
 
 ## 8. Results (from `eval/report.md`)
 

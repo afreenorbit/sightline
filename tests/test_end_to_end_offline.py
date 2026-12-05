@@ -6,7 +6,8 @@ import pytest
 from fastapi.testclient import TestClient
 
 from sightline.api import app
-from sightline.schemas import VerificationResult
+from sightline.decisions import reader
+from sightline.schemas import ModelCall, VerificationResult
 
 H = {"accept": "application/json, text/event-stream", "content-type": "application/json"}
 
@@ -103,8 +104,10 @@ def _rpc(c, method, params=None, i=1):
 def test_mcp_tools_and_call(client):
     _rpc(client, "initialize", {"protocolVersion": "2025-06-18", "capabilities": {}, "clientInfo": {"name": "pytest", "version": "1"}})
     names = {t["name"] for t in _rpc(client, "tools/list")["result"]["tools"]}
-    assert {"verify_item", "read_label", "find_record", "check_cml_licence", "get_review_queue", "record_review_decision",
-            "get_asset_register", "get_action_log", "check_delivery", "get_project"} <= names
+    assert names == {"verify_item", "read_label", "find_record", "check_cml_licence", "get_review_queue",
+                     "record_review_decision", "get_asset_register", "get_action_log", "check_delivery", "get_project",
+                     "get_ncr_draft", "get_room_status", "extract_site_decisions", "get_decision_log",
+                     "confirm_site_decision"}
     res = _rpc(client, "tools/call", {"name": "verify_item", "arguments": {
         "project_id": "demo_dc_extension", "image_path": "synthetic/img_synth_L31_chiller_carrier_100_clean.jpg", "location_id": "L3-PLANT"}})
     out = json.loads(res["result"]["content"][0]["text"])
@@ -114,3 +117,57 @@ def test_mcp_tools_and_call(client):
 def test_mcp_refuses_paths_outside_samples(client):
     res = _rpc(client, "tools/call", {"name": "read_label", "arguments": {"image_path": "../../.env"}})
     assert res["result"]["isError"] is True
+
+
+def test_track02_actions_are_available_over_rest_and_mcp(client):
+    result = verify(client, "synthetic/img_synth_L31_chiller_carrier_100_clean.jpg", location_id="L3-PLANT")
+    ncr = client.get(f"/v1/results/{result['result_id']}/ncr")
+    assert ncr.status_code == 200
+    assert ncr.json()["status"] == "DRAFT_AWAITING_CONFIRMATION"
+    assert any(x["evidence"] for x in ncr.json()["non_conformances"])
+
+    room = client.get("/v1/rooms/L4-PLANT", params={"project_id": "demo_dc_extension"})
+    assert room.status_code == 200
+    assert room.json()["planned"]
+    assert all(x["source"] for x in room.json()["planned"])
+
+    _rpc(client, "initialize", {"protocolVersion": "2025-06-18", "capabilities": {},
+                                "clientInfo": {"name": "pytest", "version": "1"}})
+    for name, args, key in [
+        ("get_ncr_draft", {"result_id": result["result_id"]}, "non_conformances"),
+        ("get_room_status", {"project_id": "demo_dc_extension", "location_id": "L4-PLANT"}, "planned"),
+    ]:
+        rpc = _rpc(client, "tools/call", {"name": name, "arguments": args})
+        assert key in json.loads(rpc["result"]["content"][0]["text"])
+
+
+def test_recorded_decision_keeps_its_quote_and_human_status_across_interfaces(client, monkeypatch):
+    candidate = {"decision_type": "MOVE", "quote": "We move that chiller up to the level four plant room on Thursday.",
+                 "seg_ids": ["s02", "s03"], "reference_said": "that chiller",
+                 "to_location_said": "the level four plant room", "due_said": "Thursday",
+                 "actor_said": None, "confidence": "high"}
+    monkeypatch.setattr(reader, "read", lambda t, model=None: reader.DecisionRead(
+        "stub", {"decisions": [candidate]}, ModelCall(model="stub", purpose="extract_decisions", cached=True)))
+
+    recordings = client.get("/v1/recordings").json()
+    assert any(r["recording_id"] == "walk_01" for r in recordings)
+    assert client.get("/v1/recordings/walk_01/audio").headers["content-type"] == "audio/wav"
+    log = client.post("/v1/decisions/extract", json={"project_id": "demo_dc_extension",
+                                                      "recording_id": "walk_01"}).json()
+    assert len(log["decisions"]) == 1
+    decision = log["decisions"][0]
+    assert decision["status"] == "PENDING_CONFIRMATION"
+    assert decision["quote"] == candidate["quote"]
+    assert any(e["type"] == "recording" and candidate["quote"] in e["raw_text"] for e in decision["evidence"])
+
+    _rpc(client, "initialize", {"protocolVersion": "2025-06-18", "capabilities": {},
+                                "clientInfo": {"name": "pytest", "version": "1"}})
+    rpc = _rpc(client, "tools/call", {"name": "get_decision_log", "arguments": {
+        "project_id": "demo_dc_extension", "recording_id": "walk_01"}})
+    assert json.loads(rpc["result"]["content"][0]["text"])["decisions"][0]["decision_id"] == decision["decision_id"]
+    confirmed = client.post(f"/v1/decisions/{decision['decision_id']}/confirm",
+                            json={"confirm": True, "reviewer": "QA test"}).json()
+    assert confirmed["status"] == "CONFIRMED" and confirmed["confirmed_by"] == "QA test"
+    again = client.get("/v1/decisions", params={"project_id": "demo_dc_extension",
+                                                  "recording_id": "walk_01"}).json()
+    assert again["decisions"][0]["status"] == "CONFIRMED"

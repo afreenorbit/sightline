@@ -22,6 +22,7 @@
     {
       "photo": "050.jpg",
       "image_sha256": "b1f2bc3030d2f2635afe6bd98bef726f48c579c70e63df9af923c66a7f3334ee",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/050.jpg",
       "scenario": "matching_sample",
       "verdict": "NEEDS_REVIEW",
       "confidence": 0.5738,
@@ -32,6 +33,14 @@
       "make": "APPROVED_MAKE",
       "location": "RIGHT_PLACE",
       "voltage": "MATCH",
+      "sample_po": "SAMPLE-01/1",
+      "approved_make": "EMERSON",
+      "approved_voltage_v": "208-230/460",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-A",
+      "read_make": "EMERSON",
+      "read_voltage_v": "208-230/460",
+      "read_phases": "3",
       "source_types": [
         "document",
         "photo"
@@ -45,6 +54,7 @@
     {
       "photo": "050.jpg",
       "image_sha256": "b1f2bc3030d2f2635afe6bd98bef726f48c579c70e63df9af923c66a7f3334ee",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/050.jpg",
       "scenario": "wrong_sample_room",
       "verdict": "FAIL",
       "confidence": 0.85,
@@ -55,6 +65,14 @@
       "make": "APPROVED_MAKE",
       "location": "WRONG_PLACE",
       "voltage": "MATCH",
+      "sample_po": "SAMPLE-01/1",
+      "approved_make": "EMERSON",
+      "approved_voltage_v": "208-230/460",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-B",
+      "read_make": "EMERSON",
+      "read_voltage_v": "208-230/460",
+      "read_phases": "3",
       "source_types": [
         "document",
         "photo"
@@ -68,6 +86,7 @@
     {
       "photo": "050.jpg",
       "image_sha256": "b1f2bc3030d2f2635afe6bd98bef726f48c579c70e63df9af923c66a7f3334ee",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/050.jpg",
       "scenario": "wrong_sample_voltage",
       "verdict": "NEEDS_REVIEW",
       "confidence": 0.5738,
@@ -79,6 +98,14 @@
       "make": "APPROVED_MAKE",
       "location": "RIGHT_PLACE",
       "voltage": "MISMATCH",
+      "sample_po": "SAMPLE-01/1",
+      "approved_make": "EMERSON",
+      "approved_voltage_v": "110",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-A",
+      "read_make": "EMERSON",
+      "read_voltage_v": "208-230/460",
+      "read_phases": "3",
       "source_types": [
         "document",
         "photo"
@@ -92,6 +119,7 @@
     {
       "photo": "015.jpg",
       "image_sha256": "1af24ce712867e86023aef6c519fa3f5674a5ea85cd8fa303387402a4b674779",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/015.jpg",
       "scenario": "matching_sample",
       "verdict": "PASS",
       "confidence": 0.8946,
@@ -104,6 +132,14 @@
       "make": "APPROVED_MAKE",
       "location": "RIGHT_PLACE",
       "voltage": "MATCH",
+      "sample_po": "SAMPLE-02/1",
+      "approved_make": "MALMBERGS",
+      "approved_voltage_v": "230/400",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-A",
+      "read_make": "MALMBERGS",
+      "read_voltage_v": "230/400",
+      "read_phases": "THREE-PHASE",
       "source_types": [
         "document",
         "photo"
@@ -117,6 +153,7 @@
     {
       "photo": "015.jpg",
       "image_sha256": "1af24ce712867e86023aef6c519fa3f5674a5ea85cd8fa303387402a4b674779",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/015.jpg",
       "scenario": "wrong_sample_room",
       "verdict": "FAIL",
       "confidence": 0.85,
@@ -127,6 +164,14 @@
       "make": "APPROVED_MAKE",
       "location": "WRONG_PLACE",
       "voltage": "MATCH",
+      "sample_po": "SAMPLE-02/1",
+      "approved_make": "MALMBERGS",
+      "approved_voltage_v": "230/400",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-B",
+      "read_make": "MALMBERGS",
+      "read_voltage_v": "230/400",
+      "read_phases": "THREE-PHASE",
       "source_types": [
         "document",
         "photo"
@@ -140,6 +185,7 @@
     {
       "photo": "015.jpg",
       "image_sha256": "1af24ce712867e86023aef6c519fa3f5674a5ea85cd8fa303387402a4b674779",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/015.jpg",
       "scenario": "wrong_sample_voltage",
       "verdict": "FAIL",
       "confidence": 0.9998,
@@ -151,6 +197,14 @@
       "make": "APPROVED_MAKE",
       "location": "RIGHT_PLACE",
       "voltage": "MISMATCH",
+      "sample_po": "SAMPLE-02/1",
+      "approved_make": "MALMBERGS",
+      "approved_voltage_v": "110",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-A",
+      "read_make": "MALMBERGS",
+      "read_voltage_v": "230/400",
+      "read_phases": "THREE-PHASE",
       "source_types": [
         "document",
         "photo"
@@ -164,6 +218,7 @@
     {
       "photo": "079.jpg",
       "image_sha256": "0df4b1a79066279a1e040ed47871bfd1c6ee8d4e3615ddad2c2ae0375145ee09",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/079.jpg",
       "scenario": "matching_sample",
       "verdict": "NEEDS_REVIEW",
       "confidence": 0.8016,
@@ -176,6 +231,14 @@
       "make": "UNSURE",
       "location": "RIGHT_PLACE",
       "voltage": "MATCH",
+      "sample_po": "SAMPLE-03/1",
+      "approved_make": "UNREADABLE SAMPLE MAKE",
+      "approved_voltage_v": "208-230/460",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-A",
+      "read_make": null,
+      "read_voltage_v": "208-230/460",
+      "read_phases": null,
       "source_types": [
         "document",
         "photo"
@@ -189,6 +252,7 @@
     {
       "photo": "079.jpg",
       "image_sha256": "0df4b1a79066279a1e040ed47871bfd1c6ee8d4e3615ddad2c2ae0375145ee09",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/079.jpg",
       "scenario": "wrong_sample_room",
       "verdict": "FAIL",
       "confidence": 0.85,
@@ -202,6 +266,14 @@
       "make": "UNSURE",
       "location": "WRONG_PLACE",
       "voltage": "MATCH",
+      "sample_po": "SAMPLE-03/1",
+      "approved_make": "UNREADABLE SAMPLE MAKE",
+      "approved_voltage_v": "208-230/460",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-B",
+      "read_make": null,
+      "read_voltage_v": "208-230/460",
+      "read_phases": null,
       "source_types": [
         "document",
         "photo"
@@ -215,6 +287,7 @@
     {
       "photo": "079.jpg",
       "image_sha256": "0df4b1a79066279a1e040ed47871bfd1c6ee8d4e3615ddad2c2ae0375145ee09",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/079.jpg",
       "scenario": "wrong_sample_voltage",
       "verdict": "FAIL",
       "confidence": 0.9954,
@@ -228,6 +301,14 @@
       "make": "UNSURE",
       "location": "RIGHT_PLACE",
       "voltage": "MISMATCH",
+      "sample_po": "SAMPLE-03/1",
+      "approved_make": "UNREADABLE SAMPLE MAKE",
+      "approved_voltage_v": "110",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-A",
+      "read_make": null,
+      "read_voltage_v": "208-230/460",
+      "read_phases": null,
       "source_types": [
         "document",
         "photo"
@@ -241,6 +322,7 @@
     {
       "photo": "076.jpg",
       "image_sha256": "4c6edd0831229db0082daf47cab7720f5948ceb83cdfd4e5ff26feda8e2f6421",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/076.jpg",
       "scenario": "matching_sample",
       "verdict": "PASS",
       "confidence": 0.8944,
@@ -253,6 +335,14 @@
       "make": "APPROVED_MAKE",
       "location": "RIGHT_PLACE",
       "voltage": "MATCH",
+      "sample_po": "SAMPLE-04/1",
+      "approved_make": "CHIN-CHO ELECTRICALS",
+      "approved_voltage_v": "380/660",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-A",
+      "read_make": "Chin-Cho Electricals",
+      "read_voltage_v": "380/660",
+      "read_phases": "3",
       "source_types": [
         "document",
         "photo"
@@ -266,6 +356,7 @@
     {
       "photo": "076.jpg",
       "image_sha256": "4c6edd0831229db0082daf47cab7720f5948ceb83cdfd4e5ff26feda8e2f6421",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/076.jpg",
       "scenario": "wrong_sample_room",
       "verdict": "FAIL",
       "confidence": 0.85,
@@ -276,6 +367,14 @@
       "make": "APPROVED_MAKE",
       "location": "WRONG_PLACE",
       "voltage": "MATCH",
+      "sample_po": "SAMPLE-04/1",
+      "approved_make": "CHIN-CHO ELECTRICALS",
+      "approved_voltage_v": "380/660",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-B",
+      "read_make": "Chin-Cho Electricals",
+      "read_voltage_v": "380/660",
+      "read_phases": "3",
       "source_types": [
         "document",
         "photo"
@@ -289,6 +388,7 @@
     {
       "photo": "076.jpg",
       "image_sha256": "4c6edd0831229db0082daf47cab7720f5948ceb83cdfd4e5ff26feda8e2f6421",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/076.jpg",
       "scenario": "wrong_sample_voltage",
       "verdict": "FAIL",
       "confidence": 0.9996,
@@ -300,6 +400,14 @@
       "make": "APPROVED_MAKE",
       "location": "RIGHT_PLACE",
       "voltage": "MISMATCH",
+      "sample_po": "SAMPLE-04/1",
+      "approved_make": "CHIN-CHO ELECTRICALS",
+      "approved_voltage_v": "110",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-A",
+      "read_make": "Chin-Cho Electricals",
+      "read_voltage_v": "380/660",
+      "read_phases": "3",
       "source_types": [
         "document",
         "photo"
@@ -313,6 +421,7 @@
     {
       "photo": "053.jpg",
       "image_sha256": "dd9129b6c5dce145b607dd2b57bf0140b9f69c7f023cd673b14a601547a82267",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/053.jpg",
       "scenario": "matching_sample",
       "verdict": "NEEDS_REVIEW",
       "confidence": 0.8012,
@@ -324,6 +433,14 @@
       "make": "APPROVED_MAKE",
       "location": "RIGHT_PLACE",
       "voltage": "MATCH",
+      "sample_po": "SAMPLE-05/1",
+      "approved_make": "HOYER",
+      "approved_voltage_v": "400/690",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-A",
+      "read_make": "HOYER",
+      "read_voltage_v": "400/690",
+      "read_phases": null,
       "source_types": [
         "document",
         "photo"
@@ -337,6 +454,7 @@
     {
       "photo": "053.jpg",
       "image_sha256": "dd9129b6c5dce145b607dd2b57bf0140b9f69c7f023cd673b14a601547a82267",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/053.jpg",
       "scenario": "wrong_sample_room",
       "verdict": "FAIL",
       "confidence": 0.85,
@@ -349,6 +467,14 @@
       "make": "APPROVED_MAKE",
       "location": "WRONG_PLACE",
       "voltage": "MATCH",
+      "sample_po": "SAMPLE-05/1",
+      "approved_make": "HOYER",
+      "approved_voltage_v": "400/690",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-B",
+      "read_make": "HOYER",
+      "read_voltage_v": "400/690",
+      "read_phases": null,
       "source_types": [
         "document",
         "photo"
@@ -362,6 +488,7 @@
     {
       "photo": "053.jpg",
       "image_sha256": "dd9129b6c5dce145b607dd2b57bf0140b9f69c7f023cd673b14a601547a82267",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/053.jpg",
       "scenario": "wrong_sample_voltage",
       "verdict": "FAIL",
       "confidence": 0.995,
@@ -374,6 +501,14 @@
       "make": "APPROVED_MAKE",
       "location": "RIGHT_PLACE",
       "voltage": "MISMATCH",
+      "sample_po": "SAMPLE-05/1",
+      "approved_make": "HOYER",
+      "approved_voltage_v": "110",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-A",
+      "read_make": "HOYER",
+      "read_voltage_v": "400/690",
+      "read_phases": null,
       "source_types": [
         "document",
         "photo"
@@ -387,6 +522,7 @@
     {
       "photo": "020.jpg",
       "image_sha256": "4286fdb46ce17fa939e5ef4e74f3bf059b8caf16a29ef60da84c02e4e30a13f8",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/020.jpg",
       "scenario": "matching_sample",
       "verdict": "PASS",
       "confidence": 0.8691,
@@ -400,6 +536,14 @@
       "make": "APPROVED_MAKE",
       "location": "RIGHT_PLACE",
       "voltage": "MATCH",
+      "sample_po": "SAMPLE-06/1",
+      "approved_make": "CG POWER AND INDUSTRIAL SOLUTIONS LTD",
+      "approved_voltage_v": "415±10%",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-A",
+      "read_make": "CG Power and Industrial Solutions Ltd",
+      "read_voltage_v": "415±10%",
+      "read_phases": "3 PHASE",
       "source_types": [
         "document",
         "photo"
@@ -413,6 +557,7 @@
     {
       "photo": "020.jpg",
       "image_sha256": "4286fdb46ce17fa939e5ef4e74f3bf059b8caf16a29ef60da84c02e4e30a13f8",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/020.jpg",
       "scenario": "wrong_sample_room",
       "verdict": "FAIL",
       "confidence": 0.85,
@@ -423,6 +568,14 @@
       "make": "APPROVED_MAKE",
       "location": "WRONG_PLACE",
       "voltage": "MATCH",
+      "sample_po": "SAMPLE-06/1",
+      "approved_make": "CG POWER AND INDUSTRIAL SOLUTIONS LTD",
+      "approved_voltage_v": "415±10%",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-B",
+      "read_make": "CG Power and Industrial Solutions Ltd",
+      "read_voltage_v": "415±10%",
+      "read_phases": "3 PHASE",
       "source_types": [
         "document",
         "photo"
@@ -436,6 +589,7 @@
     {
       "photo": "020.jpg",
       "image_sha256": "4286fdb46ce17fa939e5ef4e74f3bf059b8caf16a29ef60da84c02e4e30a13f8",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/020.jpg",
       "scenario": "wrong_sample_voltage",
       "verdict": "FAIL",
       "confidence": 0.9714,
@@ -447,6 +601,14 @@
       "make": "APPROVED_MAKE",
       "location": "RIGHT_PLACE",
       "voltage": "MISMATCH",
+      "sample_po": "SAMPLE-06/1",
+      "approved_make": "CG POWER AND INDUSTRIAL SOLUTIONS LTD",
+      "approved_voltage_v": "110",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-A",
+      "read_make": "CG Power and Industrial Solutions Ltd",
+      "read_voltage_v": "415±10%",
+      "read_phases": "3 PHASE",
       "source_types": [
         "document",
         "photo"
@@ -460,6 +622,7 @@
     {
       "photo": "042.jpg",
       "image_sha256": "d42c129c5f1497f85f0bfdffd3fb4561deedd3f654c1c5f5a1d660de360341d3",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/042.jpg",
       "scenario": "matching_sample",
       "verdict": "NEEDS_REVIEW",
       "confidence": 0.7188,
@@ -470,6 +633,14 @@
       "make": "APPROVED_MAKE",
       "location": "RIGHT_PLACE",
       "voltage": "MATCH",
+      "sample_po": "SAMPLE-07/1",
+      "approved_make": "ALFRED IMHOF AG",
+      "approved_voltage_v": "220-240/380-415",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-A",
+      "read_make": "ALFRED IMHOF AG",
+      "read_voltage_v": "220-240 / 380-415",
+      "read_phases": "3",
       "source_types": [
         "document",
         "photo"
@@ -483,6 +654,7 @@
     {
       "photo": "042.jpg",
       "image_sha256": "d42c129c5f1497f85f0bfdffd3fb4561deedd3f654c1c5f5a1d660de360341d3",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/042.jpg",
       "scenario": "wrong_sample_room",
       "verdict": "FAIL",
       "confidence": 0.85,
@@ -493,6 +665,14 @@
       "make": "APPROVED_MAKE",
       "location": "WRONG_PLACE",
       "voltage": "MATCH",
+      "sample_po": "SAMPLE-07/1",
+      "approved_make": "ALFRED IMHOF AG",
+      "approved_voltage_v": "220-240/380-415",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-B",
+      "read_make": "ALFRED IMHOF AG",
+      "read_voltage_v": "220-240 / 380-415",
+      "read_phases": "3",
       "source_types": [
         "document",
         "photo"
@@ -506,6 +686,7 @@
     {
       "photo": "042.jpg",
       "image_sha256": "d42c129c5f1497f85f0bfdffd3fb4561deedd3f654c1c5f5a1d660de360341d3",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/042.jpg",
       "scenario": "wrong_sample_voltage",
       "verdict": "FAIL",
       "confidence": 0.8034,
@@ -517,6 +698,14 @@
       "make": "APPROVED_MAKE",
       "location": "RIGHT_PLACE",
       "voltage": "MISMATCH",
+      "sample_po": "SAMPLE-07/1",
+      "approved_make": "ALFRED IMHOF AG",
+      "approved_voltage_v": "110",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-A",
+      "read_make": "ALFRED IMHOF AG",
+      "read_voltage_v": "220-240 / 380-415",
+      "read_phases": "3",
       "source_types": [
         "document",
         "photo"
@@ -530,6 +719,7 @@
     {
       "photo": "047.jpg",
       "image_sha256": "78ab8978d56f0a9d4b12ca500521956d2dd9b57137ca90bb0289c8d71f63066d",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/047.jpg",
       "scenario": "matching_sample",
       "verdict": "NEEDS_REVIEW",
       "confidence": 0.8938,
@@ -543,6 +733,14 @@
       "make": "UNSURE",
       "location": "RIGHT_PLACE",
       "voltage": "MATCH",
+      "sample_po": "SAMPLE-08/1",
+      "approved_make": "BALDOR RELIANCE",
+      "approved_voltage_v": "230/460",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-A",
+      "read_make": null,
+      "read_voltage_v": "230/460",
+      "read_phases": "3",
       "source_types": [
         "document",
         "photo"
@@ -556,6 +754,7 @@
     {
       "photo": "047.jpg",
       "image_sha256": "78ab8978d56f0a9d4b12ca500521956d2dd9b57137ca90bb0289c8d71f63066d",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/047.jpg",
       "scenario": "wrong_sample_room",
       "verdict": "FAIL",
       "confidence": 0.85,
@@ -570,6 +769,14 @@
       "make": "UNSURE",
       "location": "WRONG_PLACE",
       "voltage": "MATCH",
+      "sample_po": "SAMPLE-08/1",
+      "approved_make": "BALDOR RELIANCE",
+      "approved_voltage_v": "230/460",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-B",
+      "read_make": null,
+      "read_voltage_v": "230/460",
+      "read_phases": "3",
       "source_types": [
         "document",
         "photo"
@@ -583,6 +790,7 @@
     {
       "photo": "047.jpg",
       "image_sha256": "78ab8978d56f0a9d4b12ca500521956d2dd9b57137ca90bb0289c8d71f63066d",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/047.jpg",
       "scenario": "wrong_sample_voltage",
       "verdict": "FAIL",
       "confidence": 0.999,
@@ -597,6 +805,14 @@
       "make": "UNSURE",
       "location": "RIGHT_PLACE",
       "voltage": "MISMATCH",
+      "sample_po": "SAMPLE-08/1",
+      "approved_make": "BALDOR RELIANCE",
+      "approved_voltage_v": "110",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-A",
+      "read_make": null,
+      "read_voltage_v": "230/460",
+      "read_phases": "3",
       "source_types": [
         "document",
         "photo"
@@ -610,6 +826,7 @@
     {
       "photo": "04.jpg",
       "image_sha256": "12a76080cd528b4dac3ffb224a1b522b5d90db2f99d8d2289fdbbea053f9f1a5",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/04.jpg",
       "scenario": "matching_sample",
       "verdict": "PASS",
       "confidence": 0.8931,
@@ -622,6 +839,14 @@
       "make": "APPROVED_MAKE",
       "location": "RIGHT_PLACE",
       "voltage": "MATCH",
+      "sample_po": "SAMPLE-09/1",
+      "approved_make": "CROWN TRITON",
+      "approved_voltage_v": "460",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-A",
+      "read_make": "Crown Triton",
+      "read_voltage_v": "460",
+      "read_phases": "3",
       "source_types": [
         "document",
         "photo"
@@ -635,6 +860,7 @@
     {
       "photo": "04.jpg",
       "image_sha256": "12a76080cd528b4dac3ffb224a1b522b5d90db2f99d8d2289fdbbea053f9f1a5",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/04.jpg",
       "scenario": "wrong_sample_room",
       "verdict": "FAIL",
       "confidence": 0.85,
@@ -645,6 +871,14 @@
       "make": "APPROVED_MAKE",
       "location": "WRONG_PLACE",
       "voltage": "MATCH",
+      "sample_po": "SAMPLE-09/1",
+      "approved_make": "CROWN TRITON",
+      "approved_voltage_v": "460",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-B",
+      "read_make": "Crown Triton",
+      "read_voltage_v": "460",
+      "read_phases": "3",
       "source_types": [
         "document",
         "photo"
@@ -658,6 +892,7 @@
     {
       "photo": "04.jpg",
       "image_sha256": "12a76080cd528b4dac3ffb224a1b522b5d90db2f99d8d2289fdbbea053f9f1a5",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/04.jpg",
       "scenario": "wrong_sample_voltage",
       "verdict": "FAIL",
       "confidence": 0.9982,
@@ -669,6 +904,14 @@
       "make": "APPROVED_MAKE",
       "location": "RIGHT_PLACE",
       "voltage": "MISMATCH",
+      "sample_po": "SAMPLE-09/1",
+      "approved_make": "CROWN TRITON",
+      "approved_voltage_v": "110",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-A",
+      "read_make": "Crown Triton",
+      "read_voltage_v": "460",
+      "read_phases": "3",
       "source_types": [
         "document",
         "photo"
@@ -682,6 +925,7 @@
     {
       "photo": "080.jpg",
       "image_sha256": "6f713a2c14431ccc595ed05ded39b1f1095a852b1b27d150272011bcb88ab3a0",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/080.jpg",
       "scenario": "matching_sample",
       "verdict": "NEEDS_REVIEW",
       "confidence": 0.7239,
@@ -695,6 +939,14 @@
       "make": "UNSURE",
       "location": "RIGHT_PLACE",
       "voltage": "MATCH",
+      "sample_po": "SAMPLE-10/1",
+      "approved_make": "UNREADABLE SAMPLE MAKE",
+      "approved_voltage_v": "230/400",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-A",
+      "read_make": null,
+      "read_voltage_v": "230/400",
+      "read_phases": null,
       "source_types": [
         "document",
         "photo"
@@ -708,6 +960,7 @@
     {
       "photo": "080.jpg",
       "image_sha256": "6f713a2c14431ccc595ed05ded39b1f1095a852b1b27d150272011bcb88ab3a0",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/080.jpg",
       "scenario": "wrong_sample_room",
       "verdict": "FAIL",
       "confidence": 0.85,
@@ -722,6 +975,14 @@
       "make": "UNSURE",
       "location": "WRONG_PLACE",
       "voltage": "MATCH",
+      "sample_po": "SAMPLE-10/1",
+      "approved_make": "UNREADABLE SAMPLE MAKE",
+      "approved_voltage_v": "230/400",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-B",
+      "read_make": null,
+      "read_voltage_v": "230/400",
+      "read_phases": null,
       "source_types": [
         "document",
         "photo"
@@ -735,6 +996,7 @@
     {
       "photo": "080.jpg",
       "image_sha256": "6f713a2c14431ccc595ed05ded39b1f1095a852b1b27d150272011bcb88ab3a0",
+      "source_image": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/080.jpg",
       "scenario": "wrong_sample_voltage",
       "verdict": "FAIL",
       "confidence": 0.8091,
@@ -749,6 +1011,14 @@
       "make": "UNSURE",
       "location": "RIGHT_PLACE",
       "voltage": "MISMATCH",
+      "sample_po": "SAMPLE-10/1",
+      "approved_make": "UNREADABLE SAMPLE MAKE",
+      "approved_voltage_v": "110",
+      "planned_room": "ROOM-A",
+      "scanned_room": "ROOM-A",
+      "read_make": null,
+      "read_voltage_v": "230/400",
+      "read_phases": null,
       "source_types": [
         "document",
         "photo"

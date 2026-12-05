@@ -1,4 +1,4 @@
-# Sightline: build plan (as built)
+# SiteParakh: build plan (Python package `sightline`)
 
 This is the working plan for Sightline's Kaya AI Grand Challenge entry (Track 02, Contextual Intelligence, Students division). It replaces the pre-build draft in [BUILD_PLAN_original.md](BUILD_PLAN_original.md), and records what was decided, what was built and what is left. The story of *how* it went is in [BUILD_LOG.md](BUILD_LOG.md).
 
@@ -21,7 +21,7 @@ After the check it says **what should happen next** (who installs, holds, moves 
 | *Is this the right thing, in the right place?* | Label photo vs PO line, submittal, approved makes, BIS licence and the scanned location tag | ✅ |
 | *What should happen next?* | `next_steps` on every result (role, instruction, blocks install, evidence); NCR draft for a FAIL, issued only after a person confirms | ✅ 5 Dec |
 | *Where is it, and what is around it?* | Room status from a scanned tag: planned items VERIFIED / NEEDS_ATTENTION / FOUND_ELSEWHERE / NOT_SEEN_YET, plus items there that belong elsewhere; gate delivery count (COMPLETE / SHORT / OVER) | ✅ 5 Dec |
-| *What was decided?* | Site-walk recording (synthetic voices) → transcript → decisions, each quoting the moment it was said, linked to the item, the open check and the NCR; unmatched references flagged, not guessed | ✅ 5 Dec; the live model reading of `walk_01` still to record (§9 #8b) |
+| *What was decided?* | Site-walk recording (synthetic voices) → transcript → decisions, each quoting the moment it was said, linked to the item, the open check and the NCR; unmatched references flagged, not guessed | ✅ 5 Dec; live Haiku extraction recorded and 6/6 decisions checked |
 
 The brief's own three situations map to: the chiller on the wrong floor → L31 check + room status of both plant rooms; two items short at the gate → `check_delivery`; the warehouse lead who can't find material → room status of `CABLE-STORE` (stores are locations like any other).
 
@@ -86,7 +86,7 @@ See [data/README.md](../data/README.md). In short:
 - **Demo project:** approved makes from IIT Kanpur's tender PDFs; synthetic PO lines, submittals, delivery notes and locations.
 - **Synthetic labels:** 39 labels across 10 types, 88 photos, 23 with planted problems, split dev/test by label.
 - **Adversarial:** 9 cases.
-- **Real photos:** 60 public motor nameplates (MIT), plus a 12-photo hand audit.
+- **Real photos:** 60 public motor-nameplate reads, a 12-photo disagreement audit, and a separate ten-photo hand transcription with [source images](../eval/real_photo_blind_report.md). The same ten photos also drive [30 sample-approval decisions](../eval/real_photo_decisions_report.md); sample PO and room records are not real buyer records.
 - **BIS:** dated snapshot, because the public portal sits behind a CAPTCHA ([NOTES](../data/bis_snapshot/NOTES.md)).
 
 ## 7. Testing
@@ -97,13 +97,14 @@ See [data/README.md](../data/README.md). In short:
 | End-to-end offline | REST verify/read/review/register/delivery/docs; MCP `tools/list` + `tools/call` over HTTP; schema validation of every response; path confinement (REST samples, docs, MCP `image_path`) | ✅ |
 | Replay | the whole held-out **test** split from recorded responses, asserting 0 false PASS | ✅ |
 | Eval (live) | dev, test, adversarial, public-60, hand audit → `eval/report.md` | ✅ |
+| Real-photo decisions (offline replay) | Ten physical public photos × matching sample approval, wrong sample room and wrong 110 V approval; real reader replay through the production verifier; [photos and outcomes](../eval/real_photo_decisions_report.md) | ✅ 0 false PASS, 0 false FAIL; 4 PASS, 19 FAIL, 7 review |
 | Container | Lambda image in the runtime emulator: health, verify PASS/FAIL, MCP twice, UI | ✅ |
 | Live AWS | https://dzmiyttaowyci.cloudfront.net: health, UI, hero video from S3, verify PASS (L07) and FAIL (L25 unapproved make), MCP `tools/list` + `verify_item` (L31 wrong place → FAIL), review queue, a never-seen photo checked live (Textract + Haiku, PASS, $0.003, 8.4 s), direct Lambda URL refused (403) | ✅ 3 Dec |
 | Manual QA | phone upload, camera capture, review flow, CSV export | ✅ locally (browser pane) |
 
 `OFFLINE=1 pytest -q tests` → **204 passed** (5 Dec: real-label-format, next-step / NCR / room, decision-log, real-record, real-photo scoring, and REST / MCP integration checks).
 
-## 8. Results (from `eval/report.md`)
+## 8. Results ([synthetic and public reader report](../eval/report.md), [real-photo decision report](../eval/real_photo_decisions_report.md))
 
 0 false PASS in dev (55) and held-out test (33) · FAIL precision 100% · planted problems caught 100% · good items auto-PASS 83–85% · review rate 24–35% · adversarial 9/9 · previously unaudited physical photo subset: 34/36 printed fields correct, two misses, four correct abstentions · 30 real-photo-to-sample-approval decision cases: 0 false PASS, 19 FAIL, 7 review, 4 PASS · other public-photo audits exposed unit and pole errors · $0.0039 and 5.6 s median per check.
 
@@ -122,7 +123,7 @@ See [data/README.md](../data/README.md). In short:
 | 6 | Deck, 8–10 slides (outline below) | team | ⏳ |
 | 7 | Devpost form: Track 02, Students, repo, video, deck | team | ⏳ |
 | 8 | **What was decided?** Site-walk recording → decision log (design in §13): synthetic recording `walk_01` (77 s, TTS), transcript parser, guard, resolver, links + conflict notes, confirmation, 3 MCP tools, REST, 10 tests | Claude | ✅ 5 Dec, built and tested with a stubbed reader |
-| 8b | Record the one live Claude response for `walk_01` so the demo and offline mode replay it (< $0.01) and check the real reading against `data/recordings/truth/walk_01.json` | owner's OK | ⏳ |
+| 8b | Record the live Claude response for `walk_01` so offline mode can replay it; check the reading against `data/recordings/truth/walk_01.json` | Claude | ✅ 5 Dec; 6/6 decisions |
 | 9 | **What should happen next?** `next_steps` + NCR draft; **room status** from a scanned tag | Claude | ✅ 5 Dec |
 | 10 | Flaw hunt on real label formats: HP read as kW, look-alike makes, rating out of frame, 240/415 V, thousands separators, injection false alarms, privacy fail-closed | Claude | ✅ 5 Dec |
 | 11 | UI: show next steps as the main action on a result, NCR draft view, "scan a room tag" view, decision log with the recording player (`/v1/recordings/walk_01/audio`, jump to each decision's `start_s`); tool count 10 → 15 | Codex (UI) | ◐ next steps, NCR and recording done; room tag view pending |

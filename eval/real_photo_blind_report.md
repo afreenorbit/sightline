@@ -4,18 +4,20 @@ Ten physical motor nameplate photos from the [public motor dataset](https://hugg
 
 **Result:** 34/36 printed fields correct; 2 missed; 0 wrong; 4/4 unclear or absent fields correctly withheld. These are field counts from ten selected photos, not a population accuracy estimate.
 
-| Photo | Correct printed | Missed | Wrong | Correct abstention | Unsupported |
+The source photos are embedded below from the [upstream image collection](https://huggingface.co/datasets/sergiudanstan/motor-nameplate); select a thumbnail for the original. The dataset card labels the collection MIT and says its images originated as web thumbnails. We link to the upstream files rather than commit copies.
+
+| Source photo | Correct printed | Missed | Wrong | Correct abstention | Unsupported |
 |---|---:|---:|---:|---:|---:|
-| 050.jpg | 4 | 0 | 0 | 0 | 0 |
-| 015.jpg | 4 | 0 | 0 | 0 | 0 |
-| 079.jpg | 2 | 0 | 0 | 2 | 0 |
-| 076.jpg | 4 | 0 | 0 | 0 | 0 |
-| 053.jpg | 3 | 1 | 0 | 0 | 0 |
-| 020.jpg | 4 | 0 | 0 | 0 | 0 |
-| 042.jpg | 4 | 0 | 0 | 0 | 0 |
-| 047.jpg | 3 | 1 | 0 | 0 | 0 |
-| 04.jpg | 4 | 0 | 0 | 0 | 0 |
-| 080.jpg | 2 | 0 | 0 | 2 | 0 |
+| <a href="https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/050.jpg"><img src="https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/050.jpg" alt="Source motor plate 050.jpg" width="180"></a><br>[050.jpg source](https://huggingface.co/datasets/sergiudanstan/motor-nameplate/blob/main/050.jpg) | 4 | 0 | 0 | 0 | 0 |
+| <a href="https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/015.jpg"><img src="https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/015.jpg" alt="Source motor plate 015.jpg" width="180"></a><br>[015.jpg source](https://huggingface.co/datasets/sergiudanstan/motor-nameplate/blob/main/015.jpg) | 4 | 0 | 0 | 0 | 0 |
+| <a href="https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/079.jpg"><img src="https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/079.jpg" alt="Source motor plate 079.jpg" width="180"></a><br>[079.jpg source](https://huggingface.co/datasets/sergiudanstan/motor-nameplate/blob/main/079.jpg) | 2 | 0 | 0 | 2 | 0 |
+| <a href="https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/076.jpg"><img src="https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/076.jpg" alt="Source motor plate 076.jpg" width="180"></a><br>[076.jpg source](https://huggingface.co/datasets/sergiudanstan/motor-nameplate/blob/main/076.jpg) | 4 | 0 | 0 | 0 | 0 |
+| <a href="https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/053.jpg"><img src="https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/053.jpg" alt="Source motor plate 053.jpg" width="180"></a><br>[053.jpg source](https://huggingface.co/datasets/sergiudanstan/motor-nameplate/blob/main/053.jpg) | 3 | 1 | 0 | 0 | 0 |
+| <a href="https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/020.jpg"><img src="https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/020.jpg" alt="Source motor plate 020.jpg" width="180"></a><br>[020.jpg source](https://huggingface.co/datasets/sergiudanstan/motor-nameplate/blob/main/020.jpg) | 4 | 0 | 0 | 0 | 0 |
+| <a href="https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/042.jpg"><img src="https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/042.jpg" alt="Source motor plate 042.jpg" width="180"></a><br>[042.jpg source](https://huggingface.co/datasets/sergiudanstan/motor-nameplate/blob/main/042.jpg) | 4 | 0 | 0 | 0 | 0 |
+| <a href="https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/047.jpg"><img src="https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/047.jpg" alt="Source motor plate 047.jpg" width="180"></a><br>[047.jpg source](https://huggingface.co/datasets/sergiudanstan/motor-nameplate/blob/main/047.jpg) | 3 | 1 | 0 | 0 | 0 |
+| <a href="https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/04.jpg"><img src="https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/04.jpg" alt="Source motor plate 04.jpg" width="180"></a><br>[04.jpg source](https://huggingface.co/datasets/sergiudanstan/motor-nameplate/blob/main/04.jpg) | 4 | 0 | 0 | 0 | 0 |
+| <a href="https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/080.jpg"><img src="https://huggingface.co/datasets/sergiudanstan/motor-nameplate/resolve/main/080.jpg" alt="Source motor plate 080.jpg" width="180"></a><br>[080.jpg source](https://huggingface.co/datasets/sergiudanstan/motor-nameplate/blob/main/080.jpg) | 2 | 0 | 0 | 2 | 0 |
 
 The misses are `053.jpg` (the plate says `3~motor`, but the reader left phase empty) and `047.jpg` (the visible Baldor Reliance make was withheld). On `079.jpg` and `080.jpg`, maker or phase information was unclear or unprinted, and the reader withheld it. Multiple voltage and speed values were accepted only when printed on the same plate; this evaluation does not check whether the reader kept a coherent frequency row across fields.
 

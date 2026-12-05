@@ -136,4 +136,14 @@ Lambda (container image) runs FastAPI + MCP + UI through Mangum. CloudFront sits
 
 ---
 
+## 5 December: real photos and sample approvals
+
+We collected ten previously unaudited physical motor-plate photos from the public motor-nameplate dataset, excluded teaching diagrams before examining the saved reads, and transcribed four fields by eye. The [photo audit](../eval/real_photo_blind_report.md) embeds the original source images: 34/36 visible fields read correctly, two missed, and four absent or unclear fields appropriately withheld.
+
+The team then created **sample** PO, approved-make, submittal and room records from those transcriptions. Each original photo went through cached Textract/Claude reading and the production verifier three times: matching record and room, wrong room, and wrong 110 V approval. The [decision report](../eval/real_photo_decisions_report.md) shows each image, observed fields, reference values, verdict and confidence. Across 30 decisions: 4 PASS, 19 FAIL, 7 NEEDS_REVIEW, with zero false PASS and zero false FAIL. The fixture supplies a PO tag, so this test isolates verification rather than autonomous PO search. The samples are not historical buyer orders or actual site scans.
+
+This work exposed an exact-name make-list gap: a new make absent from the alias file was rejected even when it exactly matched the approved list. We added an exact-match path while keeping fuzzy look-alikes and known document typos out of automatic approval. The held-out no-false-PASS replay and full 204-test offline suite passed. Earlier public equipment tests still show breaker unit/pole and motor power-unit errors; the README now links those alongside the positive results.
+
+---
+
 *Built with a lot of help from an AI coding assistant (Claude Code), which wrote most of the code, tests and docs under the team's direction and review.*

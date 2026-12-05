@@ -6,7 +6,7 @@ SiteParakh checks an equipment label against what a project approved, at the mom
 
 *Parakh* is Hindi for a test or an assay. The repository and Python package are still called `sightline`, the project's earlier working name.
 
-**[Try the live product](https://dzmiyttaowyci.cloudfront.net/#story)** · **[See the real photos and 30 decisions](eval/real_photo_decisions_report.md)** · [All evaluation results](eval/report.md) · [AWS deployment](deploy/aws/README.md)
+**[Try the live product](https://dzmiyttaowyci.cloudfront.net/#story)** · **[See the real photos and 30 decisions](eval/real_photo_decisions_report.md)** · [All evaluation results](eval/report.md) · [AWS console proof](#aws-deployment-proof)
 
 Built for the [Kaya AI Grand Challenge](https://kaya-ai-grand-challenge.devpost.com/), Track 02 Contextual Intelligence, Students division. The model reads the label; deterministic code decides; a person has the last word.
 
@@ -89,6 +89,18 @@ The six matching cases sent to review had missing or low-confidence evidence. Fo
 | NRC real-record decisions | Seven serial-level relief-valve plate-marking mismatches against required settings, from published records | **7/7 mismatches** reproduced; text records without original plate photos; [NRC, NEBB and DOE cases](eval/real_record_report.md) |
 
 The ten-photo hand audit is a subset of the earlier 60 public motor-photo reads; the rows above are **not additive sample sizes**. The external tests also exposed breaker and motor unit errors, a wrong pole count, and a HOS model disagreement. We keep those failures in the reports. The 88-photo synthetic evaluation recorded **$0.0039 mean cost per check**, **5.6 s median API time**, and p95 **13.0 s**; real public photos averaged **$0.0063** and median **7.9 s** because they more often needed the Sonnet fallback. [Evaluation methods and cost breakdown](eval/report.md) · [Data provenance](data/README.md).
+
+## AWS deployment proof
+
+These console captures were taken in the deployed account on 5 December 2026. Account identifiers and the function URL are obscured. The underlying AWS resource names retain `sightline`, the repository and Python package name; the product and API are SiteParakh. [Deployment architecture and reproduction steps](deploy/aws/README.md).
+
+| Lambda: the function configuration | CloudFront: the live HTTPS distribution |
+|---|---|
+| <a href="docs/img/aws_lambda.png"><img src="docs/img/aws_lambda.png" alt="Lambda general configuration with SiteParakh description, memory and timeout" width="520"></a> | <a href="docs/img/aws_cloudfront.png"><img src="docs/img/aws_cloudfront.png" alt="CloudFront settings showing the SiteParakh description and live domain" width="520"></a> |
+| **DynamoDB:** active on-demand table with point-in-time recovery | **CloudWatch:** Lambda invocations, duration, and errors over a selected three-hour window |
+| <a href="docs/img/aws_dynamodb.png"><img src="docs/img/aws_dynamodb.png" alt="DynamoDB table settings showing active status, on-demand capacity and point-in-time recovery" width="520"></a> | <a href="docs/img/aws_cloudwatch.png"><img src="docs/img/aws_cloudwatch.png" alt="Lambda Monitor tab showing CloudWatch invocation, duration and error graphs" width="520"></a> |
+
+The screenshots show deployed infrastructure and console settings, including 38 invocations and zero reported errors in the selected CloudWatch window. That window is a point-in-time operational check, not an accuracy measure. The [live product](https://dzmiyttaowyci.cloudfront.net/) and its [OpenAPI documentation](https://dzmiyttaowyci.cloudfront.net/docs) show the running app; the tests above measure its behavior. [Automated test and deployment workflow](https://github.com/afreenorbit/sightline/actions/workflows/deploy.yml).
 
 ## Try it and reproduce the evidence
 

@@ -322,6 +322,7 @@
       <button data-tab="review">Review queue <span class="count" id="qcount" hidden></span></button>
       <button data-tab="register">Asset register</button>
       <button data-tab="delivery">Delivery check</button>
+      <button data-tab="room">Room status</button>
       <button data-tab="walk">Site walk</button>
       <button data-tab="about">System</button>
     </div>
@@ -405,6 +406,18 @@
           <button class="btn go" id="dgo">Count delivery</button>
         </div>
         <div id="dres"><div class="card empty">Choose a PO and the checks to count.</div></div>
+      </div>
+    </div>
+
+    <div class="tab" id="tab-room">
+      <div class="layout">
+        <div class="card">
+          <h3>What belongs in this room?</h3>
+          <div class="hint" style="margin-top:0">Scan a location tag to see every item the purchase orders plan for that room, what has been verified there, what turned up somewhere else, and what does not belong here.</div>
+          <label for="rloc">Scanned location tag</label><select id="rloc"></select>
+          <button class="btn go" id="rgo">Show room status</button>
+        </div>
+        <div id="rres"><div class="card empty">Choose a location tag.</div></div>
       </div>
     </div>
 
@@ -537,7 +550,7 @@ async function selectTab(name) {
   if (!b) return;
   $$("#tabs button").forEach(x => x.classList.toggle("on", x === b));
   $$(".tab").forEach(t => t.classList.toggle("on", t.id === "tab-" + name));
-  await ({review: loadQueue, register: loadRegister, delivery: loadDelivery, walk: loadWalk, about: loadHealth})[name]?.();
+  await ({review: loadQueue, register: loadRegister, delivery: loadDelivery, room: loadRoom, walk: loadWalk, about: loadHealth})[name]?.();
 }
 $$("#tabs button").forEach(b => b.onclick = () => selectTab(b.dataset.tab));
 $("#story-run").onclick = async () => {
@@ -578,14 +591,15 @@ async function init() {
   $("#reviewer").value = localStorage.getItem("sl_reviewer") || "";
   $("#reviewer").oninput = e => localStorage.setItem("sl_reviewer", e.target.value);
   refreshCount();
-  // deep links: ?result=<id> opens a stored check, ?sample=<n>, ?tab=review|register|delivery|walk|about
+  // deep links: ?result=<id> opens a stored check, ?sample=<n>, ?tab=review|register|delivery|room|walk|about, ?room=<location id>
   const qs = new URLSearchParams(location.search);
   if (qs.get("shot")) document.body.classList.add("shot");
   if (qs.get("sample")) { $("#sample").value = qs.get("sample"); $("#sample").onchange(); }
   if (qs.get("result")) { try { const r = await api("/v1/results/" + encodeURIComponent(qs.get("result")));
     $("#location").value = r.location_check.scanned_location || ""; showPreview("/v1/images/" + r.image_id); renderResult(r, $("#result")); } catch (e) {} }
+  if (qs.get("room")) { await selectTab("room"); $("#rloc").value = qs.get("room"); await showRoom(); }
   if (qs.get("tab")) document.querySelector(`#tabs button[data-tab="${CSS.escape(qs.get("tab"))}"]`)?.click();
-  if (!qs.get("shot") && (qs.get("result") || qs.get("tab") || qs.get("sample"))) { $("html").style.scrollBehavior = "auto"; $("#app").scrollIntoView(); }
+  if (!qs.get("shot") && (qs.get("result") || qs.get("tab") || qs.get("sample") || qs.get("room"))) { $("html").style.scrollBehavior = "auto"; $("#app").scrollIntoView(); }
 }
 async function loadProject(pid) {
   PID = pid; PROJECT = await api("/v1/projects/" + encodeURIComponent(pid));
@@ -674,7 +688,7 @@ function renderResult(r, el) {
     <div class="chk"><div class="t">Identity</div><div class="s">${pill(m.status)}</div><div class="e">${esc(m.explanation)}</div></div>
     <div class="chk"><div class="t">Make</div><div class="s">${pill(mk.status, mk.status === "APPROVED_MAKE" ? "APPROVED" : mk.status === "UNAPPROVED_MAKE" ? "NOT APPROVED" : null)}</div><div class="e">${esc(mk.explanation)}<div class="ev">${evHtml(mk.evidence)}</div></div></div>
     <div class="chk"><div class="t">ISI / BIS licence</div><div class="s">${pill(c.lookup_status)}</div><div class="e">${esc(c.statement)}</div></div>
-    <div class="chk"><div class="t">Location</div><div class="s">${pill(lc.status)}</div><div class="e">${esc(lc.explanation)}</div></div>
+    <div class="chk"><div class="t">Location</div><div class="s">${pill(lc.status)}</div><div class="e">${esc(lc.explanation)}${[lc.scanned_location, lc.planned_location].filter(Boolean).length && lc.status !== "NOT_CHECKED" ? `<div class="ev">${[...new Set([lc.scanned_location, lc.planned_location].filter(Boolean))].map(x => `<a href="#" data-room="${esc(x)}">room status: ${esc(x)}</a>`).join(" · ")}</div>` : ""}</div></div>
   </div>
   <div class="card"><div class="layout" style="grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr)">
     <div><h3>Photo · faces blurred</h3>
@@ -700,6 +714,7 @@ function renderResult(r, el) {
     <details><summary>Action log (every step)</summary><div class="ev logbox">loading…</div></details>
     <details><summary>Raw JSON</summary><pre class="doc">${esc(JSON.stringify(r, null, 2))}</pre></details>
   </div>`;
+  el.querySelectorAll("a[data-room]").forEach(a => a.onclick = ev => { ev.preventDefault(); goRoom(a.dataset.room); });
   window.SightlineMotion?.result(el, r);
   setTimeout(() => el.querySelectorAll(".gauge .fg").forEach(g => g.style.strokeDashoffset = g.dataset.off), document.body.classList.contains("shot") ? 0 : 80);
   el.querySelectorAll("tr.f").forEach(tr => tr.onclick = () => { const i = tr.dataset.i, on = !tr.classList.contains("sel");
@@ -945,6 +960,46 @@ $("#dgo").onclick = async () => {
       ${d.unmatched_result_ids.length ? `<div class="hint">${d.unmatched_result_ids.length} photo(s) did not match a line on this PO.</div>` : ""}</div>`; }
   catch (e) { $("#dres").innerHTML = `<div class="card">${esc(e.message)}</div>`; }
 };
+
+// ---------------------------------------------------------------- room status (a scanned location tag)
+const ROOM_WORDS = {VERIFIED: "Verified", NEEDS_ATTENTION: "Needs attention", FOUND_ELSEWHERE: "Found elsewhere", NOT_SEEN_YET: "Not seen yet"};
+async function loadRoom() {
+  const cur = $("#rloc").value;
+  $("#rloc").innerHTML = PROJECT.locations.map(l => `<option value="${esc(l.location_id)}">${esc(l.location_id)} · ${esc(l.name)}</option>`).join("");
+  if (cur) $("#rloc").value = cur;
+  else if ($("#location").value) $("#rloc").value = $("#location").value;
+}
+const itemHtml = t => { const i = String(t).indexOf(" ("); return i < 0 ? esc(t) : `${esc(t.slice(0, i))}<div class="ev">${esc(t.slice(i + 2, -1).replaceAll("_", " "))}</div>`; };
+async function goRoom(loc) {
+  if (dlg.open) dlg.close();
+  await selectTab("room");
+  $("#rloc").value = loc;
+  $("#app").scrollIntoView({behavior: "smooth"});
+  await showRoom();
+}
+async function showRoom() {
+  const loc = $("#rloc").value;
+  if (!loc) return;
+  $("#rres").innerHTML = `<div class="card empty">Loading ${esc(loc)}…</div>`;
+  try {
+    const r = await api("/v1/rooms/" + encodeURIComponent(loc) + "?project_id=" + encodeURIComponent(PID));
+    const cnt = s => r.planned.filter(p => p.status === s).length;
+    const open = ids => ids.map((id, i) => `<a href="#" data-open="${esc(id)}">check ${i + 1}</a>`).join(" · ");
+    $("#rres").innerHTML = `<div class="card"><h3>${esc(r.location_name)} <span class="mono" style="font-size:14px">${esc(r.location_id)}</span></h3>
+      <p style="margin-top:0">${esc(r.summary)}${r.needs_human_review ? " " + pill("NEEDS_REVIEW", "a person should look") : ""}</p>
+      <div class="room-sum">${Object.keys(ROOM_WORDS).map(s => `<span>${pill(s, ROOM_WORDS[s])}<b>${cnt(s)}</b></span>`).join("")}</div>
+      ${r.drawing ? `<div class="hint">Location plan: ${evHtml([r.drawing])}</div>` : ""}
+      <div style="overflow-x:auto;margin-top:10px"><table class="room-t"><tr><th>PO / line</th><th>Item</th><th>Tag</th><th>Verified</th><th>Status</th><th>Why</th><th>Source</th></tr>
+      ${r.planned.map(p => `<tr><td class="mono" style="white-space:nowrap">${esc(p.po_id)}/${p.line}</td><td>${itemHtml(p.item)}</td><td class="val">${esc(p.asset_tag || "—")}</td><td class="mono">${p.verified} of ${p.qty}</td><td>${pill(p.status, ROOM_WORDS[p.status])}</td><td>${esc(p.note)}${p.result_ids.length ? "<br>" + open(p.result_ids) : ""}</td><td class="ev">${evHtml([p.source])}</td></tr>`).join("") || `<tr><td class="empty" colspan="7">Nothing is planned for this location.</td></tr>`}</table></div></div>
+      ${r.belongs_elsewhere.length ? `<div class="card"><h3>Found here, planned for another room</h3><div style="overflow-x:auto"><table><tr><th>Item</th><th>PO / line</th><th>Planned for</th><th></th></tr>
+        ${r.belongs_elsewhere.map(m => `<tr><td>${itemHtml(m.item)}</td><td class="mono" style="white-space:nowrap">${esc(m.po_id || "—")}/${esc(m.po_line ?? "—")}</td><td>${esc(m.planned_location || "—")}</td><td><a href="#" data-open="${esc(m.result_id)}">open check</a></td></tr>`).join("")}</table></div></div>` : ""}
+      ${r.unidentified_result_ids.length ? `<div class="card"><h3>Checked here, not matched to an order line</h3><p class="hint" style="margin-top:0">A person should identify these: ${open(r.unidentified_result_ids)}</p></div>` : ""}`;
+    $$("#rres [data-open]").forEach(a => a.onclick = ev => { ev.preventDefault(); openResult(a.dataset.open); });
+    $$("#rres [data-doc]").forEach(a => a.onclick = ev => { ev.preventDefault(); openDoc(a.dataset.doc); });
+  } catch (e) { $("#rres").innerHTML = `<div class="card">${esc(e.message)}</div>`; }
+}
+$("#rgo").onclick = showRoom;
+$("#rloc").onchange = showRoom;
 
 async function loadHealth() { const h = await api("/healthz");
   $("#health").innerHTML = Object.entries(h).map(([k, v]) => `<div>${esc(k)}</div><div class="mono">${esc(v)}</div>`).join(""); }

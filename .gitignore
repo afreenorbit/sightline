@@ -16,3 +16,7 @@ __pycache__/
 deploy/aws/state.json
 .claude/
 deploy/aws/deploy_log.txt
+
+# Team-only planning and submission drafts; keep local, never publish.
+docs/BUILD_PLAN*.md
+docs/BUILD_LOG.md

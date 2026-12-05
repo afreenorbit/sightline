@@ -6,7 +6,7 @@ Products under compulsory certification in India (for example MCBs to IS/IEC 608
 
 The public lookup is the BIS licence search on **manakonline.in** (and the BIS Care app). The web search sits behind a **CAPTCHA**. We did **not** bypass or automate it, because doing so would break the site's terms and the challenge's spirit. We found no official public API or bulk data download.
 
-## What Sightline does instead (`sightline/verify/bis.py`)
+## What SiteParakh does instead (`sightline/verify/bis.py`)
 
 1. **Format check.** Is it a well-formed CM/L number? Malformed numbers go to NEEDS_REVIEW (adversarial case A07).
 2. **Is ISI mandatory for this category?** The table is in `sightline/verify/isi_required.yaml`. A mandatory category with no readable licence goes to NEEDS_REVIEW.

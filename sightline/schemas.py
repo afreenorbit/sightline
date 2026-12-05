@@ -1,4 +1,4 @@
-"""Sightline contracts (frozen). Every API response and MCP tool output is one of these.
+"""SiteParakh contracts (frozen). Every API response and MCP tool output is one of these.
 
 JSON Schema for each model is exported to schemas/*.schema.json by `python -m sightline.schemas`.
 """

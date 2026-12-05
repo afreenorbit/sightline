@@ -41,7 +41,7 @@
   // stroke "drawing" without plugins
   const drawFrom = path => { const L = path.getTotalLength(); return {strokeDasharray: L, strokeDashoffset: L}; };
 
-  // ------------------------------------------------------------ hero scenarios (real Sightline output for each synthetic label)
+  // ------------------------------------------------------------ hero scenarios (real SiteParakh output for each synthetic label)
   const SC = [
     {brand: "Carrier", kind: "Water cooled chiller", color: "#1F4E9A",
      fields: [["Model", "30XW-352"], ["Sr. no", "CAR-30XW-2609-0413", 0, "wide"], ["Voltage", "415 V"], ["Frequency", "50 Hz"], ["Phase", "3 PH"], ["Capacity", "100 TR"], ["Refrigerant", "R-134a"]],

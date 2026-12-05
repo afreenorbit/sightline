@@ -1,4 +1,4 @@
-"""Sightline MCP server: the same functions as the REST API, as MCP tools Amber can call.
+"""SiteParakh MCP server: the same functions as the REST API, as MCP tools Amber can call.
 
   python -m sightline.mcp_server                 # stdio (Claude Desktop, any MCP client)
   python -m sightline.mcp_server --http 8765     # streamable HTTP at http://127.0.0.1:8765/mcp
@@ -49,7 +49,7 @@ def transport_security() -> TransportSecuritySettings:
                                      allowed_origins=["http://localhost:*", "http://127.0.0.1:*"])
 
 INSTRUCTIONS = (
-    "Sightline checks equipment on a construction / data-centre site against the project's records. "
+    "SiteParakh checks equipment on a construction / data-centre site against the project's records. "
     "Give it a photo of an equipment label (nameplate, MCB face, rating plate, cable drum tag) and the project id; "
     "optionally the scanned location tag and PO line. It answers: is this the approved item (field by field against "
     "the approved submittal and PO line), is the make on the approved-makes list, is the ISI/BIS licence listed, and is it "
@@ -62,7 +62,7 @@ INSTRUCTIONS = (
     "recording into decisions tied to the moment they were said; a person confirms each one."
 )
 
-mcp = MCPServer(name="sightline", title="Sightline - install-time equipment check", instructions=INSTRUCTIONS, version="1.0.0")
+mcp = MCPServer(name="sightline", title="SiteParakh - install-time equipment check", instructions=INSTRUCTIONS, version="1.0.0")
 
 
 def _dump(obj: Any) -> Any:

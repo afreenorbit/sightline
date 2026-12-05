@@ -1,4 +1,4 @@
-"""Deploy Sightline to AWS (idempotent: re-run to update).
+"""Deploy SiteParakh to AWS (idempotent: re-run to update).
 
   python deploy/aws/deploy.py            # build + push image, create/update everything, print the URL
   python deploy/aws/deploy.py --no-build # infra only
@@ -83,7 +83,7 @@ def main() -> None:
     # ---------------------------------------------------------------- secret
     ssm = sess.client("ssm")
     ssm.put_parameter(Name=PARAM, Value=read_key(), Type="SecureString", Overwrite=True,
-                      Description="Claude API key for Sightline (read by Lambda at cold start)")
+                      Description="Claude API key for SiteParakh (read by Lambda at cold start)")
     log("SSM parameter", PARAM, "(SecureString) set")
 
     # ---------------------------------------------------------------- buckets
@@ -154,7 +154,7 @@ def main() -> None:
         role_arn = iam.get_role(RoleName=role_name)["Role"]["Arn"]
     except iam.exceptions.NoSuchEntityException:
         role_arn = iam.create_role(RoleName=role_name, AssumeRolePolicyDocument=json.dumps(trust),
-                                   Description="Sightline Lambda execution role (least privilege)")["Role"]["Arn"]
+                                   Description="SiteParakh Lambda execution role (least privilege)")["Role"]["Arn"]
         log("created role", role_name)
         time.sleep(10)
     policy = {"Version": "2012-10-17", "Statement": [
@@ -188,7 +188,7 @@ def main() -> None:
             try:
                 lam.create_function(FunctionName=NAME, PackageType="Image", Code={"ImageUri": image}, Role=role_arn, Timeout=90,
                                     MemorySize=2048, Architectures=["x86_64"], Environment=env,
-                                    Description="Sightline: install-time equipment check (REST + MCP + UI)")
+                                    Description="SiteParakh: install-time equipment check (REST + MCP + UI)")
                 break
             except ClientError as e:  # role propagation
                 if "role" in str(e).lower() and i < 5:
@@ -223,10 +223,10 @@ def main() -> None:
     if not oac_id:
         oac_id = cf.create_origin_access_control(OriginAccessControlConfig={
             "Name": f"{NAME}-web-oac-{acct}", "SigningProtocol": "sigv4", "SigningBehavior": "always",
-            "OriginAccessControlOriginType": "s3", "Description": "Sightline web assets"})["OriginAccessControl"]["Id"]
+            "OriginAccessControlOriginType": "s3", "Description": "SiteParakh web assets"})["OriginAccessControl"]["Id"]
     dist_cfg = {
         "CallerReference": state.get("cf_ref") or f"{NAME}-{int(time.time())}",
-        "Comment": "Sightline", "Enabled": True, "HttpVersion": "http2and3", "PriceClass": "PriceClass_200",
+        "Comment": "SiteParakh", "Enabled": True, "HttpVersion": "http2and3", "PriceClass": "PriceClass_200",
         "Origins": {"Quantity": 2, "Items": [
             {"Id": "api", "DomainName": fn_host, "OriginPath": "",
              "CustomHeaders": {"Quantity": 1, "Items": [{"HeaderName": "x-origin-verify", "HeaderValue": origin_secret}]},
@@ -272,7 +272,7 @@ def main() -> None:
     state.update({"region": region, "tag": tag, "origin_secret": origin_secret, "oac_id": oac_id, "dist_id": dist_id,
                   "cf_ref": dist_cfg["CallerReference"], "url": f"https://{domain}", "data_bucket": data_bucket, "web_bucket": web_bucket})
     state_p.write_text(json.dumps(state, indent=1))
-    print(f"\nSightline: https://{domain}\nMCP:       https://{domain}/mcp\nAPI docs:  https://{domain}/docs")
+    print(f"\nSiteParakh: https://{domain}\nMCP:       https://{domain}/mcp\nAPI docs:  https://{domain}/docs")
 
 
 if __name__ == "__main__":

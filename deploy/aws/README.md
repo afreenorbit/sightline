@@ -1,4 +1,4 @@
-# Deploying Sightline to AWS
+# Deploying SiteParakh to AWS
 
 One idempotent script builds the container, creates or updates every resource, and prints the URL. Re-run it to ship a new version.
 

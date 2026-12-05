@@ -147,7 +147,7 @@ def public_section(pub: dict, audit: dict | None) -> list[str]:
            "(real photos are harder than our synthetic ones).\n",
            "**Against the dataset's own labels** — these labels were produced by OCR + a 1.5B model, not by people, so "
            "disagreement here mostly measures label noise:\n",
-           "| Field | Agree | Disagree | Sightline abstained |", "|---|---|---|---|"]
+           "| Field | Agree | Disagree | SiteParakh abstained |", "|---|---|---|---|"]
     for k in ["manufacturer", "voltage", "rpm", "phase"]:
         out.append(f"| {k} | {c[(k, 'agree')]} | {c[(k, 'disagree')]} | {c[(k, 'abstain')]} |")
     out.append("")
@@ -159,13 +159,13 @@ def public_section(pub: dict, audit: dict | None) -> list[str]:
         out += [f"**Hand audit** — we looked at {len(audit['images'])} of the photos with the most disagreement and wrote down "
                 f"what is actually printed ({n} field slots; `eval/public_audit.json`):\n",
                 "| Outcome | Count |", "|---|---|",
-                f"| Value printed, Sightline read it correctly | **{j['correct']}/{present}** |",
-                f"| Value printed, Sightline abstained (safe miss) | {j['missed_abstain']}/{present} |",
-                f"| Value printed, Sightline reported a wrong value | **{j.get('wrong', 0)}** |",
-                f"| Value not printed, Sightline correctly left it empty | {j['correct_abstain']}/{absent} |",
-                f"| Value not printed, Sightline invented one | **{j.get('invented', 0)}** |", "",
+                f"| Value printed, SiteParakh read it correctly | **{j['correct']}/{present}** |",
+                f"| Value printed, SiteParakh abstained (safe miss) | {j['missed_abstain']}/{present} |",
+                f"| Value printed, SiteParakh reported a wrong value | **{j.get('wrong', 0)}** |",
+                f"| Value not printed, SiteParakh correctly left it empty | {j['correct_abstain']}/{absent} |",
+                f"| Value not printed, SiteParakh invented one | **{j.get('invented', 0)}** |", "",
                 "In the same 12 photos the dataset labels were wrong on most fields — for example `07.jpg` is a blank NEMA "
-                "template diagram whose labels claim 230/460 V and 1765 RPM. Sightline returned no values for it.\n"]
+                "template diagram whose labels claim 230/460 V and 1765 RPM. SiteParakh returned no values for it.\n"]
     return out
 
 

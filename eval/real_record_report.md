@@ -1,6 +1,6 @@
 # Real documentary decision cases, 5 December 2026
 
-This benchmark uses **actual reported equipment records**, hand-transcribed from primary public sources. It tests a narrow, deterministic comparison of what a record says was **required** against what it says a plate **printed**. It does **not** send a photograph through Sightline, run its REST/MCP verifier, or measure installed-item PASS/FAIL accuracy. The input, evaluation code, and saved output are [`real_record_cases.json`](real_record_cases.json), [`run_real_record_eval.py`](run_real_record_eval.py), and [`results/real_record_decisions.json`](results/real_record_decisions.json). Run `python -m eval.run_real_record_eval` offline at no API cost.
+This benchmark uses **actual reported equipment records**, hand-transcribed from primary public sources. It tests a narrow, deterministic comparison of what a record says was **required** against what it says a plate **printed**. It does **not** send a photograph through SiteParakh, run its REST/MCP verifier, or measure installed-item PASS/FAIL accuracy. The input, evaluation code, and saved output are [`real_record_cases.json`](real_record_cases.json), [`run_real_record_eval.py`](run_real_record_eval.py), and [`results/real_record_decisions.json`](results/real_record_decisions.json). Run `python -m eval.run_real_record_eval` offline at no API cost.
 
 ## Seven NRC valve records: real plate-marking mismatches
 
@@ -13,7 +13,7 @@ The [US Nuclear Regulatory Commission's initial Part 21 report, event 36931](htt
 
 The deterministic replay reports **7/7 original nameplate mismatches and 7/7 original code-plate mismatches**. This is the result of comparing already published numbers, not a measured photo-reading success rate. The [NRC follow-up](https://www.nrc.gov/regulations-legislation/reports-associated-with-events/part-21-reports/2000/2000151) states that the **physical set pressures were correct** against the approved general arrangement drawing. Dresser made replacement plates, checked them against that drawing, and installed them with an Authorized Nuclear Inspector witnessing. It does **not** publish seven replacement plate readings. The benchmark therefore records a **reported group correction** and leaves each replacement-plate comparison at `NEEDS_REVIEW`; it does not count seven new PASS cases. No installation-location check is possible: this was caught at receiving inspection.
 
-This case is about a dangerous *marking error*, not proof of seven physically mis-set valves. Sightline currently has no pressure-relief-valve category or set-pressure field, so its product verifier did not generate these decisions. Adding those fields would require a separate supported workflow, guard coverage, and tests before any product claim.
+This case is about a dangerous *marking error*, not proof of seven physically mis-set valves. SiteParakh currently has no pressure-relief-valve category or set-pressure field, so its product verifier did not generate these decisions. Adding those fields would require a separate supported workflow, guard coverage, and tests before any product claim.
 
 ## Signed commissioning exception: evidence remains incomplete
 

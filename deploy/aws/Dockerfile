@@ -1,4 +1,4 @@
-# Sightline API + MCP + web UI as one AWS Lambda container image.
+# SiteParakh API + MCP + web UI as one AWS Lambda container image.
 FROM public.ecr.aws/lambda/python:3.12
 
 COPY requirements.txt ${LAMBDA_TASK_ROOT}/

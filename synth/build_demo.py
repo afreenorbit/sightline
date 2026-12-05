@@ -257,7 +257,7 @@ def main() -> None:
               f"- Category: {s['category']}", f"- Make: {s['fields'].get('make')}", f"- Model: {s['fields'].get('model', '(n/a)')}",
               "", "## Page 2 - approved ratings", ""]
         md += [f"- {k}: {v}" for k, v in s["fields"].items() if k not in {"make", "model"}]
-        md += ["", "_Synthetic submittal for the Sightline demo._"]
+        md += ["", "_Synthetic submittal for the SiteParakh demo._"]
         (DOCS / "submittals" / f"{s['submittal_id']}.md").write_text("\n".join(md), encoding="utf-8")
     for l in po_lines:
         if l.get("delivered_serials"):

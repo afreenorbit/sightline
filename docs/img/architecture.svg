@@ -21,7 +21,7 @@
     </style>
   </defs>
   <rect width="1400" height="860" fill="url(#bg)"/>
-  <text x="40" y="52" fill="#e8eef8" font-size="28" font-weight="700" font-family="Space Grotesk, Inter, sans-serif">Sightline on AWS</text>
+  <text x="40" y="52" fill="#e8eef8" font-size="28" font-weight="700" font-family="Space Grotesk, Inter, sans-serif">SiteParakh on AWS</text>
   <text x="40" y="78" class="s" font-size="14">One serverless stack in ap-south-1 (Mumbai). The model reads; deterministic code decides; a person has the last word.</text>
 
   <!-- clients -->

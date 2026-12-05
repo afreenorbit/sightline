@@ -4,7 +4,7 @@
 
 SiteParakh checks an equipment label against what a project approved, at the moment of installation. One photo becomes a clear **PASS**, **FAIL**, or **NEEDS REVIEW**, with evidence for the decision.
 
-*Parakh* is Hindi for a test or an assay. The repository and Python package are still called `sightline`, the project's earlier name.
+*Parakh* is Hindi for a test or an assay. The repository and Python package are still called `sightline`, the project's earlier working name.
 
 **[Try the live product](https://dzmiyttaowyci.cloudfront.net/#story)** · **[See the real photos and 30 decisions](eval/real_photo_decisions_report.md)** · [All evaluation results](eval/report.md) · [AWS deployment](deploy/aws/README.md)
 
@@ -24,14 +24,14 @@ Equipment is approved in purchase orders, submittals, make lists, and location p
 
 After a check, SiteParakh also says what should happen next and who does it, drafts a non-conformance report for a FAIL, shows what a room is still missing, and turns a recorded site walk into a decision log in which every decision links to the moment it was said and the order line it is about. A person confirms each one.
 
-The same checks are available in the mobile web app, REST API, and an MCP server with **15 tools**. Another agent can call a tool and receive structured JSON with evidence, confidence and a next action. [Architecture and implementation](docs/BUILD_PLAN.md).
+The same checks are available in the mobile web app, REST API, and an MCP server with **15 tools**. Another agent can call a tool and receive structured JSON with evidence, confidence and a next action. [Architecture and implementation](docs/ARCHITECTURE.md).
 
 ## What makes this useful on site
 
 - **The check is tied to an action.** A wrong-floor item is held and moved to the planned room. A FAIL gets an NCR draft and a review-queue entry. A good item becomes an asset-register row.
 - **A supervisor can trace the decision.** The photo region, PO row, approved submittal, make-list row and scanned location appear with the result. A site-walk decision links back to the recording moment and the item discussed.
 - **Uncertainty stays visible.** Low confidence, unreadable markings, ambiguous items and missing records go to review. The reader cannot copy an expected PO value into a photo observation; [the OCR guard](sightline/perception/guard.py) requires agreement with text on the image.
-- **It is callable as a specialist.** The REST API and MCP tools use the same service as the web UI. Outputs are structured for an orchestrator such as Amber. [API and MCP details](docs/BUILD_PLAN.md#5-interfaces).
+- **It is callable as a specialist.** The REST API and MCP tools use the same service as the web UI. Outputs are structured for an orchestrator such as Amber. [API and MCP details](docs/ARCHITECTURE.md#5-interfaces).
 
 **Intended impact:** catch a substitution or wrong destination while equipment is still accessible, and give the site engineer a cited hold, move or review instruction. We have measured decision accuracy, cost and latency in the tests below; we have **not** measured time or rework savings on a live construction project.
 
@@ -113,4 +113,4 @@ OFFLINE=1 PRIVACY_PROVIDER=opencv python -m eval.run_real_photo_decisions
 
 The image-fetch command downloads ten upstream photos into ignored `data/external/`; the other two commands use recorded Textract and Claude responses from `cache/` and make no paid model calls. On Windows PowerShell, set `$env:OFFLINE='1'; $env:PRIVACY_PROVIDER='opencv'` before the Python commands. The results are written to [the decision JSON](eval/results/real_photo_decisions.json) and [photo audit JSON](eval/results/real_photo_blind.json).
 
-The pipeline uses Amazon Rekognition for live face detection, Textract for OCR, Claude Haiku 5.5 for field reading, Sonnet 5.5 on weak reads, and Python/YAML rules for verdicts. [API, MCP, AWS and setup details](deploy/aws/README.md) · [Architecture](docs/BUILD_PLAN.md) · [Build history](docs/BUILD_LOG.md).
+The pipeline uses Amazon Rekognition for live face detection, Textract for OCR, Claude Haiku 5.5 for field reading, Sonnet 5.5 on weak reads, and Python/YAML rules for verdicts. [API, MCP, AWS and setup details](deploy/aws/README.md) · [Architecture](docs/ARCHITECTURE.md).

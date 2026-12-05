@@ -2,7 +2,7 @@
 
 NRC labels assess printed set-pressure correctness at receiving inspection.
 The report says the physical set pressures were correct and the plates wrong.
-This module does not add pressure-relief valves to Sightline's product schema.
+This module does not add pressure-relief valves to SiteParakh's product schema.
 """
 from __future__ import annotations
 
@@ -16,7 +16,7 @@ RESULTS = ROOT / "eval" / "results" / "real_record_decisions.json"
 
 def decide_document_comparison(*, expected: int | None, observed: int | None,
                                same_item: bool, authoritative_basis: bool) -> str:
-    """A narrow, source-aware comparison, independent of Sightline's image path."""
+    """A narrow, source-aware comparison, independent of SiteParakh's image path."""
     if not same_item or not authoritative_basis or expected is None or observed is None:
         return "NEEDS_REVIEW"
     return "MATCH" if observed == expected else "MISMATCH"
@@ -46,7 +46,7 @@ def evaluate(cases: dict) -> dict:
         })
     return {
         "dataset": cases["dataset"],
-        "method": "Deterministic comparison of human-transcribed source table, not Sightline product execution",
+        "method": "Deterministic comparison of human-transcribed source table, not SiteParakh product execution",
         "nrc_rows": rows,
         "nrc_initial_mismatches": sum(r["nameplate_comparison"] == "MISMATCH" for r in rows),
         "nrc_reported_group_resolution": nrc["reported_resolution"],

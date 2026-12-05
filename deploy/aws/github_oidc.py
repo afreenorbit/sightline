@@ -7,7 +7,7 @@ Creates (idempotent):
   IAM role           sightline-github-deploy
       trust:  only pushes to refs/heads/main of afreenorbit/sightline (pinned by its immutable IDs)
       allow:  push images to the sightline ECR repo, update the sightline Lambda,
-              write web assets to the web bucket, invalidate the Sightline CloudFront distribution
+              write web assets to the web bucket, invalidate the SiteParakh CloudFront distribution
 No long-lived AWS keys are created or stored in GitHub.
 """
 from __future__ import annotations

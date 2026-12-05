@@ -1,6 +1,6 @@
 {
   "dataset": "public_real_record_decisions_v1",
-  "method": "Deterministic comparison of human-transcribed source table, not Sightline product execution",
+  "method": "Deterministic comparison of human-transcribed source table, not SiteParakh product execution",
   "nrc_rows": [
     {
       "serial": "B119588-2-1",

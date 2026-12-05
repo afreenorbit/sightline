@@ -1,4 +1,4 @@
-"""Download the public data Sightline uses (not committed to git).
+"""Download the public data SiteParakh uses (not committed to git).
 
   python scripts/fetch_public_data.py
 

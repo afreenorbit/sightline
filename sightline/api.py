@@ -63,7 +63,7 @@ class McpEndpoint:
         await (await self._app())(scope, receive, send)
 
 
-app = FastAPI(title="Sightline API", version="1.0.0",
+app = FastAPI(title="SiteParakh API", version="1.0.0",
               description="Install-time equipment check: photo of a label -> is it the approved item, approved make, "
                           "listed ISI licence, right place? Every answer cites its evidence.")
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])

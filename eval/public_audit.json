@@ -1,5 +1,5 @@
 {
- "note": "Hand audit by the Sightline team: we looked at each photo and wrote what is actually printed. 'absent' = not printed on the plate (a correct reader must abstain). Multi-rating plates: any value printed in the rating table counts as correct. Dataset labels were machine-generated (OCR + Qwen2.5-1.5B) and are often wrong (e.g. image 07.jpg is a blank NEMA template diagram, yet its labels say 230/460 V, 1765 RPM).",
+ "note": "Hand audit by the SiteParakh team: we looked at each photo and wrote what is actually printed. 'absent' = not printed on the plate (a correct reader must abstain). Multi-rating plates: any value printed in the rating table counts as correct. Dataset labels were machine-generated (OCR + Qwen2.5-1.5B) and are often wrong (e.g. image 07.jpg is a blank NEMA template diagram, yet its labels say 230/460 V, 1765 RPM).",
  "fields": ["manufacturer", "voltage", "rpm", "phase"],
  "images": {
   "011.jpg": {"manufacturer": "GRUNDFOS", "voltage": "380-415D/660-690Y", "rpm": "2900-2920", "phase": "absent", "comment": "phase not printed (only delta/star diagram)"},

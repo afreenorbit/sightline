@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Guide for coding agents (and people) working in this repo. Read this first; [README.md](README.md) is the public-facing description, [docs/BUILD_PLAN.md](docs/BUILD_PLAN.md) the plan and status, [docs/BUILD_LOG.md](docs/BUILD_LOG.md) the history.
+Guide for coding agents (and people) working in this repo. Read this first; [README.md](README.md) is the public-facing description and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) the technical guide. Local team plans and history are in ignored `docs/BUILD_PLAN.md` and `docs/BUILD_LOG.md`.
 
 ## What this is
 
@@ -57,22 +57,6 @@ python deploy/aws/deploy.py                       # idempotent AWS deploy (needs
 - **Pushing to `main` deploys to the live site** (`.github/workflows/deploy.yml`) once the offline tests pass. Only push working code to `main`; use a branch for experiments.
 - **Outward-facing actions** (AWS changes, pushing, posting anywhere) need the owner's go-ahead.
 
-## Status (5 Dec 2026)
+## Current progress
 
-| Area | State |
-|---|---|
-| Perception, verify engine, service, REST, MCP (15 tools) | ✅ done |
-| Track 02: next steps, NCR draft, room status, decision log from a site-walk recording (live Haiku run: 6 of 6 decisions) | ✅ done |
-| Synthetic data (88 photos), adversarial (9), public real photos (60) | ✅ done |
-| Evaluation: 0 false PASS dev+test, 9/9 adversarial; 10 real plate photos hand-transcribed and 30 real-photo-to-sample-approval decisions, with 0 false PASS | ✅ done ([README](README.md#all-tests-at-a-glance), [decision report](eval/real_photo_decisions_report.md)) |
-| 204 offline tests, JSON Schemas | ✅ done |
-| Web UI (dark cinematic redesign, hero video, `ui-refresh.css` polish) | ✅ done; UI work continues in parallel |
-| Lambda container image (tested in the runtime emulator) | ✅ done |
-| README, architecture diagram, build plan, build log, data notes, deploy guide | ✅ done |
-| GitHub repo (`afreenorbit/sightline`) | ✅ pushed |
-| AWS deploy (ap-south-1): **https://dzmiyttaowyci.cloudfront.net** (MCP at `/mcp`, API docs at `/docs`) | ✅ live, smoke-tested 3 Dec |
-| Auto-deploy on push to `main` (GitHub Actions + OIDC): tests, then build, Lambda update, CloudFront invalidation, ~5 min | ✅ active |
-| AWS console screenshots in README | ⏳ needs someone signed in to the AWS console |
-| Deploy identity: move off the root account; budget + spend alerts | ⏳ owner |
-| Team names + affiliations | ⏳ owner |
-| Demo video (≤ 5 min), deck (8–10 slides), Devpost form | ⏳ owner (script and outline in BUILD_PLAN §10–11) |
+See the [README test summary](README.md#all-tests-at-a-glance) and [evaluation reports](eval/report.md). Team tasks, submission plans, video script and deck outline stay in the ignored local `docs/BUILD_PLAN.md`.

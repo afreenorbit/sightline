@@ -16,6 +16,10 @@ on:
       - "data/truth/**"
       - "cache/**"
       - "requirements.txt"
+      - "requirements-dev.txt"
+      - "tests/**"
+      - "examples/**"
+      - "eval/**"
       - "deploy/aws/Dockerfile"
       - ".github/workflows/deploy.yml"
   workflow_dispatch:

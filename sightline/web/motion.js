@@ -301,7 +301,7 @@
   // ------------------------------------------------------------ console: mark up a real result like a reviewer would
   const RED = ["MISMATCH", "FAIL", "UNAPPROVED_MAKE", "WRONG_PLACE", "LISTED_INACTIVE", "UNMATCHED", "INVALID_FORMAT"];
   const AMB = ["UNSURE", "NEEDS_REVIEW", "NOT_ON_LABEL", "AMBIGUOUS", "NOT_FOUND", "NOT_READ", "RESHOOT"];
-  const NOTE = {PASS: "fine to fit", FAIL: "hold it", NEEDS_REVIEW: "over to a person"};
+  const NOTE = {PASS: "fine to fit", FAIL: "hold it", NEEDS_REVIEW: "a person checks"};
   let lastRes = null;
   function cloudChecks(el) {
     $$(".rcloud", el).forEach(n => n.parentNode.removeChild(n));

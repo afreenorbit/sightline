@@ -805,3 +805,4 @@ body.shot #story{display:none}
   .top nav a[aria-current="true"]:not(.cta){box-shadow:inset 3px 0 0 var(--blue);border-radius:0}
 }
 @media(max-width:800px){.fblock{grid-template-columns:1fr}}
+.v-NEEDS_REVIEW .vnote{margin-left:12px}

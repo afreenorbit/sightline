@@ -23,9 +23,13 @@ data/
 | Wikimedia Commons, *Motor Nameplate* by tony_duell | https://commons.wikimedia.org/wiki/File:Motor_Nameplate.jpg | CC BY 2.0 | Hand-audited real motor reader check |
 | Wikimedia Commons, *Circuit breaker 10amps* by Nogo | https://commons.wikimedia.org/wiki/File:Circuit_breaker_10amps.jpg | Public domain | Hand-audited real MCB reader check |
 | Wikimedia Commons, *Generator Nameplate PF Percent* by Wtshymanski | https://commons.wikimedia.org/wiki/File:Generator_Nameplate_PF_Percent.JPG | CC BY-SA 3.0 | Hand-audited real generator reader check |
+| Hugging Face `kahua-ml/pompax-classification` (Mevaco) | https://huggingface.co/datasets/kahua-ml/pompax-classification | CC BY 4.0 | 60 images from its held-out test split for nameplate versus other field-emission checks; no attribute truth |
+| Zenodo STRAHLEN dataset | https://zenodo.org/records/21862671 | Tables CC BY 4.0; photo rights vary by source | Reviewed attributes for one retrieved CC BY 3.0 motor plate image; see [external-source report](../eval/external_sources_report.md) |
 | Wikimedia Commons, *Mona Lisa* | https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg | Public domain | The painted face in adversarial cases A08/A09, so no real person is ever pictured |
 
 `python scripts/fetch_public_data.py` downloads the IIT Kanpur and Hugging Face sources into `data/external/`. `python scripts/fetch_public_data.py commons_equipment` downloads the three Commons photos used in the [separate hand audit](../eval/commons_report.md). Save the painting yourself as `data/external/wikimedia/mona_lisa.jpg` if you want to rebuild the adversarial set; the built images are already in `data/images/adversarial/`.
+
+`python scripts/fetch_public_data.py pompax strahlen` downloads the Pompax test split and STRAHLEN tables/metadata archive. STRAHLEN's photos are not in its archive; [`eval/run_strahlen_eval.py`](../eval/run_strahlen_eval.py) fetches and hash-checks the one explicitly CC-licensed source image used here. The downloaded datasets and images remain ignored under `data/external/`.
 
 **About the nameplate dataset's labels:** they were generated automatically (OCR + Qwen2.5-1.5B), not by people. Many are wrong. For example, `07.jpg` is a blank NEMA template whose labels claim 230/460 V and 1765 RPM. That is why the eval also reports a hand audit of 12 photos (`eval/public_audit.json`), in which we wrote down what is actually printed.
 

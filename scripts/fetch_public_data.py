@@ -37,6 +37,14 @@ SOURCES = {
         "https://upload.wikimedia.org/wikipedia/commons/e/eb/Circuit_breaker_10amps.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/2/24/Generator_Nameplate_PF_Percent.JPG",
     ],
+    # Test split: nameplate-presence labels only, no attribute ground truth.
+    "pompax": [
+        "https://huggingface.co/datasets/kahua-ml/pompax-classification/resolve/main/data/test-00000-of-00001.parquet",
+    ],
+    # Reviewed attribute tables; archive references photos rather than including them.
+    "strahlen": [
+        "https://zenodo.org/api/records/21862671/files/STRAHLEN_Dataset.zip/content",
+    ],
 }
 
 
@@ -58,7 +66,8 @@ def main() -> int:
             continue
         print(name)
         for u in urls:
-            fetch(u, EXT / name / u.rsplit("/", 1)[-1])
+            filename = "STRAHLEN_Dataset.zip" if name == "strahlen" else u.rsplit("/", 1)[-1]
+            fetch(u, EXT / name / filename)
     return 0
 
 

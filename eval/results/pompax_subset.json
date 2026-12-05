@@ -1,0 +1,1391 @@
+{
+  "kind": "pompax_subset",
+  "source": "kahua-ml/pompax-classification test split",
+  "selection": "all 30 label=1 and 30 evenly spaced label=2; label=0 excluded",
+  "rows": [
+    {
+      "image_id": 0,
+      "label": 1,
+      "sha256": "a16d04b7287295f824399fcba84bd214fdcbd669f4a9032a65569646285a500f",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [],
+      "cost_usd": 0.008872,
+      "latency_ms": 10123
+    },
+    {
+      "image_id": 1,
+      "label": 1,
+      "sha256": "1259734085feff422b325fd88bc260c5d1cd8133fc66326210a39a54ea7e4ccc",
+      "status_code": 200,
+      "equipment_type": "other",
+      "fields": [],
+      "cost_usd": 0.008763,
+      "latency_ms": 4440
+    },
+    {
+      "image_id": 2,
+      "label": 1,
+      "sha256": "1eed50bfba17b8fffda50cd533cf3e35171405b430abf0f1b107161656999911",
+      "status_code": 200,
+      "equipment_type": "other",
+      "fields": [],
+      "cost_usd": 0.008845,
+      "latency_ms": 4811
+    },
+    {
+      "image_id": 3,
+      "label": 1,
+      "sha256": "662e3a307d98f130614e8eab063c75539b296c89e4fbe7d664d63baba2042fd7",
+      "status_code": 200,
+      "equipment_type": "other",
+      "fields": [],
+      "cost_usd": 0.008865,
+      "latency_ms": 4638
+    },
+    {
+      "image_id": 4,
+      "label": 1,
+      "sha256": "a73e7aacf0d0d5e3056886d8c7ff94543fd4986c83be4036aadd3800027f0672",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "GRUNDFOS"
+        }
+      ],
+      "cost_usd": 0.004392,
+      "latency_ms": 3808
+    },
+    {
+      "image_id": 5,
+      "label": 1,
+      "sha256": "2aa95b84f492d26850acc2826e31b2711e039acd0f84504574aecd57cab53da4",
+      "status_code": 200,
+      "equipment_type": "other",
+      "fields": [
+        {
+          "name": "make",
+          "value": "WIKA"
+        }
+      ],
+      "cost_usd": 0.009311,
+      "latency_ms": 4193
+    },
+    {
+      "image_id": 6,
+      "label": 1,
+      "sha256": "174fe92970506eec090a2e6dd9db040c25a921ac97338deab482b596039f84fd",
+      "status_code": 200,
+      "equipment_type": "other",
+      "fields": [],
+      "cost_usd": 0.008868,
+      "latency_ms": 4507
+    },
+    {
+      "image_id": 7,
+      "label": 1,
+      "sha256": "570231328ac259e8b66b529b87537b6c002af4108f92389c3b5c1142473361da",
+      "status_code": 200,
+      "equipment_type": "panel",
+      "fields": [
+        {
+          "name": "make",
+          "value": null
+        }
+      ],
+      "cost_usd": 0.004387,
+      "latency_ms": 3914
+    },
+    {
+      "image_id": 8,
+      "label": 1,
+      "sha256": "9fa08d94c8755563da92e0f0520d818a576a78199b6ccf8dae005cb5f3298cc1",
+      "status_code": 200,
+      "equipment_type": "other",
+      "fields": [
+        {
+          "name": "make",
+          "value": "POTTER"
+        },
+        {
+          "name": "model",
+          "value": "VSR-F"
+        },
+        {
+          "name": "ip_rating",
+          "value": "IP55"
+        }
+      ],
+      "cost_usd": 0.002987,
+      "latency_ms": 3931
+    },
+    {
+      "image_id": 9,
+      "label": 1,
+      "sha256": "16b216c5c0e367f2d034d2d35318488aeea2ef789136a59dc7cfa81df877385d",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [],
+      "cost_usd": 0.008836,
+      "latency_ms": 4896
+    },
+    {
+      "image_id": 10,
+      "label": 1,
+      "sha256": "5f7fc0bef04fd02d89903e8088865c69cb2880290b3f852f04064f56f83a1c00",
+      "status_code": 200,
+      "equipment_type": "other",
+      "fields": [],
+      "cost_usd": 0.008763,
+      "latency_ms": 5097
+    },
+    {
+      "image_id": 11,
+      "label": 1,
+      "sha256": "5cbea76b7ab7e8417a159f9a739123ac7c36239b66fb52032f4289c3c42949c1",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [],
+      "cost_usd": 0.008805,
+      "latency_ms": 3637
+    },
+    {
+      "image_id": 12,
+      "label": 1,
+      "sha256": "cee7c675f478c6ced83be69bda33606c4b5d7e5412b285c04937bd368b51887b",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [],
+      "cost_usd": 0.008805,
+      "latency_ms": 3952
+    },
+    {
+      "image_id": 13,
+      "label": 1,
+      "sha256": "da9bc40566b91856cb8a8e0a4a44753c9d13572744679dacfa5dbed1a8f757ac",
+      "status_code": 200,
+      "equipment_type": "other",
+      "fields": [],
+      "cost_usd": 0.008771,
+      "latency_ms": 3920
+    },
+    {
+      "image_id": 14,
+      "label": 1,
+      "sha256": "30d69f89abc4ea1e0c349f83e484186354f866b9a4706bce3ea9cf678e5392eb",
+      "status_code": 200,
+      "equipment_type": "other",
+      "fields": [],
+      "cost_usd": 0.008765,
+      "latency_ms": 5831
+    },
+    {
+      "image_id": 15,
+      "label": 1,
+      "sha256": "46ce74a52b3f5f7587993abbf04a8d81a5c52aa4b3b4bcdcf1d418213e53800f",
+      "status_code": 200,
+      "equipment_type": "panel",
+      "fields": [],
+      "cost_usd": 0.008792,
+      "latency_ms": 5713
+    },
+    {
+      "image_id": 16,
+      "label": 1,
+      "sha256": "cd708af3fa5fd3f5a727f9bb41cfacc9903206e7dfc21b6868ac8500b09c7062",
+      "status_code": 200,
+      "equipment_type": "other",
+      "fields": [],
+      "cost_usd": 0.008778,
+      "latency_ms": 3659
+    },
+    {
+      "image_id": 17,
+      "label": 1,
+      "sha256": "3e24ae47caa4206b51925cff8664f6ed2ffe7c5c0ac58202aa19373093478e76",
+      "status_code": 200,
+      "equipment_type": "other",
+      "fields": [],
+      "cost_usd": 0.008769,
+      "latency_ms": 3999
+    },
+    {
+      "image_id": 18,
+      "label": 1,
+      "sha256": "db90b855fc21767014b48c1347c88594cb33f6637e5dc1b7a8ada67c2a796bd1",
+      "status_code": 200,
+      "equipment_type": "other",
+      "fields": [],
+      "cost_usd": 0.008778,
+      "latency_ms": 3572
+    },
+    {
+      "image_id": 19,
+      "label": 1,
+      "sha256": "c452ff02d6f25bdc58d973e29b4b2f00073f15687ccc7026bc491c0e9cb3fc5e",
+      "status_code": 200,
+      "equipment_type": "other",
+      "fields": [],
+      "cost_usd": 0.008765,
+      "latency_ms": 3829
+    },
+    {
+      "image_id": 20,
+      "label": 1,
+      "sha256": "437d1a119b03f84c6d8e633298bdb4c10e42c6ca4ccf1ca6b727f7fcf0d49044",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [],
+      "cost_usd": 0.008814,
+      "latency_ms": 4012
+    },
+    {
+      "image_id": 21,
+      "label": 1,
+      "sha256": "34b61a9e276319e662bf233962f777eae592d59ca5af725f6e1935042b8a8b13",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [],
+      "cost_usd": 0.008824,
+      "latency_ms": 3798
+    },
+    {
+      "image_id": 22,
+      "label": 1,
+      "sha256": "6ad2d10332028bac08debcd496700f47003cbd48b654c7c62b7349a94dc3b2a1",
+      "status_code": 200,
+      "equipment_type": "other",
+      "fields": [],
+      "cost_usd": 0.008796,
+      "latency_ms": 3955
+    },
+    {
+      "image_id": 23,
+      "label": 1,
+      "sha256": "eae818178733d0c5c1e38715310e3a582f39fa71eafc98d1b2d6088a47b13688",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [],
+      "cost_usd": 0.008805,
+      "latency_ms": 3896
+    },
+    {
+      "image_id": 24,
+      "label": 1,
+      "sha256": "eac1a91eb3059f175d288a51dab4358a1faaeea038e806b386e46902ed7f4dad",
+      "status_code": 200,
+      "equipment_type": "other",
+      "fields": [],
+      "cost_usd": 0.008769,
+      "latency_ms": 4120
+    },
+    {
+      "image_id": 25,
+      "label": 1,
+      "sha256": "51429cb570a33fde462b91e142f3dd6bee52e8c7cda0906b065242cacae0197f",
+      "status_code": 200,
+      "equipment_type": "other",
+      "fields": [],
+      "cost_usd": 0.008794,
+      "latency_ms": 4223
+    },
+    {
+      "image_id": 26,
+      "label": 1,
+      "sha256": "de08be8067eb06836c73b7e63236bd1f53b298863226eb000f01718bcdeb52ba",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [],
+      "cost_usd": 0.008821,
+      "latency_ms": 4062
+    },
+    {
+      "image_id": 27,
+      "label": 1,
+      "sha256": "0dc36c6052bb7e914554baea5e2d2897e3b39ef5298634fd195fc7b9c761f0d1",
+      "status_code": 200,
+      "equipment_type": "other",
+      "fields": [],
+      "cost_usd": 0.008769,
+      "latency_ms": 4334
+    },
+    {
+      "image_id": 28,
+      "label": 1,
+      "sha256": "726b78a341876627f99b727aef72c0f7b2dd0eef6b81c350156ccc642f076b6d",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [],
+      "cost_usd": 0.00882,
+      "latency_ms": 4061
+    },
+    {
+      "image_id": 29,
+      "label": 1,
+      "sha256": "dcd9866d865b6b0ce397fd1918123ad42cd615a46f939dfcc3290af52a0b011f",
+      "status_code": 200,
+      "equipment_type": "other",
+      "fields": [],
+      "cost_usd": 0.008771,
+      "latency_ms": 3762
+    },
+    {
+      "image_id": 30,
+      "label": 2,
+      "sha256": "50dcfd25c79fe214c63e5116811ae44aa1d802a5c7f36a94d4a724c95bb5ddb9",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "MOT"
+        },
+        {
+          "name": "model",
+          "value": "MG1325C2-38FF265-H3"
+        },
+        {
+          "name": "rated_power_kw",
+          "value": null
+        },
+        {
+          "name": "poles",
+          "value": "2"
+        },
+        {
+          "name": "serial_no",
+          "value": "85U17417"
+        },
+        {
+          "name": "rated_voltage_v",
+          "value": "380-415"
+        },
+        {
+          "name": "rated_current_a",
+          "value": null
+        },
+        {
+          "name": "speed_rpm",
+          "value": "2920-2940"
+        },
+        {
+          "name": "bee_star_rating",
+          "value": null
+        },
+        {
+          "name": "power_factor",
+          "value": "0.87-0.82"
+        },
+        {
+          "name": "frequency_hz",
+          "value": "50"
+        }
+      ],
+      "cost_usd": 0.004653,
+      "latency_ms": 5211
+    },
+    {
+      "image_id": 36,
+      "label": 2,
+      "sha256": "47f708d9be2f98e7dfcd263393ad3976c3766a389f69c0f86070b72c7010f99d",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "GRUNDFOS"
+        },
+        {
+          "name": "model",
+          "value": "MG160LB2-42-F"
+        },
+        {
+          "name": "serial_no",
+          "value": "3982"
+        },
+        {
+          "name": "ip_rating",
+          "value": "55"
+        },
+        {
+          "name": "cooling",
+          "value": null
+        },
+        {
+          "name": "year_of_mfg",
+          "value": null
+        }
+      ],
+      "cost_usd": 0.002892,
+      "latency_ms": 3647
+    },
+    {
+      "image_id": 43,
+      "label": 2,
+      "sha256": "4d5ca049a2b0a32fb4b7f21591538f90bfe3bc71fb9f38b5ce47cf55ca7ab5dc",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "model",
+          "value": "MG90LC2-24FT115-H3"
+        },
+        {
+          "name": "serial_no",
+          "value": "85U15908"
+        },
+        {
+          "name": "phases",
+          "value": "3~"
+        },
+        {
+          "name": "rated_power_kw",
+          "value": "2,20"
+        },
+        {
+          "name": "frequency_hz",
+          "value": "50"
+        },
+        {
+          "name": "rated_voltage_v",
+          "value": "380-415"
+        },
+        {
+          "name": "rated_current_a",
+          "value": "4,45"
+        },
+        {
+          "name": "power_factor",
+          "value": "0,89-0,87"
+        },
+        {
+          "name": "speed_rpm",
+          "value": "2890-2910"
+        }
+      ],
+      "cost_usd": 0.004854,
+      "latency_ms": 8208
+    },
+    {
+      "image_id": 50,
+      "label": 2,
+      "sha256": "8899d4593ba906ec7b01afb65111c5bbdf144e4cee0c7ca5764134a54b5b2905",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "model",
+          "value": "MG132SB2-38FF265-H3"
+        },
+        {
+          "name": "serial_no",
+          "value": "8SU17522"
+        },
+        {
+          "name": "rated_power_kw",
+          "value": "7,50"
+        },
+        {
+          "name": "phases",
+          "value": "3"
+        },
+        {
+          "name": "frequency_hz",
+          "value": "50"
+        },
+        {
+          "name": "rated_voltage_v",
+          "value": "380-415/660-690"
+        },
+        {
+          "name": "rated_current_a",
+          "value": "14,4-14,0/8,30-8,10"
+        },
+        {
+          "name": "power_factor",
+          "value": "0,88-0,82"
+        },
+        {
+          "name": "speed_rpm",
+          "value": "2910-2920"
+        }
+      ],
+      "cost_usd": 0.014838,
+      "latency_ms": 9008
+    },
+    {
+      "image_id": 57,
+      "label": 2,
+      "sha256": "537ed8f77ceabdce6cabcbfefa5135a64cf1775ad9f6ce5b2dc742e2b9f80a72",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "GRUNDFOS"
+        },
+        {
+          "name": "model",
+          "value": "A96500511P31105"
+        },
+        {
+          "name": "serial_no",
+          "value": "0018"
+        },
+        {
+          "name": "frequency_hz",
+          "value": "50"
+        },
+        {
+          "name": "rated_power_kw",
+          "value": "5.50"
+        },
+        {
+          "name": "speed_rpm",
+          "value": "2919"
+        }
+      ],
+      "cost_usd": 0.003147,
+      "latency_ms": 5808
+    },
+    {
+      "image_id": 64,
+      "label": 2,
+      "sha256": "2a63f77f48757f4f12911091fac31567b4f63990c96f4d4225c2553b7f8e6851",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "GRUNDFOS"
+        },
+        {
+          "name": "model",
+          "value": "NK80-250/257 A2-F-A-BAOE"
+        },
+        {
+          "name": "serial_no",
+          "value": "96594297P209260001"
+        },
+        {
+          "name": "speed_rpm",
+          "value": "2970"
+        }
+      ],
+      "cost_usd": 0.01037,
+      "latency_ms": 8843
+    },
+    {
+      "image_id": 71,
+      "label": 2,
+      "sha256": "74c717f4e4b0a465551e289b73e6e74d87b51a6d9f4fd58b1d173442c75d7651",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "GRUNDFOS"
+        },
+        {
+          "name": "model",
+          "value": "NB40-160/1 A-F-A-BAQE"
+        },
+        {
+          "name": "speed_rpm",
+          "value": "2900"
+        }
+      ],
+      "cost_usd": 0.00468,
+      "latency_ms": 6544
+    },
+    {
+      "image_id": 77,
+      "label": 2,
+      "sha256": "ba9761decf43a5dfe93aa17fdeebfe367428fad83b947960baa65bb7f79dbe76",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "GRUNDFOS"
+        },
+        {
+          "name": "model",
+          "value": "MG160MD2-42FF300-F1"
+        },
+        {
+          "name": "serial_no",
+          "value": "85D17526"
+        },
+        {
+          "name": "rated_power_kw",
+          "value": "15,0"
+        },
+        {
+          "name": "frequency_hz",
+          "value": "50"
+        },
+        {
+          "name": "rated_voltage_v",
+          "value": "380-415/660-690"
+        },
+        {
+          "name": "rated_current_a",
+          "value": "28,5-26,0/16,2-15,6"
+        },
+        {
+          "name": "power_factor",
+          "value": "0,91-0,90"
+        },
+        {
+          "name": "speed_rpm",
+          "value": "2920-2940"
+        }
+      ],
+      "cost_usd": 0.003025,
+      "latency_ms": 3285
+    },
+    {
+      "image_id": 84,
+      "label": 2,
+      "sha256": "76926108553de10a05d372a8fdf82faf8a4d5813d9209fff620c431406dfaecf",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "GRUNDFOS"
+        },
+        {
+          "name": "model",
+          "value": "MG90LC2-24FT115-D1"
+        },
+        {
+          "name": "serial_no",
+          "value": "85D15908"
+        },
+        {
+          "name": "rated_power_kw",
+          "value": "2,20"
+        },
+        {
+          "name": "phases",
+          "value": "3~"
+        },
+        {
+          "name": "rated_voltage_v",
+          "value": null
+        },
+        {
+          "name": "frequency_hz",
+          "value": null
+        },
+        {
+          "name": "rated_current_a",
+          "value": null
+        },
+        {
+          "name": "power_factor",
+          "value": null
+        },
+        {
+          "name": "speed_rpm",
+          "value": null
+        }
+      ],
+      "cost_usd": 0.00497,
+      "latency_ms": 7901
+    },
+    {
+      "image_id": 91,
+      "label": 2,
+      "sha256": "e9d8d4caeeb65b6762e0db8c3cd47b869f5345b514190a801d9f4a23a1f7ea7c",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "GRUNDFOS"
+        },
+        {
+          "name": "model",
+          "value": "MGE132SD2-FF265-D1"
+        },
+        {
+          "name": "serial_no",
+          "value": "7859"
+        },
+        {
+          "name": "rated_power_kw",
+          "value": "7,50"
+        },
+        {
+          "name": "rated_voltage_v",
+          "value": "3-380-480"
+        },
+        {
+          "name": "rated_current_a",
+          "value": "15.0-12.0"
+        },
+        {
+          "name": "phases",
+          "value": "3"
+        },
+        {
+          "name": "frequency_hz",
+          "value": "50/60"
+        },
+        {
+          "name": "power_factor",
+          "value": "0.94-0.93"
+        },
+        {
+          "name": "ip_rating",
+          "value": "55"
+        },
+        {
+          "name": "cooling",
+          "value": null
+        },
+        {
+          "name": "year_of_mfg",
+          "value": null
+        },
+        {
+          "name": "speed_rpm",
+          "value": null
+        }
+      ],
+      "cost_usd": 0.0046,
+      "latency_ms": 4963
+    },
+    {
+      "image_id": 98,
+      "label": 2,
+      "sha256": "19131465256195dec3069495806cb7ee4da5c2aca87781504db952be5bd01b36",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "SPECK-PUMPEN"
+        }
+      ],
+      "cost_usd": 0.009959,
+      "latency_ms": 4479
+    },
+    {
+      "image_id": 105,
+      "label": 2,
+      "sha256": "1bcb2780fa332e2aa25eda682aac06b54a22ccd2b70ac8898fdf3fc4fdc5d0fe",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "rated_voltage_v",
+          "value": "400"
+        },
+        {
+          "name": "frequency_hz",
+          "value": "50"
+        },
+        {
+          "name": "rated_power_kw",
+          "value": "4.00"
+        },
+        {
+          "name": "rated_current_a",
+          "value": null
+        },
+        {
+          "name": "power_factor",
+          "value": "0.88"
+        },
+        {
+          "name": "ip_rating",
+          "value": "IP68"
+        },
+        {
+          "name": "year_of_mfg",
+          "value": "2017"
+        },
+        {
+          "name": "serial_no",
+          "value": null
+        }
+      ],
+      "cost_usd": 0.01385,
+      "latency_ms": 12272
+    },
+    {
+      "image_id": 112,
+      "label": 2,
+      "sha256": "c82fc37c1fa51887b08a01f39ddc6a740f27b793c31a8d7f4a50033b4eefb7d8",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "EBARA"
+        },
+        {
+          "name": "model",
+          "value": "VZDMEU"
+        },
+        {
+          "name": "rated_power_kw",
+          "value": "2.2"
+        },
+        {
+          "name": "rated_voltage_v",
+          "value": "380/400/415"
+        },
+        {
+          "name": "phases",
+          "value": "3"
+        },
+        {
+          "name": "frequency_hz",
+          "value": "50"
+        },
+        {
+          "name": "poles",
+          "value": "4"
+        },
+        {
+          "name": "rated_current_a",
+          "value": null
+        },
+        {
+          "name": "ip_rating",
+          "value": "68"
+        }
+      ],
+      "cost_usd": 0.004497,
+      "latency_ms": 4052
+    },
+    {
+      "image_id": 118,
+      "label": 2,
+      "sha256": "2d85355e41c884ba74eb7aeb086574d89c6ce2982052e115a0b07ae9fcd17b43",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": null
+        },
+        {
+          "name": "ip_rating",
+          "value": "IP68"
+        }
+      ],
+      "cost_usd": 0.010769,
+      "latency_ms": 8112
+    },
+    {
+      "image_id": 125,
+      "label": 2,
+      "sha256": "55872e49f5f74c501754a997ae1708fc5225497dcbf80c10e0f831c435a3cda1",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "LOWARA"
+        },
+        {
+          "name": "model",
+          "value": null
+        },
+        {
+          "name": "ip_rating",
+          "value": null
+        }
+      ],
+      "cost_usd": 0.010813,
+      "latency_ms": 5554
+    },
+    {
+      "image_id": 132,
+      "label": 2,
+      "sha256": "198371851dfac518699ee1281d17f2a831105677c299a939823e1577fe37ccce",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "KSB"
+        },
+        {
+          "name": "model",
+          "value": null
+        },
+        {
+          "name": "speed_rpm",
+          "value": "2949"
+        },
+        {
+          "name": "year_of_mfg",
+          "value": "2018"
+        }
+      ],
+      "cost_usd": 0.01144,
+      "latency_ms": 9152
+    },
+    {
+      "image_id": 139,
+      "label": 2,
+      "sha256": "ec1692c36a74662e8aa5e7670bb7e0034832254b834a5cb6b8db9d9870763336",
+      "status_code": 200,
+      "equipment_type": "other",
+      "fields": [
+        {
+          "name": "model",
+          "value": null
+        }
+      ],
+      "cost_usd": 0.009533,
+      "latency_ms": 6748
+    },
+    {
+      "image_id": 146,
+      "label": 2,
+      "sha256": "26247b479804a44bb5eaaa3c271ac948abd7891392265196ea8605a6f02df91d",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [],
+      "cost_usd": 0.009027,
+      "latency_ms": 5433
+    },
+    {
+      "image_id": 153,
+      "label": 2,
+      "sha256": "bee8c041c7ef141bf9ed07ac94c3ad18611264f2e5afd773fd1cebe3244d158a",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "MarelliMotori"
+        },
+        {
+          "name": "model",
+          "value": null
+        },
+        {
+          "name": "phases",
+          "value": "3"
+        },
+        {
+          "name": "is_standard",
+          "value": "EN 60034-1"
+        },
+        {
+          "name": "rated_power_kw",
+          "value": "2.2"
+        }
+      ],
+      "cost_usd": 0.012407,
+      "latency_ms": 9497
+    },
+    {
+      "image_id": 159,
+      "label": 2,
+      "sha256": "000d7b205c3c6d0f8dd03fbcb7f1196e84bec647688a971120829625cf09c31f",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "GRUNDFOS"
+        },
+        {
+          "name": "model",
+          "value": "MG100tC4-28FF215-D1"
+        },
+        {
+          "name": "serial_no",
+          "value": "87262327"
+        },
+        {
+          "name": "rated_power_kw",
+          "value": "3,00"
+        },
+        {
+          "name": "year_of_mfg",
+          "value": null
+        }
+      ],
+      "cost_usd": 0.012637,
+      "latency_ms": 8000
+    },
+    {
+      "image_id": 166,
+      "label": 2,
+      "sha256": "dc3dea62f6ffe5af3d090633ee5d86cb8cd2eba975c21f6789a2f27cc5b19dfe",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "GRUNDFOS"
+        },
+        {
+          "name": "model",
+          "value": "NB80-160/175A-F-A-BAQE"
+        },
+        {
+          "name": "serial_no",
+          "value": "A96125109P210370001"
+        },
+        {
+          "name": "speed_rpm",
+          "value": "1445"
+        }
+      ],
+      "cost_usd": 0.010443,
+      "latency_ms": 10328
+    },
+    {
+      "image_id": 173,
+      "label": 2,
+      "sha256": "786b02a2868fc6cc58d6d9ced9ee6cc0034ae1da405ff2fb27510044c2f3230a",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "GRUNDFOS"
+        },
+        {
+          "name": "model",
+          "value": "MGE132SB2-FF265-F1"
+        },
+        {
+          "name": "serial_no",
+          "value": "9236"
+        },
+        {
+          "name": "rated_power_kw",
+          "value": "7.50"
+        },
+        {
+          "name": "rated_voltage_v",
+          "value": "380-480"
+        },
+        {
+          "name": "phases",
+          "value": null
+        },
+        {
+          "name": "rated_current_a",
+          "value": "14.8-11.6"
+        },
+        {
+          "name": "frequency_hz",
+          "value": "50/60"
+        },
+        {
+          "name": "power_factor",
+          "value": "0.94-0.95"
+        },
+        {
+          "name": "ip_rating",
+          "value": "IP 55"
+        }
+      ],
+      "cost_usd": 0.00472,
+      "latency_ms": 6174
+    },
+    {
+      "image_id": 180,
+      "label": 2,
+      "sha256": "4ea69faab77817f37c84ac8315905c6e3371297a9eb0087ced29e4ab33fb1aa7",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": null
+        },
+        {
+          "name": "speed_rpm",
+          "value": "2860"
+        }
+      ],
+      "cost_usd": 0.010666,
+      "latency_ms": 7751
+    },
+    {
+      "image_id": 187,
+      "label": 2,
+      "sha256": "7c40d7fd2cebdaba4ea344015fa0aaa1fda36bd02ecc4cde87ab6858ae177f3e",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "GRUNDFOS"
+        },
+        {
+          "name": "speed_rpm",
+          "value": "2860"
+        }
+      ],
+      "cost_usd": 0.010818,
+      "latency_ms": 8644
+    },
+    {
+      "image_id": 194,
+      "label": 2,
+      "sha256": "a11d9347a100ee23ebefc88fada2aaa9b4615afcbb1dc29a5f70e6f5eec71c6f",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "WILO"
+        },
+        {
+          "name": "model",
+          "value": "MVIE403-1/16/E/3-2-26/B"
+        },
+        {
+          "name": "ip_rating",
+          "value": "54"
+        },
+        {
+          "name": "frequency_hz",
+          "value": "50/60"
+        },
+        {
+          "name": "rated_voltage_v",
+          "value": null
+        },
+        {
+          "name": "rated_current_a",
+          "value": null
+        },
+        {
+          "name": "rated_power_kw",
+          "value": "1.5"
+        },
+        {
+          "name": "phases",
+          "value": null
+        }
+      ],
+      "cost_usd": 0.004983,
+      "latency_ms": 7998
+    },
+    {
+      "image_id": 200,
+      "label": 2,
+      "sha256": "6c06cbfab55318361e570aca4e916a16a31f816e5f6c21444f159482101558d8",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [],
+      "cost_usd": 0.008934,
+      "latency_ms": 4823
+    },
+    {
+      "image_id": 207,
+      "label": 2,
+      "sha256": "cb4731e05e876a4dffd2d1dd6733f9a63c1413d812e43188750dc2fb644b83a6",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "Wilo"
+        },
+        {
+          "name": "model",
+          "value": "MVIE403-1/16/E/3-2-2G/B"
+        },
+        {
+          "name": "serial_no",
+          "value": "4077522/11w10/99092"
+        },
+        {
+          "name": "ip_rating",
+          "value": "54"
+        },
+        {
+          "name": "frequency_hz",
+          "value": "50"
+        },
+        {
+          "name": "rated_voltage_v",
+          "value": "400"
+        },
+        {
+          "name": "rated_current_a",
+          "value": "3.2"
+        },
+        {
+          "name": "phases",
+          "value": "3"
+        },
+        {
+          "name": "rated_power_kw",
+          "value": "1.5"
+        }
+      ],
+      "cost_usd": 0.002989,
+      "latency_ms": 3047
+    },
+    {
+      "image_id": 214,
+      "label": 2,
+      "sha256": "b07e86ceaa19fac73389b618eff90f84b46cf6ad419c9c145b02f93d12c4e75f",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "WILO"
+        },
+        {
+          "name": "model",
+          "value": "MVIE403-1/16/E/3-2-2G/B"
+        },
+        {
+          "name": "serial_no",
+          "value": "4077522/11w07/91288"
+        },
+        {
+          "name": "ip_rating",
+          "value": "54"
+        },
+        {
+          "name": "frequency_hz",
+          "value": "50"
+        },
+        {
+          "name": "rated_voltage_v",
+          "value": "400"
+        },
+        {
+          "name": "rated_current_a",
+          "value": "3.2"
+        },
+        {
+          "name": "phases",
+          "value": "3"
+        },
+        {
+          "name": "rated_power_kw",
+          "value": "1.5"
+        }
+      ],
+      "cost_usd": 0.003022,
+      "latency_ms": 3450
+    },
+    {
+      "image_id": 221,
+      "label": 2,
+      "sha256": "8cba2df5c93d9657dfda92bd609112e65e4f1d36a68ff46ea5ff1ddbe3e88baf",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "WILO"
+        },
+        {
+          "name": "model",
+          "value": null
+        },
+        {
+          "name": "serial_no",
+          "value": "4122299/11w03/79638"
+        },
+        {
+          "name": "ip_rating",
+          "value": "54"
+        },
+        {
+          "name": "frequency_hz",
+          "value": "50"
+        },
+        {
+          "name": "rated_voltage_v",
+          "value": "400"
+        },
+        {
+          "name": "rated_current_a",
+          "value": "11"
+        },
+        {
+          "name": "rated_power_kw",
+          "value": null
+        },
+        {
+          "name": "phases",
+          "value": "3"
+        }
+      ],
+      "cost_usd": 0.004595,
+      "latency_ms": 5152
+    },
+    {
+      "image_id": 228,
+      "label": 2,
+      "sha256": "b095a1d7dcd16174edd429fb0f83d2cf108ea7c198f31feebc8a88235908a6dd",
+      "status_code": 200,
+      "equipment_type": "motor_pump",
+      "fields": [
+        {
+          "name": "make",
+          "value": "SIEMENS"
+        },
+        {
+          "name": "model",
+          "value": "1LA7083-2AA92-ZN20"
+        },
+        {
+          "name": "phases",
+          "value": "3~"
+        },
+        {
+          "name": "rated_power_kw",
+          "value": "11"
+        },
+        {
+          "name": "rated_voltage_v",
+          "value": "380"
+        },
+        {
+          "name": "rated_current_a",
+          "value": "2.47"
+        },
+        {
+          "name": "power_factor",
+          "value": "0.88"
+        },
+        {
+          "name": "frequency_hz",
+          "value": "60"
+        },
+        {
+          "name": "speed_rpm",
+          "value": "3435"
+        },
+        {
+          "name": "ip_rating",
+          "value": null
+        },
+        {
+          "name": "serial_no",
+          "value": null
+        }
+      ],
+      "cost_usd": 0.004936,
+      "latency_ms": 8020
+    }
+  ]
+}

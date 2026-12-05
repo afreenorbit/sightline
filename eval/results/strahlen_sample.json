@@ -1,0 +1,75 @@
+{
+  "kind": "strahlen_sample",
+  "image_id": "motor_image_002",
+  "source_page": "https://electricalinstallationandmaintenance.blogspot.com/2017/01/three-phase-and-single-phase-induction.html",
+  "source_image": "https://2.bp.blogspot.com/-65fLQEzAtDA/WHdpAqnIVzI/AAAAAAAAADU/XbQUjOIjCGINus1thpobwYTS7hZQu8IvwCLcB/s1600/12145768.jpg",
+  "license": "cc-by-3.0",
+  "sha256": "3c9ba64a1b64449d7a782ad39360d7bab7e74c8dc2962879a0c9cafeaaccf5db",
+  "reading_id": "rd_20261205_2b6d6fc9",
+  "equipment_type": "motor_pump",
+  "fields": [
+    {
+      "name": "make",
+      "value": "SIEMENS",
+      "unit": null,
+      "guarded": false
+    },
+    {
+      "name": "model",
+      "value": "RGZESD",
+      "unit": null,
+      "guarded": false
+    },
+    {
+      "name": "serial_no",
+      "value": null,
+      "unit": null,
+      "guarded": false
+    },
+    {
+      "name": "rated_power_kw",
+      "value": "30.00",
+      "unit": "H.P.",
+      "guarded": false
+    },
+    {
+      "name": "rated_current_a",
+      "value": "34.9",
+      "unit": "AMPS",
+      "guarded": false
+    },
+    {
+      "name": "rated_voltage_v",
+      "value": "460",
+      "unit": "VOLTS",
+      "guarded": false
+    },
+    {
+      "name": "phases",
+      "value": "3",
+      "unit": "PH",
+      "guarded": false
+    },
+    {
+      "name": "frequency_hz",
+      "value": "60",
+      "unit": "HERTZ",
+      "guarded": false
+    },
+    {
+      "name": "speed_rpm",
+      "value": "1765",
+      "unit": "R.P.M.",
+      "guarded": false
+    },
+    {
+      "name": "power_factor",
+      "value": null,
+      "unit": null,
+      "guarded": false
+    }
+  ],
+  "cost_usd": 0.00301,
+  "latency_ms": 3318,
+  "table_nvu_sha256": "dfd9ec3b35896aabb69bf98f627f1bed4ddc9d4babbab04db0b73c152a24af50"
+}

@@ -43,9 +43,11 @@ This synthetic chiller label matches the approved model, but its scanned site ta
 | Install-time checks on 88 synthetic photos | **0 false PASS** observed across dev and held-out test |
 | Adversarial labels | **9/9** handled without a false PASS |
 | Three hand-audited real equipment photos | **14 correct values, 1 correct abstention, 2 misses, 3 wrong fields**; [see the errors and source photos](eval/commons_report.md) |
+| Pompax held-out subset | **60 images tested**; 27/30 labeled plates yielded fields, 27/30 labeled non-plates yielded none; [label caveats](eval/external_sources_report.md) |
+| STRAHLEN reviewed table | **1 licensed source image tested**; 7 correct fields, 2 correct abstentions, 1 unit error; [details](eval/external_sources_report.md) |
 | Median check time | **5.6 s** in the recorded evaluation |
 
-The verification numbers are from a synthetic project, not a field deployment. Both the [60-photo motor set](eval/report.md) and the [three Commons photos](eval/commons_report.md) test label reading only; neither has real PO and site-location truth for verdict scoring. The Commons audit found a breaker unit error and an incorrect pole count, which need correction before relying on those fields.
+The verification numbers are from a synthetic project, not a field deployment. The [four-source external evaluation](eval/external_sources_report.md) tests label reading and field emission, not real PO and site-location verdict accuracy. It exposed breaker and motor unit errors and an incorrect pole count, which need correction before relying on those fields.
 
 ## Try the demo
 

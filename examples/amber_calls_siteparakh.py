@@ -89,8 +89,11 @@ async def run(session: ClientSession, photo: str) -> dict:
             counts[item.get("status", "?")] = counts.get(item.get("status", "?"), 0) + 1
         print(f"   {room}: planned items {counts}; belongs elsewhere: {len(rs.get('belongs_elsewhere', []))}")
 
-    # 4. What was decided on the site walk about this item? (Read the log; extraction already ran on the deployment.)
+    # 4. What was decided on the site walk about this item? Read the log; on a fresh store, extract it from the
+    #    shipped synthetic recording first (one model call live; replayed from the cache with --local).
     dl = await call("get_decision_log", project_id=PROJECT)
+    if not dl.get("decisions"):
+        dl = await call("extract_site_decisions", project_id=PROJECT, recording_id="walk_01")
     decisions = dl.get("decisions", [])
     print(f"   decision log: {len(decisions)} decision(s)")
     for d in decisions:
@@ -116,10 +119,10 @@ async def main() -> None:
         async with streamable_http_client(a.url) as (r, w, *_), ClientSession(r, w) as s:
             log = await run(s, PHOTO)
 
-    out = ROOT / "var" / "amber_run.json"
-    out.parent.mkdir(exist_ok=True)
+    out = pathlib.Path(os.getenv("VAR_DIR", ROOT / "var")) / "amber_run.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(log, indent=1), encoding="utf-8")
-    print(f"\nEvery tool response is saved in {out.relative_to(ROOT)}. A person confirms the FAIL, the NCR and each decision.")
+    print(f"\nEvery tool response is saved in {out}. A person confirms the FAIL, the NCR and each decision.")
 
 
 if __name__ == "__main__":

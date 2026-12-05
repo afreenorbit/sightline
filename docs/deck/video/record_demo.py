@@ -55,9 +55,22 @@ with sync_playwright() as p:
             pg.mouse.wheel(0, dy / steps)
             pg.wait_for_timeout(ms)
 
+    PICK = {"Approved DG set": ("L07", "clean"), "Chiller on the wrong floor": ("L31", "clean"),
+            "Unapproved make": ("L25", "clean"), "Suspicious text on a label": ("A01_injection_mcb", "adversarial")}
+
     def quick(text):
+        lid, var = PICK[text]
+        i = pg.evaluate(f"SAMPLES.findIndex(s => s.label_id === '{lid}' and s.variant === '{var}')".replace(" and ", " && "))
         scroll_to("#app", wait=1200)
-        click(f"#quick button:has-text('{text}')")
+        sel = pg.locator("#sample")
+        sel.scroll_into_view_if_needed()
+        bx = sel.bounding_box()
+        pg.mouse.move(bx["x"] + bx["width"] / 2, bx["y"] + bx["height"] / 2, steps=20)
+        pg.wait_for_timeout(300)
+        sel.select_option(str(i))
+        pg.wait_for_timeout(1200)
+        pg.evaluate("document.getElementById('result').innerHTML = ''")
+        click("#go")
         pg.wait_for_selector("#result .verdict", timeout=30000)
         pg.wait_for_timeout(1500)
 
@@ -67,8 +80,9 @@ with sync_playwright() as p:
         glide(260, steps=40, ms=70)
 
     def s02():
-        scroll_to("#why", wait=2500)
-        glide(300, steps=40, ms=80)
+        pg.evaluate("window.scrollTo({top: document.querySelector('#why').getBoundingClientRect().top + scrollY - 40, behavior: 'smooth'})")
+        pg.wait_for_timeout(5000)
+        glide(420, steps=50, ms=90)
 
     def s03():
         quick("Approved DG set")
@@ -87,9 +101,11 @@ with sync_playwright() as p:
         click("#result a[data-room='L3-PLANT']")
         pg.wait_for_selector("#rres table", timeout=15000)
         pg.wait_for_timeout(1200)
-        scroll_to("#rres", block="start", wait=2000)
+        pg.evaluate("window.scrollTo({top: document.querySelector('#tab-room').getBoundingClientRect().top + scrollY - 90, behavior: 'smooth'})")
+        pg.wait_for_timeout(2000)
 
     def s06():
+        scroll_to("#app", wait=1200)
         click("#tabs button[data-tab='check']")
         quick("Unapproved make")
         scroll_to("#result .verdict", wait=4500)
@@ -130,8 +146,8 @@ with sync_playwright() as p:
         scroll_to("#result .reasons", block="center", wait=3000)
 
     def s10():
-        scroll_to("#mcp", wait=3000)
-        glide(250, steps=30, ms=90)
+        pg.evaluate("window.scrollTo({top: document.querySelector('#mcp').getBoundingClientRect().top + scrollY - 40, behavior: 'smooth'})")
+        pg.wait_for_timeout(3000)
 
     def s11():
         scroll_to("#trust", wait=3000)
@@ -145,6 +161,8 @@ with sync_playwright() as p:
            "s07_walk": s07, "s08_walk2": s08, "s09_inject": s09, "s10_agents": s10, "s11_results": s11, "s12_close": s12}
 
     pg.goto(BASE + "/", wait_until="networkidle")
+    # the page shows its own origin; show the public deployment's MCP endpoint instead of localhost
+    pg.evaluate("document.querySelectorAll('#mcp-url').forEach(e => e.textContent = 'https://dzmiyttaowyci.cloudfront.net/mcp')")
     cursor()
     pg.mouse.move(W - 200, H - 160)
     for sc in SCENES:

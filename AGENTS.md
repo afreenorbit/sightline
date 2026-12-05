@@ -52,7 +52,7 @@ python deploy/aws/deploy.py                       # idempotent AWS deploy (needs
 - **Privacy (Track 02):** no real people in any data. The only face is a public-domain painting used by the adversarial tests.
 - **BIS:** the licence portal is behind a CAPTCHA. Do not automate it. Snapshot wording must never claim "verified with BIS".
 - **Synthetic data stays labelled** (`SYNTHETIC TEST LABEL`, `demo_fixture`, "(DEMO)").
-- **Git:** commit in small logical pieces with clear messages. The owner has asked for work to be pushed as each piece is completed. Never commit `.env`, `var/`, `data/external/`, `eval/var/` or `deploy/aws/state.json`.
+- **Git:** commit in small logical pieces with clear messages. The owner has asked for work to be pushed as each piece is completed. Never commit `.env`, `var/`, `data/external/`, `eval/var/` or `deploy/aws/state.json`. The pitch deck, Devpost drafts and demo-video work (`docs/deck/`, `docs/DEVPOST_PROJECT_STORY.md`, `video/`, `thumbnail_options/`, root `*.pdf`) stay local and are git-ignored. Commit messages carry no AI co-author lines.
 - **Concurrent sessions:** more than one agent session may work in this folder. Don't commit or revert files you didn't change, and stage paths explicitly (no `git add -A`).
 - **Pushing to `main` deploys to the live site** (`.github/workflows/deploy.yml`) once the offline tests pass. Only push working code to `main`; use a branch for experiments.
 - **Outward-facing actions** (AWS changes, pushing, posting anywhere) need the owner's go-ahead.

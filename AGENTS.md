@@ -20,7 +20,7 @@ Guide for coding agents (and people) working in this repo. Read this first; [REA
 
 ```bash
 pip install -r requirements.txt -r requirements-dev.txt
-OFFLINE=1 python -m pytest -q                     # 204 tests, no keys, no model cost
+OFFLINE=1 python -m pytest -q                     # 208 tests, no keys, no model cost
 OFFLINE=1 PRIVACY_PROVIDER=opencv uvicorn sightline.api:app --port 8000   # app at /, API docs at /docs, MCP at /mcp
 python -m sightline.mcp_server                    # MCP over stdio
 python -m eval.run_eval --regrade && python -m eval.report   # re-score saved results, rewrite eval/report.md (no API calls)

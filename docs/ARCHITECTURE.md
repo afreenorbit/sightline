@@ -100,7 +100,7 @@ See [data/README.md](../data/README.md). In short:
 | Live AWS | https://dzmiyttaowyci.cloudfront.net: health, UI, hero video from S3, verify PASS (L07) and FAIL (L25 unapproved make), MCP `tools/list` + `verify_item` (L31 wrong place → FAIL), review queue, a never-seen photo checked live (Textract + Haiku, PASS, $0.003, 8.4 s), direct Lambda URL refused (403) | ✅ 3 Dec |
 | Manual QA | phone upload, camera capture, review flow, CSV export | ✅ locally (browser pane) |
 
-`OFFLINE=1 pytest -q tests` → **204 passed** (5 Dec: real-label-format, next-step / NCR / room, decision-log, real-record, real-photo scoring, and REST / MCP integration checks).
+`OFFLINE=1 pytest -q tests` → **208 passed** (5 Dec: real-label-format, next-step / NCR / room, decision-log, real-record, real-photo scoring, guarded crop recheck, and REST / MCP integration checks).
 
 ## 8. Results ([synthetic and public reader report](../eval/report.md), [real-photo decision report](../eval/real_photo_decisions_report.md))
 

@@ -35,6 +35,14 @@ The same checks are available in the mobile web app, REST API, and an MCP server
 
 **Intended impact:** catch a substitution or wrong destination while equipment is still accessible, and give the site engineer a cited hold, move or review instruction. We have measured decision accuracy, cost and latency in the tests below; we have **not** measured time or rework savings on a live construction project.
 
+## Research and what we tested
+
+Recent work on [budgeted evidence acquisition](https://arxiv.org/abs/2606.16667) asks a vision system to look again before abstaining. [Loud and Clear](https://arxiv.org/abs/2610.21318) shows that a relevant document region and its OCR can help a model use visual evidence. SiteParakh applies the narrower idea to an equipment label: it chooses an uncertain field with a located text region, crops the **privacy-processed** photo, asks Haiku to re-read it, and accepts a recovered value only when a fresh Textract read of that crop supports it and the value is consistent with the first read's raw text. Existing values cannot be replaced by a different value or by lower-scoring evidence. The original photo-quality cap, deterministic project checks, and human review still control the verdict. This is an **experimental opt-in** (`EVIDENCE_RECHECK=1`), not the default deployed path or a claim of conformal guarantees.
+
+We compared the opt-in path with the saved baseline on three difficult **development** photos, using paid crop reads on 5 December 2026. L01, L10 and L12 all remained **NEEDS REVIEW**, with the same final confidence after the safety fix; no additional field changed a decision. Each recheck added one Haiku call and two Textract calls, about **$0.0033–$0.0035** in model-service charges per photo. This small trial shows **no measured improvement** and is not folded into the 88-photo or real-photo headline results. A wider development comparison and a fresh held-out evaluation are required before enabling it by default. The offline tests exercise the guard and confirm the held-out no-false-PASS replay, but missing crop-response caches mean they do not measure recheck accuracy.
+
+[ColPali](https://arxiv.org/abs/2407.01449) is a different, page-level retrieval method. We have not added it: the current demo's PO lines and submittals are already identified, and this repo has no labelled page-retrieval benchmark that could establish a gain. A future pilot with large drawing and submittal collections could compare visual retrieval with text search on page recall and cost. Retrieved pages would remain candidates; SiteParakh would still verify exact approved values and cite the controlling page or row. **Our distinct contribution is the link from a guarded photo reading to the project's PO, approval, make list and location, followed by a rule-based install decision and human handoff.**
+
 ## See the difference
 
 This synthetic chiller label matches the approved model, but its scanned site tag says **Level 3** while the PO plans **Level 4**. SiteParakh flags the location before the installation is accepted.
@@ -77,7 +85,7 @@ The six matching cases sent to review had missing or low-confidence evidence. Fo
 
 | Test | What was measured | Result and evidence |
 |---|---|---|
-| Offline code and API suite | Rules, guard, REST, MCP, decision log, schemas and no-false-PASS replay | **204 passed** (`OFFLINE=1 python -m pytest -q tests`); [test suite](tests/) |
+| Offline code and API suite | Rules, guard, REST, MCP, decision log, schemas and no-false-PASS replay | **208 passed** (`OFFLINE=1 python -m pytest -q tests`); [test suite](tests/) |
 | Synthetic end-to-end, dev and held-out test | 88 photos of 39 rendered labels against a complete sample project; dev used for thresholds, test held out | **0 false PASS** in 55 dev + 33 test; 21/21 planted test problems caught or reviewed; [full confusion and review counts](eval/report.md) |
 | Adversarial photos | Prompt injection, covered ratings, look-alike makes/models, blur and face privacy | **9/9 required outcomes**; [case table](eval/report.md#adversarial-set--99-pass) |
 | Hand-transcribed physical plates | Four fields on ten previously unaudited real photos, including absent fields | **34/36** printed values correct, **2 missed**, **0 wrong**; **4/4** appropriate abstentions; [photos and audit](eval/real_photo_blind_report.md) |

@@ -43,12 +43,12 @@ It is a mobile web app, a REST API, and an **MCP server with 15 tools**, so an o
 
 One rule shaped every decision: **the model reads; plain code decides; a person has the last word.**
 
-1. **Read.** Faces are blurred first (Amazon Rekognition, OpenCV offline). Amazon Textract reads every word and its box. Claude Haiku 5.5 turns the photo into typed fields with structured output; Claude Sonnet 5.5 takes over when more than 30% of the critical fields are weak.
+1. **Read.** Faces are blurred first (Amazon Rekognition, OpenCV offline). Textract reads words and their boxes; when that OCR read is weak, it also tries a contrast-enhanced image. Claude Haiku 5.5 turns the photo into typed fields; Sonnet 5.5 retries when many critical fields are weak. These are bounded attempts, with each call's model, cost and latency logged.
 2. **Guard.** Every value Claude returns must align with Textract's OCR text, or it is dropped. The model cannot copy an expected PO value into what it "saw".
 3. **Decide.** Plain Python and YAML: match the PO line and submittal (AMBIGUOUS / UNMATCHED are answers, never a guess), field rules with units and tolerances, the approved-makes list (taken from IIT Kanpur's public tender documents), a BIS licence snapshot, and the location plan. No model output can flip a verdict, so text printed on a label can't talk its way to a PASS.
 4. **A person.** Review queue, confirmations, NCR issue, decision confirmation; every step is in an action log with model, cost and latency.
 
-It runs as one serverless stack in AWS ap-south-1: CloudFront in front of a Lambda container image that serves the REST API, the MCP endpoint and the web app; DynamoDB for results and the action log; S3 for blurred photos; the Claude key in SSM Parameter Store. Every push to `main` runs 204 offline tests, then builds and deploys through GitHub Actions with OIDC. An offline mode replays recorded Textract and Claude responses, so anyone can run the app and the whole test suite with no keys and no cost.
+It runs as one serverless stack in AWS ap-south-1: CloudFront in front of a Lambda container image that serves the REST API, the MCP endpoint and the web app; DynamoDB for results and the action log; S3 for blurred photos; the Claude key in SSM Parameter Store. Every push to `main` runs 208 offline tests, then builds and deploys through GitHub Actions with OIDC. An offline mode replays recorded Textract and Claude responses, so anyone can run the app and the whole test suite with no keys and no cost.
 
 ## Results
 
@@ -69,7 +69,7 @@ It runs as one serverless stack in AWS ap-south-1: CloudFront in front of a Lamb
 
 ## Accomplishments that we're proud of
 
-Zero false PASS on held-out data, real photos checked against our own hand transcription before we looked at the output, and failures published next to the successes. Every answer points to its source, and the whole system runs offline for judges with one command.
+Zero false PASS on held-out data, real photos checked against our own hand transcription before we looked at the output, and failures published next to the successes. Every verification decision points to its source, and the whole system runs offline for judges with one command.
 
 ## What we learned
 
@@ -77,7 +77,7 @@ Splitting "reading" from "deciding" made everything easier: the deterministic ha
 
 ## What's next for SiteParakh
 
-A pilot with real install photos against a real project's records; lowering the review rate without ever allowing a false PASS; Amazon Transcribe for real site walks (consented, roles only); BIS data through an official channel; engraved and embossed plates; and plugging into Amber so delivery and install events trigger checks automatically.
+A pilot with real install photos against a real project's records; lowering the review rate without allowing a false PASS; Amazon Transcribe for consented site walks; BIS data through an official channel; engraved and embossed plates; and plugging into Amber so delivery and install events trigger checks automatically. Inspired by [budgeted evidence acquisition](https://arxiv.org/abs/2606.16667), we prototyped a guarded crop re-read, but its three-photo development trial did not reduce review, so it remains off by default. For larger drawing and submittal collections, we would evaluate [visual page retrieval](https://arxiv.org/abs/2407.01449) to find candidate pages, followed by exact cited-value verification.
 
 ## Honesty notes (keep in the submission)
 

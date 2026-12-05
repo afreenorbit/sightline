@@ -8,6 +8,7 @@ from fastapi.testclient import TestClient
 from sightline.api import app
 from sightline.decisions import reader
 from sightline.schemas import ModelCall, VerificationResult
+from sightline.store import get_store
 
 H = {"accept": "application/json, text/event-stream", "content-type": "application/json"}
 
@@ -59,6 +60,20 @@ def test_idempotent(client):
     a = verify(client, "synthetic/img_synth_L07_dg_kirloskar_62_clean.jpg", location_id="GF-DG-YARD")
     b = verify(client, "synthetic/img_synth_L07_dg_kirloskar_62_clean.jpg", location_id="GF-DG-YARD")
     assert a["result_id"] == b["result_id"]
+
+
+def test_old_stored_result_gets_current_actions_without_a_new_check(client):
+    sample = "synthetic/img_synth_L31_chiller_carrier_100_clean.jpg"
+    first = verify(client, sample, location_id="L3-PLANT")
+    st = get_store()
+    stored = st.get_result(first["result_id"])
+    st.put_result(stored.model_copy(update={"next_steps": []}))
+
+    repeated = verify(client, sample, location_id="L3-PLANT")
+    assert repeated["result_id"] == first["result_id"]
+    assert repeated["overall"]["verdict"] == "FAIL"
+    assert any(s["blocks_install"] for s in repeated["next_steps"])
+    assert client.get(f"/v1/results/{first['result_id']}").json()["next_steps"] == repeated["next_steps"]
 
 
 def test_result_matches_published_schema(client):

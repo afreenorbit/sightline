@@ -92,10 +92,18 @@ def _idem_key(sha: str, project_id: str, po_id, line, location_id) -> str:
     return hashlib.sha256(f"{sha}|{project_id}|{po_id}|{line}|{location_id}".encode()).hexdigest()[:32]
 
 
+def _with_next_steps(r: VerificationResult, st, project=None) -> VerificationResult:
+    """Fill action guidance on results stored before the next_steps field existed."""
+    if not r.next_steps:
+        r = r.model_copy(update={"next_steps": actions.next_steps(r, project or records.load(r.project_id))})
+        st.put_result(r)
+    return r
+
+
 def verify_item(project_id: str, image: bytes | None = None, image_path: str | None = None, image_b64: str | None = None,
                 reading_id: str | None = None, po_id: Optional[str] = None, line: Optional[int] = None,
                 location_id: Optional[str] = None, force: bool = False) -> VerificationResult:
-    records.load(project_id)  # fail fast on a bad project id
+    project = records.load(project_id)  # fail fast on a bad project id
     st = get_store()
     if reading_id:
         return verify_reading(get_reading(reading_id), project_id, po_id, line, location_id)
@@ -106,6 +114,7 @@ def verify_item(project_id: str, image: bytes | None = None, image_path: str | N
         if prev:
             r = st.get_result(prev)
             if r is not None:
+                r = _with_next_steps(r, st, project)
                 log("agent", "verify", "idempotent:" + key, r.result_id, note="repeat call: stored result returned, nothing re-billed")
                 return r
     reading = read_label(image=data)
@@ -115,10 +124,11 @@ def verify_item(project_id: str, image: bytes | None = None, image_path: str | N
 
 
 def get_result(result_id: str) -> VerificationResult:
-    r = get_store().get_result(result_id)
+    st = get_store()
+    r = st.get_result(result_id)
     if r is None:
         raise NotFound(f"result {result_id} not found")
-    return r
+    return _with_next_steps(r, st)
 
 
 def check_cml(cml_number: str, category: str = "mcb") -> Certification:
@@ -128,7 +138,10 @@ def check_cml(cml_number: str, category: str = "mcb") -> Certification:
 
 
 def review_queue(project_id: str) -> list[VerificationResult]:
-    return [r for r in get_store().list_results(project_id) if r.overall.verdict in {"FAIL", "NEEDS_REVIEW"} and r.review is None]
+    st = get_store()
+    project = records.load(project_id)
+    return [_with_next_steps(r, st, project) for r in st.list_results(project_id)
+            if r.overall.verdict in {"FAIL", "NEEDS_REVIEW"} and r.review is None]
 
 
 def review(result_id: str, decision: str, reviewer: str, note: str = "") -> VerificationResult:

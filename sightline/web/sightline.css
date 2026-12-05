@@ -695,7 +695,6 @@ select,input[type=text]{min-height:46px;font-size:16px;border:1px solid #9AAAB0;
 .quick button:hover{background:#EEF3F8;border-color:var(--blue)}
 .quick button::after{content:"↗";float:right;color:var(--blue);margin-left:8px}
 .input-message{font-size:14px;line-height:1.5;color:var(--red-ink);background:#FDF0EF;padding:10px 12px;border-left:3px solid var(--red)}
-.progress{font-size:13px;line-height:1.6;color:var(--ink-2);padding:12px;background:#EEF3F8;border-radius:6px}
 #result{scroll-margin-top:88px;outline:none}
 .pending-check{min-height:360px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:36px}
 .pending-check p{max-width:43ch;margin:6px 0}.pending-check .eyebrow{margin:22px 0 6px}

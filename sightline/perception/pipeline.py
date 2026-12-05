@@ -6,6 +6,7 @@ read is weak -> align each value to OCR boxes -> no-invention guard.
 from __future__ import annotations
 
 import datetime as dt
+import os
 import time
 import uuid
 from dataclasses import dataclass
@@ -14,7 +15,7 @@ from .. import cache
 from ..config import settings, thresholds
 from ..schemas import CANONICAL_FIELDS, ExtractedField, LabelReading, ModelCall
 from . import align as align_mod
-from . import guard, imageio, ocr, privacy, quality, vision
+from . import guard, imageio, ocr, privacy, quality, recheck, vision
 from .normalise import FIELD_UNITS, norm_model
 
 
@@ -121,10 +122,15 @@ def read_label(data: bytes, image_id: str | None = None) -> ReadOutput:
             vision_confidence=f.get("vision_confidence", "low"), agreement=agreement,
             confusion_dependent=hit.confusion_dependent,
         ))
+    if os.getenv("EVIDENCE_RECHECK") == "1":
+        fields, extra_calls, extra_debug = recheck.recover(img, fields, o.lines, o.words, s.model_read, th["ALIGN_MIN"])
+        calls.extend(extra_calls)
+        debug.extend(extra_debug)
     fields = guard.apply(fields, debug)
     injection = bool(data_v.get("injection_text_present")) or guard.injection_in_text(o.full_text)
 
     cost = round(sum(c.cost_usd for c in calls), 6)
+    models_used.extend(c.model for c in calls if c.model.startswith("claude-") and c.model not in models_used)
     reading = LabelReading(
         reading_id=_new_id("rd"), image_id=image_id, image_sha256=sha,
         equipment_type=data_v.get("equipment_type", "other"), fields=fields,

@@ -10,24 +10,7 @@ Built for the [Kaya AI Grand Challenge](https://kaya-ai-grand-challenge.devpost.
 
 ![SiteParakh landing page](docs/img/ui_hero.jpg)
 
-## For judges: the short version
-
-| | |
-|---|---|
-| **Try it live** | **[dzmiyttaowyci.cloudfront.net](https://dzmiyttaowyci.cloudfront.net/#story)**: open *Walkthrough* for the wrong-floor chiller, or *Try a check* to upload your own label photo |
-| **Connect an agent** | `claude mcp add --transport http siteparakh https://dzmiyttaowyci.cloudfront.net/mcp` (15 tools) · [REST API docs](https://dzmiyttaowyci.cloudfront.net/docs) |
-| **See an agent use it** | `python -m examples.amber_calls_siteparakh`: an orchestrator standing in for Amber runs the chiller case end to end over MCP ([code](examples/amber_calls_siteparakh.py), [output](#an-agent-calling-siteparakh)) |
-| **Run it with no keys** | `pip install -r requirements.txt -r requirements-dev.txt`, then `OFFLINE=1 python -m pytest -q` (**212 passed**) and `OFFLINE=1 PRIVACY_PROVIDER=opencv uvicorn sightline.api:app` ([details](#run-it-yourself)) |
-| **Demo video and pitch deck** | Linked from our Devpost submission |
-
-**Where each judging criterion is answered**
-
-| Criterion | Evidence |
-|---|---|
-| **Accuracy** | 0 false PASS on 88 synthetic photos, including a held-out test set run once; 34/36 printed fields read correctly on hand-transcribed real nameplates, 0 wrong; 0 false PASS and 0 false FAIL in 30 real-photo decisions. With samples this small, the honest 95% upper bound on the false-PASS rate is **8.7%** ([how sure is "0 false PASS"?](eval/report.md#how-sure-is-0-false-pass)). |
-| **Customer value** | Every result names who does what next (hold, move, retake the photo, raise an NCR); a FAIL gets a non-conformance draft; a scanned room tag shows what belongs there; a site-walk recording becomes a decision log; good items become asset-register rows ([screens](#what-a-site-engineer-sees)). |
-| **Trustworthiness** | Each finding cites the photo region, PO row, submittal page, approved-makes row, licence record or recording moment. An OCR guard drops any value it cannot find on the photo. Uncertain or ambiguous items go to a person, who confirms every FAIL. Prompt injection on a label cannot produce a PASS (9/9 adversarial cases). |
-| **Build quality** | 212 offline tests with recorded model responses; every push to `main` runs them and then deploys to AWS. Models are named on every result: Claude Haiku 5.5 reads, Sonnet 5.5 retries weak reads. **$0.0039** and **5.6 s** median per check ([cost and latency](eval/report.md#cost-and-latency-per-check-live-equivalent)). |
+**Live:** [dzmiyttaowyci.cloudfront.net](https://dzmiyttaowyci.cloudfront.net/#story) · **Short on time?** Jump to [for judges: the short version](#for-judges-the-short-version).
 
 ## The problem
 
@@ -35,7 +18,26 @@ Equipment is approved in purchase orders, submittals, make lists and location pl
 
 The Track 02 brief describes this exact moment: *a chiller that is the right model, but meant for the fourth floor, bolted in on the third.*
 
-## What SiteParakh does
+## Why it matters
+
+- **A late catch is the expensive catch.** A wrong item found at handover has already been lifted, fixed, wired or piped. Removing it, re-ordering and re-testing costs far more than holding it at the door of the room.
+- **Data centres raise the stakes.** Chillers, DG sets and switchboards are long-lead items with tight ratings. One wrong rating, or one unit in the wrong plant room, can delay commissioning of everything it serves.
+- **Today's check is a person, a nameplate and a printout.** It depends on someone having the right PO revision, submittal page and makes list to hand, on a busy site, for every item.
+- **SiteParakh moves the check to the moment of installation.** It takes about six seconds and under half a US cent per check (**$0.0039** and **5.6 s** median on 88 synthetic photos). It is honest about the rest: a FAIL is a recommendation that a QA/QC engineer confirms, and uncertain photos go to a person instead of being guessed.
+
+We have not yet measured time or rework saved on a live project; that is the first goal of a [site pilot](#what-we-will-do-next-round-2).
+
+## Research we did
+
+**How equipment is approved in India.** We followed the paper trail an item passes through: purchase order line, approved submittal (datasheet), the client's approved-makes list, and the location plan. For the approved makes we used a real public tender document, IIT Kanpur's [*List of approved make: Electrical Works*](https://iitk.ac.in/iwd/file/2024/13-AC-EE-2024-72/List-of-approved-make-Electrical-Works.pdf), and every make SiteParakh approves cites its page and row.
+
+**ISI marks and BIS licences.** We read BIS's [compulsory certification scheme](https://www.bis.gov.in/product-certification/products-under-compulsory-certification/scheme-i-mark-scheme/?lang=en) and the 2003 Quality Control Order for electrical wires, cables and protection devices, so SiteParakh knows where an ISI licence is mandatory (MCBs under IS/IEC 60898-1, RCCBs under IS 12640-1, PVC cables under IS 694) and where it is not. The BIS licence portal sits behind a CAPTCHA. We do not bypass it, so licences are checked against a dated, clearly labelled snapshot and never reported as "verified with BIS".
+
+**Real nameplates.** Labels in the field are messy: HP and kW on one plate, 240/415 V, look-alike makes, ratings out of frame, glare and engraving. We read real public photos from [Hugging Face](https://huggingface.co/datasets/sergiudanstan/motor-nameplate), Wikimedia Commons, the Pompax and STRAHLEN datasets and published NRC records, transcribed samples by hand before scoring, and turned what broke into rules and tests ([sources](data/README.md)).
+
+**Papers.** Recent work on [budgeted evidence acquisition](https://arxiv.org/abs/2606.16667) asks a vision model to look again before abstaining, and [Loud and Clear](https://arxiv.org/abs/2610.21318) shows a relevant region plus its OCR helps a model use visual evidence. We built the narrow version for labels: crop an uncertain field from the privacy-processed photo, ask Haiku to re-read it, and accept the value only if a fresh Textract read of the crop supports it. It is an **opt-in experiment** (`EVIDENCE_RECHECK=1`). On three hard development photos it changed no verdict and added about $0.0034 per photo, so it stays off by default. [ColPali](https://arxiv.org/abs/2407.01449)-style page retrieval would help with large drawing sets, but we have no labelled retrieval benchmark to show a gain, so we have not added it. For setting the PASS threshold with a statistical guarantee we looked at [Learn then Test](https://arxiv.org/abs/2110.01052); it needs a far larger calibration set, so it is planned for Round 2.
+
+## The solution: what SiteParakh does
 
 1. **Capture.** A site engineer photographs the label and scans the room tag. Faces are blurred before the photo is stored or read.
 2. **Check.** SiteParakh reads the label fields, ties each value to words on the photo, and compares them with the PO line, approved submittal, approved-makes list, ISI licence rule and planned location.
@@ -103,7 +105,7 @@ The web app, REST API and MCP server call the same service and return the same P
 
 ![An MCP client running verify_item, get_ncr_draft, get_room_status and get_decision_log against the live endpoint](docs/img/mcp_client_live.png)
 
-## Honest numbers
+## Results: honest numbers
 
 ### All tests at a glance
 
@@ -140,9 +142,24 @@ We took **ten physical motor-nameplate photos** from a [public collection](https
 
 Across all ten photos: **0/20 false PASS** on the wrong-room and wrong-voltage cases, **0/10 false FAIL** on the matching cases, and 6 matching cases sent to review because evidence was missing or weak (for example, [050.jpg](https://huggingface.co/datasets/sergiudanstan/motor-nameplate/blob/main/050.jpg) at 0.57 confidence). **Scope:** the photos are real; the approvals and room tags are team-made samples, and we supplied the PO tag, so this measures reading and verification, not PO search or a real buyer's records.
 
-### Research we tried
+## For judges: the short version
 
-Recent work on [budgeted evidence acquisition](https://arxiv.org/abs/2606.16667) asks a vision model to look again before abstaining, and [Loud and Clear](https://arxiv.org/abs/2610.21318) shows a relevant region plus its OCR helps a model use visual evidence. We built the narrow version for labels: crop an uncertain field from the privacy-processed photo, ask Haiku to re-read it, and accept the value only if a fresh Textract read of the crop supports it. It is an **opt-in experiment** (`EVIDENCE_RECHECK=1`). On three hard development photos it changed no verdict and added about $0.0034 per photo, so it stays off by default. [ColPali](https://arxiv.org/abs/2407.01449)-style page retrieval would help with large drawing sets, but we have no labelled retrieval benchmark to show a gain, so we have not added it.
+| | |
+|---|---|
+| **Try it live** | **[dzmiyttaowyci.cloudfront.net](https://dzmiyttaowyci.cloudfront.net/#story)**: open *Walkthrough* for the wrong-floor chiller, or *Try a check* to upload your own label photo |
+| **Connect an agent** | `claude mcp add --transport http siteparakh https://dzmiyttaowyci.cloudfront.net/mcp` (15 tools) · [REST API docs](https://dzmiyttaowyci.cloudfront.net/docs) |
+| **See an agent use it** | `python -m examples.amber_calls_siteparakh`: an orchestrator standing in for Amber runs the chiller case end to end over MCP ([code](examples/amber_calls_siteparakh.py), [output](#an-agent-calling-siteparakh)) |
+| **Run it with no keys** | `pip install -r requirements.txt -r requirements-dev.txt`, then `OFFLINE=1 python -m pytest -q` (**212 passed**) and `OFFLINE=1 PRIVACY_PROVIDER=opencv uvicorn sightline.api:app` ([details](#run-it-yourself)) |
+| **Demo video and pitch deck** | Linked from our Devpost submission |
+
+**Where each judging criterion is answered**
+
+| Criterion | Evidence |
+|---|---|
+| **Accuracy** | 0 false PASS on 88 synthetic photos, including a held-out test set run once; 34/36 printed fields read correctly on hand-transcribed real nameplates, 0 wrong; 0 false PASS and 0 false FAIL in 30 real-photo decisions. With samples this small, the honest 95% upper bound on the false-PASS rate is **8.7%** ([how sure is "0 false PASS"?](eval/report.md#how-sure-is-0-false-pass)). |
+| **Customer value** | Every result names who does what next (hold, move, retake the photo, raise an NCR); a FAIL gets a non-conformance draft; a scanned room tag shows what belongs there; a site-walk recording becomes a decision log; good items become asset-register rows ([screens](#what-a-site-engineer-sees)). |
+| **Trustworthiness** | Each finding cites the photo region, PO row, submittal page, approved-makes row, licence record or recording moment. An OCR guard drops any value it cannot find on the photo. Uncertain or ambiguous items go to a person, who confirms every FAIL. Prompt injection on a label cannot produce a PASS (9/9 adversarial cases). |
+| **Build quality** | 212 offline tests with recorded model responses; every push to `main` runs them and then deploys to AWS. Models are named on every result: Claude Haiku 5.5 reads, Sonnet 5.5 retries weak reads. **$0.0039** and **5.6 s** median per check ([cost and latency](eval/report.md#cost-and-latency-per-check-live-equivalent)). |
 
 ## Run it yourself
 

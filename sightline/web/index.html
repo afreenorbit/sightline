@@ -13,6 +13,7 @@
 
 </head>
 <body>
+<a class="skip-link" href="#app">Skip to equipment check</a>
 <div class="top" id="top">
   <a class="logo" href="#" aria-label="SiteParakh, back to top"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="9" fill="#172C43"/><path d="M10 22Q10 10 20 10Q30 10 30 22M8 23h24" fill="#F2C94C" stroke="#F2C94C" stroke-width="3" stroke-linecap="round"/><path d="M15 29l4 3 7-6" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"/></svg>SiteParakh</a>
   <nav aria-label="Sections">
@@ -29,12 +30,14 @@
   <div class="sheet-frame">
     <div class="hero-grid">
       <div class="hero-copy">
+        <p class="eyebrow">Construction quality assurance</p>
         <h1 class="display" id="h1">Check what’s installed against what’s approved.</h1>
-        <p class="lede">Photograph the label. Check the item, make and location against approved records. See what matches, what needs attention, and the evidence behind every result.</p>
+        <p class="lede">One label photo. Check the equipment, approved make, ISI licence and location against project records. Get a clear decision, with evidence and a next action.</p>
         <div class="btns">
-          <a class="btn" href="#story">Follow the site story</a>
-          <a class="btn ghost" href="#app">Check equipment</a>
+          <a class="btn" href="#app">Check equipment <span aria-hidden="true">↗</span></a>
+          <a class="btn ghost" href="#story">Follow the site story</a>
         </div>
+        <p class="hero-principle">AI reads the label. Rules decide. A person has the last word.</p>
         <div class="scen" role="group" aria-label="Example checks">
           <button type="button" data-s="0" aria-pressed="true" style="--c:var(--red)"><i></i>Chiller on the wrong floor</button>
           <button type="button" data-s="1" aria-pressed="false" style="--c:var(--pass)"><i></i>Approved DG set</button>
@@ -57,10 +60,10 @@
     </div>
     <div class="tblock">
       <div class="tname"><span>Drawing</span><b>Install-time check</b><em>Equipment label against approved records</em></div>
-      <div><b>0 false PASS in 88 synthetic checks</b></div>
-      <div><b>9/9 attack labels stopped</b></div>
-      <div><b>5.6 s median</b></div>
-      <div><b>0.4¢ per check</b></div>
+      <div><b>0 false PASS</b><span>in 88 synthetic checks</span></div>
+      <div><b>9/9</b><span>attack labels stopped</span></div>
+      <div><b>5.6 s</b><span>median per check</span></div>
+      <div><b>0.4¢</b><span>per check</span></div>
       <div class="tsig"><span>Checked by</span><b>the rules, then a person</b></div>
     </div>
   </div>
@@ -309,6 +312,7 @@
 
 <section class="blk gridded" id="app">
   <div class="wrap console">
+    <p class="eyebrow">Inspection workspace</p>
     <h2 class="big">Check a label. See the proof.</h2>
     <p class="console-intro">Use your own photo, or pick a synthetic demo label. SiteParakh compares what it reads with the approved records and explains the result.</p>
     <p id="proj-name"></p>
@@ -317,7 +321,7 @@
       <span><b>2</b> Add a label photo or demo</span>
       <span><b>3</b> Read the decision and sources</span>
     </div>
-    <div class="tabs" id="tabs">
+    <div class="tabs" id="tabs" role="tablist" aria-label="Inspection tools">
       <button data-tab="check" class="on">Check item</button>
       <button data-tab="review">Review queue <span class="count" id="qcount" hidden></span></button>
       <button data-tab="register">Asset register</button>
@@ -353,23 +357,20 @@
             <select id="sample"><option value="">Choose a demo photo</option></select>
             <div class="pv" id="pv"><img id="preview" alt="selected photo"><div class="laser"></div></div>
             <div class="hint">Faces are blurred before the photo is stored or sent to a model.</div>
-            <button class="btn go" id="go">Check this item</button>
-            <ul class="progress" id="prog">
-              <li><span class="d"></span>Blurring faces (Rekognition)</li>
-              <li><span class="d"></span>Reading every word (Textract)</li>
-              <li><span class="d"></span>Reading fields (Claude)</li>
-              <li><span class="d"></span>Matching PO line and submittal</li>
-              <li><span class="d"></span>Make, ISI licence and location</li>
-            </ul>
+            <p class="input-message" id="photo-message" role="alert" hidden></p>
+            <button class="btn go" id="go" aria-describedby="photo-message">Check this item</button>
+            <div class="progress" id="prog" role="status">Check in progress. Reading the photo and comparing it with project records. Please keep this page open.</div>
           </div>
         </div>
-        <div id="result">
+        <div id="result" role="region" tabindex="-1" aria-label="Equipment check result">
           <div class="card empty-hero">
             <div>
               <div class="ring"><span class="logo" aria-hidden="true"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="9" fill="#172C43"/><path d="M10 22Q10 10 20 10Q30 10 30 22M8 23h24" fill="#F2C94C" stroke="#F2C94C" stroke-width="3" stroke-linecap="round"/><path d="M15 29l4 3 7-6" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"/></svg></span></div>
-              <h4>Start with an example.</h4>
-              <p>Pick a demo to see a decision, what it means on site, and the photo and records behind it. Demo labels are synthetic.</p>
+              <p class="eyebrow">Your next decision, backed by evidence</p>
+              <h4>Right item. Right place.</h4>
+              <p>Add a label photo, or run an example below. Each result shows the decision, what to do next, and the records behind it.</p>
               <div class="quick" id="quick"></div>
+              <p class="demo-note">Examples use clearly labelled synthetic photos and project records.</p>
             </div>
           </div>
         </div>
@@ -539,6 +540,7 @@ const FIELD_NAMES = {make:"Make",model:"Model",serial_no:"Serial no.",rated_curr
   vector_group:"Vector group",impedance_pct:"Impedance",cooling:"Cooling",year_of_manufacture:"Year",year_of_mfg:"Year of mfg",fuel:"Fuel",engine_model:"Engine",alternator_make:"Alternator make",
   dg_set:"DG set",mcb:"MCB",rccb:"RCCB",mccb:"MCCB",ups:"UPS",chiller:"Chiller",transformer:"Transformer",motor_pump:"Pump motor",cable:"Cable",other:"Item"};
 const fname = f => FIELD_NAMES[f] || String(f).replaceAll("_"," ");
+const reasonText = text => String(text).replace(/^([a-z][a-z_]*):/, (_, field) => fname(field) + ":");
 let PROJECT = null, PID = null, SAMPLES = [], FILE = null, STORY_RESULT = null;
 
 // ---------------------------------------------------------------- landing (motion lives in motion.js)
@@ -548,11 +550,22 @@ $("#mcp-url").textContent = location.origin + "/mcp";
 async function selectTab(name) {
   const b = $(`#tabs button[data-tab="${name}"]`);
   if (!b) return;
-  $$("#tabs button").forEach(x => x.classList.toggle("on", x === b));
+  $$("#tabs button").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-selected", String(x === b)); x.tabIndex = x === b ? 0 : -1; });
   $$(".tab").forEach(t => t.classList.toggle("on", t.id === "tab-" + name));
   await ({review: loadQueue, register: loadRegister, delivery: loadDelivery, room: loadRoom, walk: loadWalk, about: loadHealth})[name]?.();
 }
-$$("#tabs button").forEach(b => b.onclick = () => selectTab(b.dataset.tab));
+$$("#tabs button").forEach(b => {
+  b.id = "tool-" + b.dataset.tab; b.setAttribute("role", "tab");
+  b.setAttribute("aria-controls", "tab-" + b.dataset.tab);
+  b.setAttribute("aria-selected", String(b.classList.contains("on"))); b.tabIndex = b.classList.contains("on") ? 0 : -1;
+  const panel = $("#tab-" + b.dataset.tab); panel.setAttribute("role", "tabpanel"); panel.setAttribute("aria-labelledby", b.id);
+  b.onclick = () => selectTab(b.dataset.tab);
+  b.onkeydown = e => {
+    const tabs = $$("#tabs button"), i = tabs.indexOf(b);
+    const n = {ArrowRight: (i + 1) % tabs.length, ArrowLeft: (i + tabs.length - 1) % tabs.length, Home: 0, End: tabs.length - 1}[e.key];
+    if (n !== undefined) { e.preventDefault(); tabs[n].focus(); tabs[n].click(); }
+  };
+});
 $("#story-run").onclick = async () => {
   const i = SAMPLES.findIndex(s => s.label_id === "L31" && s.variant === "clean");
   if (i < 0) return;
@@ -620,7 +633,7 @@ async function shrink(file, max = 2000) {
     const c = document.createElement("canvas"); c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
     c.getContext("2d").drawImage(bmp, 0, 0, c.width, c.height);
     return await new Promise(r => c.toBlob(r, "image/jpeg", 0.9)); } catch { return file; } }
-function showPreview(src) { $("#preview").src = src; $("#pv").style.display = "block"; }
+function showPreview(src) { $("#preview").src = src; $("#pv").style.display = "block"; $("#photo-message").hidden = true; }
 $("#sample").onchange = () => { const s = SAMPLES[$("#sample").value]; if (!s) return; FILE = null;
   $("#drop-cam").classList.remove("has"); $("#drop-up").classList.remove("has");
   showPreview("/v1/samples/" + s.sample);
@@ -630,7 +643,7 @@ $("#sample").onchange = () => { const s = SAMPLES[$("#sample").value]; if (!s) r
 // ---------------------------------------------------------------- check
 $("#go").onclick = async () => {
   const s = SAMPLES[$("#sample").value];
-  if (!FILE && !s) { alert("Take or upload a photo, or choose a demo photo."); return; }
+  if (!FILE && !s) { $("#photo-message").textContent = "Add a label photo or choose a demo photo to start the check."; $("#photo-message").hidden = false; $("#sample").focus(); return; }
   const fd = new FormData();
   fd.append("project_id", PID);
   if (FILE) fd.append("file", await shrink(FILE), "photo.jpg"); else fd.append("sample", s.sample);
@@ -638,15 +651,15 @@ $("#go").onclick = async () => {
   if ($("#po").value) fd.append("po_id", $("#po").value);
   if ($("#line").value) fd.append("line", $("#line").value);
   const b = $("#go"); b.disabled = true; b.innerHTML = `<span class="spinner"></span> Checking…`;
-  $("#pv").classList.add("busy"); const steps = $$("#prog li"); $("#prog").classList.add("on");
-  steps.forEach(x => x.className = ""); let k = 0; steps[0].className = "run";
-  const t = setInterval(() => { if (k < steps.length - 1) { steps[k].className = "done"; k++; steps[k].className = "run"; } }, 1400);
-  try { const r = await api("/v1/verify", {method: "POST", body: fd}); steps.forEach(x => x.className = "done"); await sleep(250);
+  $("#pv").classList.add("busy"); $("#prog").classList.add("on");
+  $("#result").setAttribute("aria-busy", "true");
+  $("#result").innerHTML = `<div class="card pending-check"><span class="pending-icon" aria-hidden="true"></span><p class="eyebrow">Equipment verification</p><h3>Check in progress</h3><p>Reading the label and checking the supplied project records.</p><p class="hint">The decision and its sources will appear here when the check finishes.</p></div>`;
+  try { const r = await api("/v1/verify", {method: "POST", body: fd}); await sleep(250);
     if (s?.label_id === "L31") { STORY_RESULT = r; $("#story-review").textContent = r.review ? "See the human decision" : "Open human review"; }
     renderResult(r, $("#result")); refreshCount();
-    if (innerWidth < 980) $("#result").scrollIntoView({behavior: "smooth"}); }
-  catch (e) { $("#result").innerHTML = `<div class="verdict v-NEEDS_REVIEW"><div><div class="stamp">NOT CHECKED</div><div class="meta">${esc(e.message)}</div></div></div>`; }
-  finally { clearInterval(t); $("#pv").classList.remove("busy"); setTimeout(() => $("#prog").classList.remove("on"), 800); b.disabled = false; b.textContent = "Check this item"; }
+    if (innerWidth <= 980) { $("#result").scrollIntoView({behavior: "smooth"}); $("#result").focus({preventScroll: true}); } }
+  catch (e) { $("#result").innerHTML = `<div class="card check-error" role="alert"><p class="eyebrow">No decision produced</p><h3>This item has not been checked</h3><p>${esc(e.message)}</p><p class="hint">Your photo and selections are still here. Try “Check this item” again.</p></div>`; }
+  finally { $("#result").setAttribute("aria-busy", "false"); $("#pv").classList.remove("busy"); $("#prog").classList.remove("on"); b.disabled = false; b.textContent = "Check this item"; }
 };
 
 function evHtml(evs) {
@@ -674,33 +687,36 @@ function renderResult(r, el) {
   const human = r.review ? `<div class="banner">🧑‍⚖️ Human decision: ${pill(r.review.decision)} by <b>${esc(r.review.reviewer)}</b> · ${esc(r.review.decided_at.slice(0, 16).replace("T", " "))}${r.review.note ? " — " + esc(r.review.note) : ""}</div>` : "";
   const steps = r.next_steps || [];
   el.innerHTML = `
-  <div class="verdict v-${o.verdict}"><div><div class="stamp">${verdictWord}</div>
-    <div class="meta">${esc(fname(r.equipment_type))} · ${m.po_id ? esc(m.po_id + " line " + m.line) : "no PO line"}${m.submittal_id ? " · " + esc(m.submittal_id) : ""} · ${(r.latency_ms / 1000).toFixed(1)} s · $${r.cost_usd.toFixed(4)}</div></div>
-    ${gauge(o.confidence, o.verdict)}</div>
+  <div class="verdict v-${o.verdict}"><div class="verdict-copy"><p class="eyebrow">Equipment verification</p><div class="stamp">${verdictWord}</div>
+    <div class="meta"><b>${esc(fname(r.equipment_type))}</b> · ${m.po_id ? esc(m.po_id + " · line " + m.line) : "No matched PO line"}${m.submittal_id ? " · " + esc(m.submittal_id) : ""}</div>
+    </div>${gauge(o.confidence, o.verdict)}
+    ${o.reasons.length ? `<p class="decision-reason">${esc(reasonText(o.reasons[0]))}</p>` : ""}
+    <p class="review-state">${r.review ? "Human decision recorded below" : o.needs_human_review ? "Awaiting human review" : "Rule-based decision"}</p></div>
   ${human}
-  <div class="next">${esc(o.next_action)}</div>
-  ${steps.length ? `<div class="card action-card"><h3>What should happen next</h3>
-    <ol class="action-list">${steps.map(s => `<li class="${s.blocks_install ? "blocking" : ""}"><b>${esc(s.action.replaceAll("_", " "))} · ${esc(s.owner)}</b>
-      <p>${esc(s.instruction)}</p>${s.because ? `<small>${esc(s.because)}</small>` : ""}</li>`).join("")}</ol>
-    <div class="actions">${o.needs_human_review && !r.review ? `<button class="btn ghost" type="button" data-review>Open human review</button>` : ""}
-      ${o.verdict === "FAIL" ? `<button class="btn ghost" type="button" data-ncr="${esc(r.result_id)}">View NCR draft</button>` : ""}</div></div>` : ""}
+  <div class="next"><span class="next-label">Next action</span><span>${esc(o.next_action)}</span></div>
+  <div class="result-links"><span>Decision based on supplied project records</span><button class="linkish" type="button" data-evidence>View photo &amp; compared fields <span aria-hidden="true">↓</span></button></div>
   <div class="checks">
     <div class="chk"><div class="t">Identity</div><div class="s">${pill(m.status)}</div><div class="e">${esc(m.explanation)}</div></div>
     <div class="chk"><div class="t">Make</div><div class="s">${pill(mk.status, mk.status === "APPROVED_MAKE" ? "APPROVED" : mk.status === "UNAPPROVED_MAKE" ? "NOT APPROVED" : null)}</div><div class="e">${esc(mk.explanation)}<div class="ev">${evHtml(mk.evidence)}</div></div></div>
     <div class="chk"><div class="t">ISI / BIS licence</div><div class="s">${pill(c.lookup_status)}</div><div class="e">${esc(c.statement)}</div></div>
     <div class="chk"><div class="t">Location</div><div class="s">${pill(lc.status)}</div><div class="e">${esc(lc.explanation)}${[lc.scanned_location, lc.planned_location].filter(Boolean).length && lc.status !== "NOT_CHECKED" ? `<div class="ev">${[...new Set([lc.scanned_location, lc.planned_location].filter(Boolean))].map(x => `<a href="#" data-room="${esc(x)}">room status: ${esc(x)}</a>`).join(" · ")}</div>` : ""}</div></div>
   </div>
-  <div class="card"><div class="layout" style="grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr)">
-    <div><h3>Photo · faces blurred</h3>
+  ${steps.length ? `<div class="card action-card"><h3>What should happen next</h3>
+    <ol class="action-list">${steps.map(s => `<li class="${s.blocks_install ? "blocking" : ""}"><b>${esc(s.action.replaceAll("_", " "))} · ${esc(s.owner)}</b>
+      <p>${esc(s.instruction)}</p>${s.because ? `<small>${esc(s.because)}</small>` : ""}</li>`).join("")}</ol>
+    <div class="actions">${o.needs_human_review && !r.review ? `<button class="btn ghost" type="button" data-review>Open human review</button>` : ""}
+      ${o.verdict === "FAIL" ? `<button class="btn ghost" type="button" data-ncr="${esc(r.result_id)}">View NCR draft</button>` : ""}</div></div>` : ""}
+  <div class="card evidence-card"><div class="evidence-heading"><div><p class="eyebrow">Decision evidence</p><h3>Photo &amp; approved records</h3></div><span class="field-count">${fvs.length} compared fields</span></div><div class="layout evidence-layout" style="grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr)">
+    <div><h3>Label photo · faces blurred</h3>
       <div class="imgwrap"><img src="/v1/images/${esc(r.image_id)}" alt="label photo">
         ${boxes.map((x, n) => `<div class="box ${x.f.status}" data-i="${x.i}" style="animation-delay:${.15 + n * .06}s;left:${x.b.x * 100}%;top:${x.b.y * 100}%;width:${x.b.w * 100}%;height:${x.b.h * 100}%"><span>${esc(fname(x.f.field))}</span></div>`).join("")}
       </div>
-      <div class="hint">Tap a row to see where on the photo the value was read.</div>
-      <h3 style="margin-top:18px">Why</h3><ul class="reasons">${o.reasons.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+      <div class="hint">Select a field to highlight the words read on the photo.</div>
+      <h3 style="margin-top:18px">Why this decision</h3><ul class="reasons">${o.reasons.map(x => `<li>${esc(reasonText(x))}</li>`).join("")}</ul>
     </div>
     <div style="overflow-x:auto"><h3>Field by field</h3>
       <table class="ftab"><tr><th>Field</th><th>On the label</th><th>Approved</th><th>Result &amp; source</th></tr>
-      ${fvs.map((f, i) => `<tr class="f fv-${f.status}" data-i="${i}" style="animation-delay:${i * .04}s"><td><b>${esc(fname(f.field))}</b>${f.critical ? `<span class="pill p-crit">CRITICAL</span>` : ""}</td>
+      ${fvs.map((f, i) => `<tr class="f fv-${f.status}" data-i="${i}" style="animation-delay:${i * .04}s"><td><button type="button" class="field-focus" aria-pressed="false" aria-label="Highlight ${esc(fname(f.field))} on label photo">${esc(fname(f.field))}</button>${f.critical ? `<span class="pill p-crit">CRITICAL</span>` : ""}</td>
         <td class="val" data-l="On the label">${f.observed == null ? '<span class="grey">not readable</span>' : esc(f.observed)}</td>
         <td class="val" data-l="Approved">${esc(f.expected ?? "—")}</td>
         <td>${pill(f.status)} <span class="ev">${(f.confidence * 100).toFixed(0)}%</span><div class="ev">${esc(f.explanation)}</div><div class="ev" style="margin-top:3px">${evHtml(f.evidence)}</div></td></tr>`).join("")}
@@ -714,11 +730,13 @@ function renderResult(r, el) {
     <details><summary>Action log (every step)</summary><div class="ev logbox">loading…</div></details>
     <details><summary>Raw JSON</summary><pre class="doc">${esc(JSON.stringify(r, null, 2))}</pre></details>
   </div>`;
+  el.querySelector("[data-evidence]").onclick = () => { const card = el.querySelector(".evidence-card"); card.scrollIntoView({behavior: "smooth", block: "start"}); card.querySelector(".field-focus")?.focus({preventScroll: true}); };
   el.querySelectorAll("a[data-room]").forEach(a => a.onclick = ev => { ev.preventDefault(); goRoom(a.dataset.room); });
   window.SightlineMotion?.result(el, r);
   setTimeout(() => el.querySelectorAll(".gauge .fg").forEach(g => g.style.strokeDashoffset = g.dataset.off), document.body.classList.contains("shot") ? 0 : 80);
   el.querySelectorAll("tr.f").forEach(tr => tr.onclick = () => { const i = tr.dataset.i, on = !tr.classList.contains("sel");
     el.querySelectorAll("tr.f").forEach(t => t.classList.toggle("sel", on && t === tr));
+    el.querySelectorAll(".field-focus").forEach(b => b.setAttribute("aria-pressed", String(on && b.closest("tr") === tr)));
     el.querySelectorAll(".box").forEach(b => b.classList.toggle("hl", on && b.dataset.i === i)); });
   el.querySelectorAll("a[data-doc]").forEach(a => a.onclick = ev => { ev.preventDefault(); openDoc(a.dataset.doc); });
   el.querySelector("[data-review]")?.addEventListener("click", async () => { await selectTab("review"); $("#app").scrollIntoView({behavior: "smooth"}); });

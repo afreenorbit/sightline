@@ -298,47 +298,11 @@
     }), {threshold: .45}).observe(acc);
   }
 
-  // ------------------------------------------------------------ console: mark up a real result like a reviewer would
-  const RED = ["MISMATCH", "FAIL", "UNAPPROVED_MAKE", "WRONG_PLACE", "LISTED_INACTIVE", "UNMATCHED", "INVALID_FORMAT"];
-  const AMB = ["UNSURE", "NEEDS_REVIEW", "NOT_ON_LABEL", "AMBIGUOUS", "NOT_FOUND", "NOT_READ", "RESHOOT"];
-  const NOTE = {PASS: "fine to fit", FAIL: "hold it", NEEDS_REVIEW: "over to a person"};
-  let lastRes = null;
-  function cloudChecks(el) {
-    $$(".rcloud", el).forEach(n => n.parentNode.removeChild(n));
-    return $$(".chk", el).map(c => {
-      const p = $(".pill", c); if (!p) return null;
-      const st = ([...p.classList].find(k => k.startsWith("p-")) || "").slice(2);
-      const kind = RED.includes(st) ? "rcloud" : AMB.includes(st) ? "rcloud rev" : null;
-      return kind && c.offsetWidth ? cloudAround(c, el, 3, kind) : null;
-    }).filter(Boolean);
-  }
-  function result(el, r) {
-    lastRes = el;
-    if (getComputedStyle(el).position === "static") el.style.position = "relative";
-    const v = $(".verdict", el), st = $(".stamp", el), verdict = r && r.overall && r.overall.verdict;
-    if (st && NOTE[verdict]) { const n = document.createElement("span"); n.className = "vnote"; n.setAttribute("aria-hidden", "true");
-      n.textContent = NOTE[verdict]; st.after(n); }
-    $$("tr.fv-MISMATCH td.val:nth-child(2)", el).forEach(td => { td.innerHTML = `<span class="redu">${td.innerHTML}</span>`; });
-    const chks = $$(".chk", el); chks.forEach(c => c.style.animation = "none");   // measure clouds without the CSS rise offset
-    const clouds = cloudChecks(el);
-    if (!ANIM || document.body.classList.contains("shot") || !st) return;
-    st.style.animation = "none";
-    const t = G.timeline();
-    t.fromTo(st, {scale: 2.6, rotation: -16, opacity: 0}, {scale: 1, rotation: -4, opacity: 1, duration: .4, ease: "power4.in"})
-      .add(() => {                                    // the ink spreads as the stamp lands
-        const g = st.cloneNode(true); g.classList.add("stamp-ghost");
-        g.style.cssText = `left:${st.offsetLeft}px;top:${st.offsetTop}px;animation:none;margin:0`;
-        v.appendChild(g);
-        G.fromTo(g, {scale: 1, rotation: -4, opacity: .4}, {scale: 1.3, opacity: 0, duration: .55, ease: "power2.out",
-          onComplete: () => g.parentNode && g.parentNode.removeChild(g)});
-      })
-      .to(v, {x: 3, duration: .04, yoyo: true, repeat: 3, ease: "none", clearProps: "x"});
-    const note = $(".vnote", el);
-    if (note) t.fromTo(note, {clipPath: "inset(-40% 100% -40% 0)"}, {clipPath: "inset(-40% 0% -40% 0)", duration: .5, ease: "none"});
-    t.from(chks, {y: 10, opacity: 0, stagger: .07, duration: .35, clearProps: "transform,opacity"}, "-=.35");
-    clouds.forEach((c, i) => t.fromTo(c, drawFrom(c), {strokeDashoffset: 0, duration: .7, ease: "power1.inOut"}, i ? "<.15" : ">-.05"));
-    const u = $$(".redu", el);
-    if (u.length) t.fromTo(u, {"--u": 0}, {"--u": 1, stagger: .08, duration: .35, ease: "power1.out"}, "<");
+  // Results remain steady and readable; expressive drawing motion belongs to the landing page.
+  function result(el) {
+    if (!ANIM || document.body.classList.contains("shot")) return;
+    G.fromTo(el.querySelector(".verdict"), {y: 6, opacity: .85},
+      {y: 0, opacity: 1, duration: .22, clearProps: "transform,opacity"});
   }
   window.SightlineMotion = {result};
 
@@ -347,6 +311,5 @@
   addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => {
     if (tl) { tl.progress(1); tl.kill(); tl = null; } auto = false; build(cur); G && G.set(bar, {scaleX: 0});
     const c = placeTimelineCloud(); if (c && G) G.set(c, {strokeDashoffset: 0});
-    if (lastRes && lastRes.isConnected) cloudChecks(lastRes);
     placeWires(); }, 200); });
 })();

@@ -58,7 +58,7 @@ We ran this before deploying: `/healthz`, two `POST /v1/verify` calls (PASS for 
 
 ## Cost
 
-With no traffic, the only standing costs are a few cents a month: S3 storage, the ECR image (about 0.5 GB compressed) and one SSM parameter (free tier). Per check, the API spend is about $0.004 (see the main README), plus Lambda time of roughly 6 s × 2 GB ≈ $0.0002. Set an AWS Budget alert and an Anthropic Console spend limit before sharing the URL.
+With no traffic, the only standing costs are a few cents a month: S3 storage, the ECR image (about 0.5 GB compressed) and one SSM parameter (free tier). Per check, the API spend is about $0.004 (see the main README), plus Lambda time of roughly 6 s × 2 GB ≈ $0.0002. The Lambda has a reserved concurrency of 20 (`RESERVED_CONCURRENCY` in `deploy.py`), which caps how many requests, and so how many paid model calls, can run at once; a page load makes about eight short requests, so this stays well above normal use. Set an AWS Budget alert and an Anthropic Console spend limit before sharing the URL.
 
 ## Tear down
 

@@ -31,6 +31,7 @@ from botocore.exceptions import ClientError
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 NAME = "sightline"
 PARAM = "/sightline/anthropic_api_key"
+RESERVED_CONCURRENCY = 20
 CACHING_DISABLED = "4135ea2d-6df8-44a3-9df3-4b5a84be39ad"
 CACHING_OPTIMIZED = "658327ea-f89d-4fab-a63d-7e88639e58f6"
 ALL_VIEWER_EXCEPT_HOST = "b689b0a8-53d0-40ab-baf2-68738e2966ac"
@@ -197,6 +198,10 @@ def main() -> None:
                 raise
         log("created Lambda", NAME)
     lam.get_waiter("function_updated_v2").wait(FunctionName=NAME)
+    # Spend ceiling for a public URL: at most RESERVED_CONCURRENCY requests run at once, so paid model calls cannot
+    # fan out without limit. A page load makes about eight short requests, so the cap stays well above one visitor.
+    lam.put_function_concurrency(FunctionName=NAME, ReservedConcurrentExecutions=RESERVED_CONCURRENCY)
+    log("reserved concurrency", RESERVED_CONCURRENCY)
     logs = sess.client("logs")
     try:
         logs.create_log_group(logGroupName=f"/aws/lambda/{NAME}")

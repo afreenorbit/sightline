@@ -640,3 +640,4 @@ section.blk{padding-top:clamp(72px,7.5vw,108px);padding-bottom:clamp(72px,7.5vw,
 .room-sum span{display:inline-flex;align-items:center;gap:8px}
 .room-sum b{font:600 18px/1 'IBM Plex Mono',monospace}
 @media (max-width:640px){.room-t th:nth-child(3),.room-t td:nth-child(3),.room-t th:nth-child(7),.room-t td:nth-child(7),.room-t td:nth-child(2) .ev{display:none}}
+.chk .e a,.chk .ev a{white-space:normal;overflow-wrap:anywhere}

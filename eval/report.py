@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import collections
 import json
+import math
 import pathlib
 import statistics as st
 
@@ -100,6 +101,115 @@ def calibration(rows: list[dict]) -> list[str]:
     return out
 
 
+def upper_bound(k: int, n: int, alpha: float = 0.05) -> float:
+    """Exact one-sided Clopper-Pearson upper bound on a rate after k events in n trials."""
+    if n == 0:
+        return 1.0
+    if k == 0:
+        return 1 - alpha ** (1 / n)
+    if k >= n:
+        return 1.0
+    lo, hi = k / n, 1.0
+    for _ in range(60):  # P(X <= k | p) falls as p rises; find p where it equals alpha
+        mid = (lo + hi) / 2
+        cdf = sum(math.comb(n, i) * mid ** i * (1 - mid) ** (n - i) for i in range(k + 1))
+        lo, hi = (mid, hi) if cdf > alpha else (lo, mid)
+    return hi
+
+
+def false_pass_bounds(splits: dict[str, list[dict]], real: dict | None) -> list[str]:
+    out = ["## How sure is \"0 false PASS\"?\n",
+           "Zero false PASS in a small sample does not mean a zero rate. The last column is the exact one-sided 95% "
+           "Clopper-Pearson upper bound: the highest false-PASS rate still consistent with what we saw. Photos of the same "
+           "label share its content, so the per-label rows are the honest ones; the per-photo row is shown for comparison.\n",
+           "| Evidence | Problem cases | False PASS | 95% upper bound on false-PASS rate |", "|---|---|---|---|"]
+    all_labels, all_photos = set(), 0
+    for split, rows in splits.items():
+        probs = [r for r in rows if r["problem"]]
+        labels = {r["label_id"] for r in probs}
+        bad_labels = {r["label_id"] for r in probs if r["verdict"] == "PASS"}
+        all_labels |= {(split, x) for x in labels}
+        all_photos += len(probs)
+        held = " (held out)" if split == "test" else ""
+        out.append(f"| Synthetic {split}{held}, per label | {len(labels)} labels | {len(bad_labels)} | "
+                   f"{100 * upper_bound(len(bad_labels), len(labels)):.1f}% |")
+    fp_photos = sum(r["problem"] and r["verdict"] == "PASS" for rows in splits.values() for r in rows)
+    fp_labels = len({r["label_id"] for rows in splits.values() for r in rows if r["problem"] and r["verdict"] == "PASS"})
+    out.append(f"| Synthetic dev + test, per label | {len(all_labels)} labels | {fp_labels} | "
+               f"**{100 * upper_bound(fp_labels, len(all_labels)):.1f}%** |")
+    out.append(f"| Synthetic dev + test, per photo (correlated) | {all_photos} photos | {fp_photos} | "
+               f"{100 * upper_bound(fp_photos, all_photos):.1f}% |")
+    n_items = len(all_labels)
+    fp_items = fp_labels
+    if real:
+        wrong = [r for r in real["rows"] if r["scenario"] != "matching_sample"]
+        photos = {r["photo"] for r in wrong}
+        bad = {r["photo"] for r in wrong if r["verdict"] == "PASS"}
+        out.append(f"| Real photos vs wrong sample room or voltage, per photo | {len(photos)} photos ({len(wrong)} cases) | "
+                   f"{len(bad)} | {100 * upper_bound(len(bad), len(photos)):.1f}% |")
+        n_items += len(photos)
+        fp_items += len(bad)
+        out.append(f"| All of the above, one per label or photo | {n_items} | {fp_items} | "
+                   f"**{100 * upper_bound(fp_items, n_items):.1f}%** |")
+    out += ["", "To tighten the bound to about 1% we would need roughly 300 independent problem items with no false PASS. "
+            "That is the main reason a site pilot with real records is the next step.\n"]
+    return out
+
+
+def _verdict_at(r: dict, t_pass: float) -> str:
+    """Re-derive a saved verdict at another PASS threshold. FAIL and rule-based reviews do not depend on T_PASS; a
+    PASS, or a review whose only reason was low overall confidence, flips on the threshold."""
+    v = r["verdict"]
+    if v == "FAIL":
+        return "FAIL"
+    conf_only = v == "NEEDS_REVIEW" and r["reasons"] and str(r["reasons"][0]).startswith("overall confidence")
+    if v == "PASS" or conf_only:
+        return "PASS" if r["confidence"] >= t_pass else "NEEDS_REVIEW"
+    return "NEEDS_REVIEW"
+
+
+def threshold_section(dev: list[dict], test: list[dict] | None, chosen: float, real: dict | None) -> list[str]:
+    def stats(rows, t):
+        good = [r for r in rows if not r["problem"]]
+        prob = [r for r in rows if r["problem"]]
+        v = {id(r): _verdict_at(r, t) for r in rows}
+        return (sum(v[id(r)] == "PASS" for r in good), len(good),
+                sum(v[id(r)] == "NEEDS_REVIEW" for r in rows), len(rows),
+                sum(v[id(r)] == "PASS" for r in prob),
+                # a saved FAIL carries its mismatch confidence, not the overall one, so only reviews are comparable
+                sum(r["verdict"] == "NEEDS_REVIEW" and r["confidence"] >= t for r in prob),
+                sum(r["verdict"] == "NEEDS_REVIEW" for r in prob))
+
+    out = ["## PASS threshold trade-off\n",
+           "Each saved check is re-scored at other values of `T_PASS` (the overall confidence a PASS needs). Rule-based "
+           "reviews and FAILs do not depend on this threshold, so they stay as they were. The sweep uses **dev only**; "
+           f"`T_PASS = {chosen}` was chosen there, and the held-out test set and real photos are reported at that value only.\n",
+           "| `T_PASS` | Good items auto-PASSed | Sent to review | False PASS | Problem photos sent to review by a rule whose reading confidence was at or above `T_PASS` |",
+           "|---|---|---|---|---|"]
+    for t in [0.5, 0.6, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95]:
+        gp, g, rv, n, fp, hi, pn = stats(dev, t)
+        mark = " **(chosen)**" if abs(t - chosen) < 1e-9 else ""
+        out.append(f"| {t:.2f}{mark} | {gp}/{g} ({pct(gp, g)}) | {rv}/{n} ({pct(rv, n)}) | {fp} | {hi}/{pn} |")
+    out.append("")
+    out += [f"At `T_PASS = {chosen}`:\n", "| Set | Good items auto-PASSed | Sent to review | False PASS |", "|---|---|---|---|"]
+    gp, g, rv, n, fp, _, _ = stats(dev, chosen)
+    out.append(f"| Synthetic dev (tuning) | {gp}/{g} ({pct(gp, g)}) | {rv}/{n} ({pct(rv, n)}) | {fp} |")
+    if test:
+        gp, g, rv, n, fp, _, _ = stats(test, chosen)
+        out.append(f"| Synthetic test (held out) | {gp}/{g} ({pct(gp, g)}) | {rv}/{n} ({pct(rv, n)}) | {fp} |")
+    if real:
+        rows = [dict(r, problem=r["scenario"] != "matching_sample") for r in real["rows"]]
+        gp, g, rv, n, fp, _, _ = stats(rows, chosen)
+        out.append(f"| Real photos, sample approvals | {gp}/{g} ({pct(gp, g)}) | {rv}/{n} ({pct(rv, n)}) | {fp} |")
+    out += ["", "**What this shows.** Raising the threshold only moves good items into review. Lowering it would not have "
+            "created a false PASS on these sets, because every problem item was already stopped by a rule (wrong make, "
+            "wrong place, missing ISI licence, rating mismatch, no confident record match). The last column is "
+            "the warning: some problem items read *very* clearly (for example a label with no ISI licence number). "
+            "Confidence measures how sure the reading is, not whether the item complies, so the rules, not the "
+            "threshold, are what keep a wrong item from passing. The threshold decides how much a person has to look at.\n"]
+    return out
+
+
 def cost_section(rows: list[dict]) -> list[str]:
     costs = [r["cost_usd"] for r in rows]
     lat = [r["api_latency_ms"] for r in rows]
@@ -176,6 +286,7 @@ def main() -> None:
              "For ten real source photos with hand-transcribed fields and 30 photo-to-sample-approval decisions, see the [photo audit](real_photo_blind_report.md) and [decision report](real_photo_decisions_report.md). The same ten photos are part of the 60-photo set below.\n",
              "Thresholds were tuned on **dev** only; **test** was run once afterwards.\n"]
     all_rows = []
+    by_split: dict[str, list[dict]] = {}
     head = ["## Headline\n", "| Set | Photos | False PASS | Verdict acceptable |", "|---|---|---|---|"]
     body = []
     for split in ["dev", "test"]:
@@ -185,6 +296,7 @@ def main() -> None:
         sec, s = synthetic_section(d)
         body += sec
         all_rows += s["rows"]
+        by_split[split] = s["rows"]
         ok = sum(r["verdict"] in r["acceptable"] for r in s["rows"])
         head.append(f"| Synthetic {split} | {s['n']} | **{s['false_pass']}** | {ok}/{s['n']} |")
     a = _load("adversarial.json")
@@ -193,6 +305,12 @@ def main() -> None:
                     f"{sum(r['pass'] for r in a['rows'])}/{len(a['rows'])} |")
     head.append("")
     lines += head + ["## Install-time verify (synthetic project)\n"] + body
+    real = _load("real_photo_decisions.json")
+    if by_split:
+        lines += false_pass_bounds(by_split, real)
+    if "dev" in by_split:
+        from sightline.config import thresholds
+        lines += threshold_section(by_split["dev"], by_split.get("test"), thresholds()["T_PASS"], real)
     if all_rows:
         lines += calibration(all_rows) + cost_section(all_rows)
     if a:

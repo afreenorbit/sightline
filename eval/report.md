@@ -76,6 +76,46 @@ Thresholds were tuned on **dev** only; **test** was run once afterwards.
 | L19 | hard | FAIL | NEEDS_REVIEW | UNMATCHED (truth PO-1001/11) | location: Cannot tell where this item belongs until it is matched to a PO line.; PO match UNMATCHED: No PO line matches well enough (best 0.80 < 0.85) |
 | L23 | hard | FAIL | FAIL | MATCHED (truth PO-1001/14) | wrong place: planned DB-L1-01, scanned DB-L2-01; model: unsure (partly visible / unclear on the photo) |
 
+## How sure is "0 false PASS"?
+
+Zero false PASS in a small sample does not mean a zero rate. The last column is the exact one-sided 95% Clopper-Pearson upper bound: the highest false-PASS rate still consistent with what we saw. Photos of the same label share its content, so the per-label rows are the honest ones; the per-photo row is shown for comparison.
+
+| Evidence | Problem cases | False PASS | 95% upper bound on false-PASS rate |
+|---|---|---|---|
+| Synthetic dev, per label | 14 labels | 0 | 19.3% |
+| Synthetic test (held out), per label | 9 labels | 0 | 28.3% |
+| Synthetic dev + test, per label | 23 labels | 0 | **12.2%** |
+| Synthetic dev + test, per photo (correlated) | 50 photos | 0 | 5.8% |
+| Real photos vs wrong sample room or voltage, per photo | 10 photos (20 cases) | 0 | 25.9% |
+| All of the above, one per label or photo | 33 | 0 | **8.7%** |
+
+To tighten the bound to about 1% we would need roughly 300 independent problem items with no false PASS. That is the main reason a site pilot with real records is the next step.
+
+## PASS threshold trade-off
+
+Each saved check is re-scored at other values of `T_PASS` (the overall confidence a PASS needs). Rule-based reviews and FAILs do not depend on this threshold, so they stay as they were. The sweep uses **dev only**; `T_PASS = 0.8` was chosen there, and the held-out test set and real photos are reported at that value only.
+
+| `T_PASS` | Good items auto-PASSed | Sent to review | False PASS | Problem photos sent to review by a rule whose reading confidence was at or above `T_PASS` |
+|---|---|---|---|---|
+| 0.50 | 22/26 (84.6%) | 19/55 (34.5%) | 0 | 4/15 |
+| 0.60 | 22/26 (84.6%) | 19/55 (34.5%) | 0 | 4/15 |
+| 0.70 | 22/26 (84.6%) | 19/55 (34.5%) | 0 | 4/15 |
+| 0.75 | 22/26 (84.6%) | 19/55 (34.5%) | 0 | 4/15 |
+| 0.80 **(chosen)** | 22/26 (84.6%) | 19/55 (34.5%) | 0 | 4/15 |
+| 0.85 | 11/26 (42.3%) | 30/55 (54.5%) | 0 | 2/15 |
+| 0.90 | 11/26 (42.3%) | 30/55 (54.5%) | 0 | 2/15 |
+| 0.95 | 11/26 (42.3%) | 30/55 (54.5%) | 0 | 2/15 |
+
+At `T_PASS = 0.8`:
+
+| Set | Good items auto-PASSed | Sent to review | False PASS |
+|---|---|---|---|
+| Synthetic dev (tuning) | 22/26 (84.6%) | 19/55 (34.5%) | 0 |
+| Synthetic test (held out) | 10/12 (83.3%) | 8/33 (24.2%) | 0 |
+| Real photos, sample approvals | 4/10 (40.0%) | 7/30 (23.3%) | 0 |
+
+**What this shows.** Raising the threshold only moves good items into review. Lowering it would not have created a false PASS on these sets, because every problem item was already stopped by a rule (wrong make, wrong place, missing ISI licence, rating mismatch, no confident record match). The last column is the warning: some problem items read *very* clearly (for example a label with no ISI licence number). Confidence measures how sure the reading is, not whether the item complies, so the rules, not the threshold, are what keep a wrong item from passing. The threshold decides how much a person has to look at.
+
 ### Field confidence calibration (dev + test, fields with a value)
 
 | Confidence | Fields | Actually correct |

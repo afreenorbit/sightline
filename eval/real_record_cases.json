@@ -1,0 +1,42 @@
+{
+  "dataset": "public_real_record_decisions_v1",
+  "transcription_date": "2026-12-05",
+  "scope": "Hand-transcribed public documentary records. No original NRC valve photographs or approved GA drawing are published here. This is not a Sightline image or end-to-end verdict evaluation.",
+  "sources": {
+    "nrc_initial": "https://www.nrc.gov/regulations-legislation/reports-associated-with-events/part-21-reports/2000/2000150",
+    "nrc_update": "https://www.nrc.gov/regulations-legislation/reports-associated-with-events/part-21-reports/2000/2000151",
+    "nebb": "https://www.nebb.org/wp-content/uploads/2021/09/Panel_Discussion.pdf#page=18",
+    "doe": "https://www.energy.gov/sites/default/files/2023-09/UPDATED%20SEPT%2020%20-%20Slides%20from%20Transformer%20and%20Extended%20Product%20Systems%20Information%20Webinar%20Aug%209%202023.pdf#page=22"
+  },
+  "nrc": {
+    "event": "36931",
+    "po_id": "6040304",
+    "po_line": 2,
+    "part_number": "3990C-1-S4-MS-33-SC-SC-GS",
+    "sales_order": "119588N",
+    "location": "Hatch Electric Generating Plant; receiving inspection, not installed location",
+    "unit": "psig",
+    "records": [
+      {"serial": "B119588-2-1", "required": 250, "code_plate": 170, "nameplate": 170},
+      {"serial": "B119588-2-2", "required": 250, "code_plate": 170, "nameplate": 170},
+      {"serial": "B119588-2-3", "required": 250, "code_plate": 170, "nameplate": 170},
+      {"serial": "B119588-2-4", "required": 250, "code_plate": 170, "nameplate": 170},
+      {"serial": "B119588-2-5", "required": 250, "code_plate": 170, "nameplate": 170},
+      {"serial": "B119588-3-1", "required": 170, "code_plate": 250, "nameplate": 250},
+      {"serial": "B119588-3-2", "required": 170, "code_plate": 250, "nameplate": 250}
+    ],
+    "reported_resolution": "The NRC update says the valves' actual set pressures met the approved GA drawing, and replacement nameplates were verified to that drawing and installed with an Authorized Nuclear Inspector witnessing. It gives no serial-by-serial replacement plate readings."
+  },
+  "nebb": {
+    "asset_tag": "AHU-E-02",
+    "location": "Study Collection Level 2, room 118.37",
+    "documented_exception": "AHU fan for E02 does not match approved submittal",
+    "missing": ["fan nameplate photo", "approved fan submittal values", "specific mismatched field", "documented final disposition"]
+  },
+  "doe": {
+    "plate_example": "ABB transformer nameplate 99A440584",
+    "order_example": "City of Lompoc purchase order for transformers",
+    "documented_link_between_examples": false,
+    "missing": ["serial or line linking the examples", "project approval status", "installation location"]
+  }
+}

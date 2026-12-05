@@ -1,0 +1,104 @@
+{
+  "dataset": "public_real_record_decisions_v1",
+  "method": "Deterministic comparison of human-transcribed source table, not Sightline product execution",
+  "nrc_rows": [
+    {
+      "serial": "B119588-2-1",
+      "required_psig": 250,
+      "printed_nameplate_psig": 170,
+      "printed_code_plate_psig": 170,
+      "nameplate_comparison": "MISMATCH",
+      "code_plate_comparison": "MISMATCH",
+      "source": "https://www.nrc.gov/regulations-legislation/reports-associated-with-events/part-21-reports/2000/2000150",
+      "resolution_reported_by": "https://www.nrc.gov/regulations-legislation/reports-associated-with-events/part-21-reports/2000/2000151",
+      "replacement_plate_reading": null,
+      "replacement_plate_comparison": "NEEDS_REVIEW"
+    },
+    {
+      "serial": "B119588-2-2",
+      "required_psig": 250,
+      "printed_nameplate_psig": 170,
+      "printed_code_plate_psig": 170,
+      "nameplate_comparison": "MISMATCH",
+      "code_plate_comparison": "MISMATCH",
+      "source": "https://www.nrc.gov/regulations-legislation/reports-associated-with-events/part-21-reports/2000/2000150",
+      "resolution_reported_by": "https://www.nrc.gov/regulations-legislation/reports-associated-with-events/part-21-reports/2000/2000151",
+      "replacement_plate_reading": null,
+      "replacement_plate_comparison": "NEEDS_REVIEW"
+    },
+    {
+      "serial": "B119588-2-3",
+      "required_psig": 250,
+      "printed_nameplate_psig": 170,
+      "printed_code_plate_psig": 170,
+      "nameplate_comparison": "MISMATCH",
+      "code_plate_comparison": "MISMATCH",
+      "source": "https://www.nrc.gov/regulations-legislation/reports-associated-with-events/part-21-reports/2000/2000150",
+      "resolution_reported_by": "https://www.nrc.gov/regulations-legislation/reports-associated-with-events/part-21-reports/2000/2000151",
+      "replacement_plate_reading": null,
+      "replacement_plate_comparison": "NEEDS_REVIEW"
+    },
+    {
+      "serial": "B119588-2-4",
+      "required_psig": 250,
+      "printed_nameplate_psig": 170,
+      "printed_code_plate_psig": 170,
+      "nameplate_comparison": "MISMATCH",
+      "code_plate_comparison": "MISMATCH",
+      "source": "https://www.nrc.gov/regulations-legislation/reports-associated-with-events/part-21-reports/2000/2000150",
+      "resolution_reported_by": "https://www.nrc.gov/regulations-legislation/reports-associated-with-events/part-21-reports/2000/2000151",
+      "replacement_plate_reading": null,
+      "replacement_plate_comparison": "NEEDS_REVIEW"
+    },
+    {
+      "serial": "B119588-2-5",
+      "required_psig": 250,
+      "printed_nameplate_psig": 170,
+      "printed_code_plate_psig": 170,
+      "nameplate_comparison": "MISMATCH",
+      "code_plate_comparison": "MISMATCH",
+      "source": "https://www.nrc.gov/regulations-legislation/reports-associated-with-events/part-21-reports/2000/2000150",
+      "resolution_reported_by": "https://www.nrc.gov/regulations-legislation/reports-associated-with-events/part-21-reports/2000/2000151",
+      "replacement_plate_reading": null,
+      "replacement_plate_comparison": "NEEDS_REVIEW"
+    },
+    {
+      "serial": "B119588-3-1",
+      "required_psig": 170,
+      "printed_nameplate_psig": 250,
+      "printed_code_plate_psig": 250,
+      "nameplate_comparison": "MISMATCH",
+      "code_plate_comparison": "MISMATCH",
+      "source": "https://www.nrc.gov/regulations-legislation/reports-associated-with-events/part-21-reports/2000/2000150",
+      "resolution_reported_by": "https://www.nrc.gov/regulations-legislation/reports-associated-with-events/part-21-reports/2000/2000151",
+      "replacement_plate_reading": null,
+      "replacement_plate_comparison": "NEEDS_REVIEW"
+    },
+    {
+      "serial": "B119588-3-2",
+      "required_psig": 170,
+      "printed_nameplate_psig": 250,
+      "printed_code_plate_psig": 250,
+      "nameplate_comparison": "MISMATCH",
+      "code_plate_comparison": "MISMATCH",
+      "source": "https://www.nrc.gov/regulations-legislation/reports-associated-with-events/part-21-reports/2000/2000150",
+      "resolution_reported_by": "https://www.nrc.gov/regulations-legislation/reports-associated-with-events/part-21-reports/2000/2000151",
+      "replacement_plate_reading": null,
+      "replacement_plate_comparison": "NEEDS_REVIEW"
+    }
+  ],
+  "nrc_initial_mismatches": 7,
+  "nrc_reported_group_resolution": "The NRC update says the valves' actual set pressures met the approved GA drawing, and replacement nameplates were verified to that drawing and installed with an Authorized Nuclear Inspector witnessing. It gives no serial-by-serial replacement plate readings.",
+  "nebb": {
+    "asset_tag": "AHU-E-02",
+    "documented_exception": "AHU fan for E02 does not match approved submittal",
+    "comparison": "NEEDS_REVIEW",
+    "reason": "Published checklist states an exception but gives no plate image, approved values, or final disposition",
+    "source": "https://www.nebb.org/wp-content/uploads/2021/09/Panel_Discussion.pdf#page=18"
+  },
+  "doe": {
+    "comparison": "NEEDS_REVIEW",
+    "reason": "The slide presents separate examples, not a linked approved item and PO",
+    "source": "https://www.energy.gov/sites/default/files/2023-09/UPDATED%20SEPT%2020%20-%20Slides%20from%20Transformer%20and%20Extended%20Product%20Systems%20Information%20Webinar%20Aug%209%202023.pdf#page=22"
+  }
+}

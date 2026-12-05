@@ -46,9 +46,10 @@ This synthetic chiller label matches the approved model, but its scanned site ta
 | Pompax held-out subset | **60 images tested**; 27/30 labeled plates yielded fields, 27/30 labeled non-plates yielded none; [label caveats](eval/external_sources_report.md) |
 | STRAHLEN reviewed table | **1 licensed source image tested**; 7 correct fields, 2 correct abstentions, 1 unit error; [details](eval/external_sources_report.md) |
 | Public asset-record case studies | **5 real-photo reads** across DC HVAC, Metro switchgear and HOS compressors; the DC models linked to source asset rows, Metro exposed conflicting revisions, and a HOS model read disagreed with its listing; [full evidence and limits](eval/public_cases_report.md) |
+| Public real-record decision cases | **7/7 original valve plate-marking mismatches** reproduced from an NRC serial-level table; a signed AHU exception and unlinked DOE examples stay unresolved; **text records, not photo-to-PO product accuracy**; [source and replay](eval/real_record_report.md) |
 | Median check time | **5.6 s** in the recorded evaluation |
 
-The verification numbers are from a synthetic project, not a field deployment. The [four-source external evaluation](eval/external_sources_report.md) tests label reading and field emission. The [public asset-record cases](eval/public_cases_report.md) add real documents and locations but do not establish real PO or installation-site verdict accuracy. These tests exposed breaker and motor unit errors, an incorrect pole count, and a HOS model disagreement that need correction before relying on those fields.
+The verification numbers are from a synthetic project, not a field deployment. The [four-source external evaluation](eval/external_sources_report.md) tests label reading and field emission. The [public asset-record cases](eval/public_cases_report.md) add real documents and locations; the [NRC/NEBB/DOE record cases](eval/real_record_report.md) add documented decisions and missing-evidence checks. None establishes real-photo, real-PO installation-site verdict accuracy. These tests exposed breaker and motor unit errors, an incorrect pole count, and a HOS model disagreement that need correction before relying on those fields.
 
 ## Try the demo
 

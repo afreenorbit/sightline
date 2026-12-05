@@ -70,6 +70,16 @@ def test_document_typos_still_map(project):
     assert makes.check(project, "dg_set", "Kirlosker").status == "UNSURE"
 
 
+def test_unseen_make_can_match_an_exact_approved_name_without_a_fuzzy_guess():
+    from sightline.schemas import ApprovedMakes, Project, SourceRef
+
+    project = Project(project_id="new", name="new", approved_makes=[
+        ApprovedMakes(category="motor_pump", item="motor", makes=["MALMBERGS"],
+                      source=SourceRef(doc="sample_approved_makes.csv", row=1))])
+    assert makes.check(project, "motor_pump", "MALMBERGS").status == "APPROVED_MAKE"
+    assert makes.check(project, "motor_pump", "MALMBERG5").status != "APPROVED_MAKE"
+
+
 def _mcb(fields, project, **kw):
     def f(n, v, u=None):
         return ExtractedField(name=n, value=v, raw_text=v, unit=u, ocr_confidence=0.99, agreement=True, vision_confidence="high")

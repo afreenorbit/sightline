@@ -101,11 +101,11 @@ See [data/README.md](../data/README.md). In short:
 | Live AWS | https://dzmiyttaowyci.cloudfront.net: health, UI, hero video from S3, verify PASS (L07) and FAIL (L25 unapproved make), MCP `tools/list` + `verify_item` (L31 wrong place → FAIL), review queue, a never-seen photo checked live (Textract + Haiku, PASS, $0.003, 8.4 s), direct Lambda URL refused (403) | ✅ 3 Dec |
 | Manual QA | phone upload, camera capture, review flow, CSV export | ✅ locally (browser pane) |
 
-`OFFLINE=1 pytest -q tests` → **203 passed** (5 Dec: real-label-format, next-step / NCR / room, decision-log, real-record, real-photo scoring, and REST / MCP integration checks).
+`OFFLINE=1 pytest -q tests` → **204 passed** (5 Dec: real-label-format, next-step / NCR / room, decision-log, real-record, real-photo scoring, and REST / MCP integration checks).
 
 ## 8. Results (from `eval/report.md`)
 
-0 false PASS in dev (55) and held-out test (33) · FAIL precision 100% · planted problems caught 100% · good items auto-PASS 83–85% · review rate 24–35% · adversarial 9/9 · previously unaudited physical photo subset: 34/36 printed fields correct, two misses, four correct abstentions · other public-photo audits exposed unit and pole errors · $0.0039 and 5.6 s median per check.
+0 false PASS in dev (55) and held-out test (33) · FAIL precision 100% · planted problems caught 100% · good items auto-PASS 83–85% · review rate 24–35% · adversarial 9/9 · previously unaudited physical photo subset: 34/36 printed fields correct, two misses, four correct abstentions · 30 real-photo-to-sample-approval decision cases: 0 false PASS, 19 FAIL, 7 review, 4 PASS · other public-photo audits exposed unit and pole errors · $0.0039 and 5.6 s median per check.
 
 ## 9. Remaining work to submission
 
@@ -113,7 +113,7 @@ See [data/README.md](../data/README.md). In short:
 |---|---|---|---|
 | 1 | Deploy to AWS (`deploy/aws/deploy.py`), ap-south-1 → **https://dzmiyttaowyci.cloudfront.net** | Claude | ✅ 3 Dec |
 | 2 | Live smoke test (REST, MCP, UI, a never-seen photo) | Claude | ✅ 3 Dec |
-| 3 | GitHub repo [afreenorbit/sightline](https://github.com/afreenorbit/sightline) (public), pushed; offline suite currently passes 203 tests | team + Claude | ✅ 5 Dec |
+| 3 | GitHub repo [afreenorbit/sightline](https://github.com/afreenorbit/sightline) (public), pushed; offline suite currently passes 204 tests | team + Claude | ✅ 5 Dec |
 | 4 | Auto-deploy: every push to `main` → tests → live (`.github/workflows/deploy.yml`, OIDC role from `deploy/aws/github_oidc.py`) | Claude | ✅ 3 Dec: role created, workflow live; see the Actions tab |
 | 4b | AWS console screenshots (Lambda, CloudFront, DynamoDB items, CloudWatch log) into `docs/img/` + README | team (needs console sign-in) | ⏳ |
 | 4c | Team names and affiliations in the README and Devpost | team | ⏳ |

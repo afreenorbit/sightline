@@ -82,6 +82,14 @@ def check(project: Project, category: str, observed_make: Optional[str]) -> Make
     if canon and canon in approved_canon:
         return MakeCheck(status="APPROVED_MAKE", observed_make=observed_make, canonical_make=canon, approved_makes=entry.makes,
                          evidence=ev, explanation=f"'{observed_make}' is {canon}, which is on the approved list (row {entry.source.row}).")
+    # New projects can approve makes absent from our alias file. An exact name on both the
+    # physical label and the approved list is sufficient; never extend this to fuzzy matches
+    # or to document-side typo aliases (for example Kirlosker for Kirloskar).
+    exact = next((m for m in entry.makes if canonical(m, "document") is None and _k(m) == _k(observed_make)), None)
+    if canon is None and exact:
+        return MakeCheck(status="APPROVED_MAKE", observed_make=observed_make, canonical_make=exact,
+                         approved_makes=entry.makes, evidence=ev,
+                         explanation=f"'{observed_make}' exactly matches the approved-makes list (row {entry.source.row}).")
     if canon is None:
         near = looks_like(observed_make, list(approved_canon))   # real brand names, not document typos
         if near:

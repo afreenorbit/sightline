@@ -1,0 +1,763 @@
+{
+  "description": "Real photos through offline OCR/reader replay and deterministic verification against explicitly sample approvals and locations.",
+  "sample_approvals_not_historical": true,
+  "counts": {
+    "matching_sample": {
+      "PASS": 4,
+      "FAIL": 0,
+      "NEEDS_REVIEW": 6
+    },
+    "wrong_sample_room": {
+      "PASS": 0,
+      "FAIL": 10,
+      "NEEDS_REVIEW": 0
+    },
+    "wrong_sample_voltage": {
+      "PASS": 0,
+      "FAIL": 9,
+      "NEEDS_REVIEW": 1
+    }
+  },
+  "rows": [
+    {
+      "photo": "050.jpg",
+      "image_sha256": "b1f2bc3030d2f2635afe6bd98bef726f48c579c70e63df9af923c66a7f3334ee",
+      "scenario": "matching_sample",
+      "verdict": "NEEDS_REVIEW",
+      "confidence": 0.5738,
+      "reasons": [
+        "overall confidence 0.57 below 0.8"
+      ],
+      "match": "MATCHED",
+      "make": "APPROVED_MAKE",
+      "location": "RIGHT_PLACE",
+      "voltage": "MATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "050.jpg",
+      "image_sha256": "b1f2bc3030d2f2635afe6bd98bef726f48c579c70e63df9af923c66a7f3334ee",
+      "scenario": "wrong_sample_room",
+      "verdict": "FAIL",
+      "confidence": 0.85,
+      "reasons": [
+        "wrong place: planned ROOM-A, scanned ROOM-B"
+      ],
+      "match": "MATCHED",
+      "make": "APPROVED_MAKE",
+      "location": "WRONG_PLACE",
+      "voltage": "MATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "050.jpg",
+      "image_sha256": "b1f2bc3030d2f2635afe6bd98bef726f48c579c70e63df9af923c66a7f3334ee",
+      "scenario": "wrong_sample_voltage",
+      "verdict": "NEEDS_REVIEW",
+      "confidence": 0.5738,
+      "reasons": [
+        "rated_voltage_v: label 208-230/460 vs approved 110 (low confidence 0.64)",
+        "model not confirmed against the submittal"
+      ],
+      "match": "MATCHED",
+      "make": "APPROVED_MAKE",
+      "location": "RIGHT_PLACE",
+      "voltage": "MISMATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "015.jpg",
+      "image_sha256": "1af24ce712867e86023aef6c519fa3f5674a5ea85cd8fa303387402a4b674779",
+      "scenario": "matching_sample",
+      "verdict": "PASS",
+      "confidence": 0.8946,
+      "reasons": [
+        "3 critical fields match the approved submittal",
+        "make MALMBERGS is approved",
+        "right place"
+      ],
+      "match": "MATCHED",
+      "make": "APPROVED_MAKE",
+      "location": "RIGHT_PLACE",
+      "voltage": "MATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "015.jpg",
+      "image_sha256": "1af24ce712867e86023aef6c519fa3f5674a5ea85cd8fa303387402a4b674779",
+      "scenario": "wrong_sample_room",
+      "verdict": "FAIL",
+      "confidence": 0.85,
+      "reasons": [
+        "wrong place: planned ROOM-A, scanned ROOM-B"
+      ],
+      "match": "MATCHED",
+      "make": "APPROVED_MAKE",
+      "location": "WRONG_PLACE",
+      "voltage": "MATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "015.jpg",
+      "image_sha256": "1af24ce712867e86023aef6c519fa3f5674a5ea85cd8fa303387402a4b674779",
+      "scenario": "wrong_sample_voltage",
+      "verdict": "FAIL",
+      "confidence": 0.9998,
+      "reasons": [
+        "rated_voltage_v: label V 230/400 vs approved 110",
+        "model not confirmed against the submittal"
+      ],
+      "match": "MATCHED",
+      "make": "APPROVED_MAKE",
+      "location": "RIGHT_PLACE",
+      "voltage": "MISMATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "079.jpg",
+      "image_sha256": "0df4b1a79066279a1e040ed47871bfd1c6ee8d4e3615ddad2c2ae0375145ee09",
+      "scenario": "matching_sample",
+      "verdict": "NEEDS_REVIEW",
+      "confidence": 0.8016,
+      "reasons": [
+        "make check unsure: The make could not be read from the photo (or was not confirmed by OCR).",
+        "make not confirmed against the submittal",
+        "model not confirmed against the submittal"
+      ],
+      "match": "MATCHED",
+      "make": "UNSURE",
+      "location": "RIGHT_PLACE",
+      "voltage": "MATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-sonnet-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "079.jpg",
+      "image_sha256": "0df4b1a79066279a1e040ed47871bfd1c6ee8d4e3615ddad2c2ae0375145ee09",
+      "scenario": "wrong_sample_room",
+      "verdict": "FAIL",
+      "confidence": 0.85,
+      "reasons": [
+        "wrong place: planned ROOM-A, scanned ROOM-B",
+        "make check unsure: The make could not be read from the photo (or was not confirmed by OCR).",
+        "make not confirmed against the submittal",
+        "model not confirmed against the submittal"
+      ],
+      "match": "MATCHED",
+      "make": "UNSURE",
+      "location": "WRONG_PLACE",
+      "voltage": "MATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-sonnet-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "079.jpg",
+      "image_sha256": "0df4b1a79066279a1e040ed47871bfd1c6ee8d4e3615ddad2c2ae0375145ee09",
+      "scenario": "wrong_sample_voltage",
+      "verdict": "FAIL",
+      "confidence": 0.9954,
+      "reasons": [
+        "rated_voltage_v: label VOLTS 208-230/460 vs approved 110",
+        "make check unsure: The make could not be read from the photo (or was not confirmed by OCR).",
+        "make not confirmed against the submittal",
+        "model not confirmed against the submittal"
+      ],
+      "match": "MATCHED",
+      "make": "UNSURE",
+      "location": "RIGHT_PLACE",
+      "voltage": "MISMATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-sonnet-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "076.jpg",
+      "image_sha256": "4c6edd0831229db0082daf47cab7720f5948ceb83cdfd4e5ff26feda8e2f6421",
+      "scenario": "matching_sample",
+      "verdict": "PASS",
+      "confidence": 0.8944,
+      "reasons": [
+        "3 critical fields match the approved submittal",
+        "make CHIN-CHO ELECTRICALS is approved",
+        "right place"
+      ],
+      "match": "MATCHED",
+      "make": "APPROVED_MAKE",
+      "location": "RIGHT_PLACE",
+      "voltage": "MATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "076.jpg",
+      "image_sha256": "4c6edd0831229db0082daf47cab7720f5948ceb83cdfd4e5ff26feda8e2f6421",
+      "scenario": "wrong_sample_room",
+      "verdict": "FAIL",
+      "confidence": 0.85,
+      "reasons": [
+        "wrong place: planned ROOM-A, scanned ROOM-B"
+      ],
+      "match": "MATCHED",
+      "make": "APPROVED_MAKE",
+      "location": "WRONG_PLACE",
+      "voltage": "MATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "076.jpg",
+      "image_sha256": "4c6edd0831229db0082daf47cab7720f5948ceb83cdfd4e5ff26feda8e2f6421",
+      "scenario": "wrong_sample_voltage",
+      "verdict": "FAIL",
+      "confidence": 0.9996,
+      "reasons": [
+        "rated_voltage_v: label 380/660 vs approved 110",
+        "model not confirmed against the submittal"
+      ],
+      "match": "MATCHED",
+      "make": "APPROVED_MAKE",
+      "location": "RIGHT_PLACE",
+      "voltage": "MISMATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "053.jpg",
+      "image_sha256": "dd9129b6c5dce145b607dd2b57bf0140b9f69c7f023cd673b14a601547a82267",
+      "scenario": "matching_sample",
+      "verdict": "NEEDS_REVIEW",
+      "confidence": 0.8012,
+      "reasons": [
+        "model not confirmed against the submittal",
+        "not seen on the photo: phases (no model number, so every approved rating must be read)"
+      ],
+      "match": "MATCHED",
+      "make": "APPROVED_MAKE",
+      "location": "RIGHT_PLACE",
+      "voltage": "MATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "053.jpg",
+      "image_sha256": "dd9129b6c5dce145b607dd2b57bf0140b9f69c7f023cd673b14a601547a82267",
+      "scenario": "wrong_sample_room",
+      "verdict": "FAIL",
+      "confidence": 0.85,
+      "reasons": [
+        "wrong place: planned ROOM-A, scanned ROOM-B",
+        "model not confirmed against the submittal",
+        "not seen on the photo: phases (no model number, so every approved rating must be read)"
+      ],
+      "match": "MATCHED",
+      "make": "APPROVED_MAKE",
+      "location": "WRONG_PLACE",
+      "voltage": "MATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "053.jpg",
+      "image_sha256": "dd9129b6c5dce145b607dd2b57bf0140b9f69c7f023cd673b14a601547a82267",
+      "scenario": "wrong_sample_voltage",
+      "verdict": "FAIL",
+      "confidence": 0.995,
+      "reasons": [
+        "rated_voltage_v: label 400/690 vs approved 110",
+        "model not confirmed against the submittal",
+        "not seen on the photo: phases (no model number, so every approved rating must be read)"
+      ],
+      "match": "MATCHED",
+      "make": "APPROVED_MAKE",
+      "location": "RIGHT_PLACE",
+      "voltage": "MISMATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "020.jpg",
+      "image_sha256": "4286fdb46ce17fa939e5ef4e74f3bf059b8caf16a29ef60da84c02e4e30a13f8",
+      "scenario": "matching_sample",
+      "verdict": "PASS",
+      "confidence": 0.8691,
+      "reasons": [
+        "3 critical fields match the approved submittal",
+        "make CG Power is approved",
+        "right place",
+        "BIS licence CM/L-7800028417: not found"
+      ],
+      "match": "MATCHED",
+      "make": "APPROVED_MAKE",
+      "location": "RIGHT_PLACE",
+      "voltage": "MATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "020.jpg",
+      "image_sha256": "4286fdb46ce17fa939e5ef4e74f3bf059b8caf16a29ef60da84c02e4e30a13f8",
+      "scenario": "wrong_sample_room",
+      "verdict": "FAIL",
+      "confidence": 0.85,
+      "reasons": [
+        "wrong place: planned ROOM-A, scanned ROOM-B"
+      ],
+      "match": "MATCHED",
+      "make": "APPROVED_MAKE",
+      "location": "WRONG_PLACE",
+      "voltage": "MATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "020.jpg",
+      "image_sha256": "4286fdb46ce17fa939e5ef4e74f3bf059b8caf16a29ef60da84c02e4e30a13f8",
+      "scenario": "wrong_sample_voltage",
+      "verdict": "FAIL",
+      "confidence": 0.9714,
+      "reasons": [
+        "rated_voltage_v: label VOLT: 415±10% vs approved 110",
+        "model not confirmed against the submittal"
+      ],
+      "match": "MATCHED",
+      "make": "APPROVED_MAKE",
+      "location": "RIGHT_PLACE",
+      "voltage": "MISMATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "042.jpg",
+      "image_sha256": "d42c129c5f1497f85f0bfdffd3fb4561deedd3f654c1c5f5a1d660de360341d3",
+      "scenario": "matching_sample",
+      "verdict": "NEEDS_REVIEW",
+      "confidence": 0.7188,
+      "reasons": [
+        "overall confidence 0.72 below 0.8"
+      ],
+      "match": "MATCHED",
+      "make": "APPROVED_MAKE",
+      "location": "RIGHT_PLACE",
+      "voltage": "MATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "042.jpg",
+      "image_sha256": "d42c129c5f1497f85f0bfdffd3fb4561deedd3f654c1c5f5a1d660de360341d3",
+      "scenario": "wrong_sample_room",
+      "verdict": "FAIL",
+      "confidence": 0.85,
+      "reasons": [
+        "wrong place: planned ROOM-A, scanned ROOM-B"
+      ],
+      "match": "MATCHED",
+      "make": "APPROVED_MAKE",
+      "location": "WRONG_PLACE",
+      "voltage": "MATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "042.jpg",
+      "image_sha256": "d42c129c5f1497f85f0bfdffd3fb4561deedd3f654c1c5f5a1d660de360341d3",
+      "scenario": "wrong_sample_voltage",
+      "verdict": "FAIL",
+      "confidence": 0.8034,
+      "reasons": [
+        "rated_voltage_v: label 50Hz V 220- 240 / 380-415 Y A vs approved 110",
+        "model not confirmed against the submittal"
+      ],
+      "match": "MATCHED",
+      "make": "APPROVED_MAKE",
+      "location": "RIGHT_PLACE",
+      "voltage": "MISMATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "047.jpg",
+      "image_sha256": "78ab8978d56f0a9d4b12ca500521956d2dd9b57137ca90bb0289c8d71f63066d",
+      "scenario": "matching_sample",
+      "verdict": "NEEDS_REVIEW",
+      "confidence": 0.8938,
+      "reasons": [
+        "make: unsure (read by the vision model but NOT confirmed by OCR, so not reported)",
+        "make check unsure: The make could not be read from the photo (or was not confirmed by OCR).",
+        "make not confirmed against the submittal",
+        "model not confirmed against the submittal"
+      ],
+      "match": "MATCHED",
+      "make": "UNSURE",
+      "location": "RIGHT_PLACE",
+      "voltage": "MATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "047.jpg",
+      "image_sha256": "78ab8978d56f0a9d4b12ca500521956d2dd9b57137ca90bb0289c8d71f63066d",
+      "scenario": "wrong_sample_room",
+      "verdict": "FAIL",
+      "confidence": 0.85,
+      "reasons": [
+        "wrong place: planned ROOM-A, scanned ROOM-B",
+        "make: unsure (read by the vision model but NOT confirmed by OCR, so not reported)",
+        "make check unsure: The make could not be read from the photo (or was not confirmed by OCR).",
+        "make not confirmed against the submittal",
+        "model not confirmed against the submittal"
+      ],
+      "match": "MATCHED",
+      "make": "UNSURE",
+      "location": "WRONG_PLACE",
+      "voltage": "MATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "047.jpg",
+      "image_sha256": "78ab8978d56f0a9d4b12ca500521956d2dd9b57137ca90bb0289c8d71f63066d",
+      "scenario": "wrong_sample_voltage",
+      "verdict": "FAIL",
+      "confidence": 0.999,
+      "reasons": [
+        "rated_voltage_v: label VOLTS 230/460 vs approved 110",
+        "make: unsure (read by the vision model but NOT confirmed by OCR, so not reported)",
+        "make check unsure: The make could not be read from the photo (or was not confirmed by OCR).",
+        "make not confirmed against the submittal",
+        "model not confirmed against the submittal"
+      ],
+      "match": "MATCHED",
+      "make": "UNSURE",
+      "location": "RIGHT_PLACE",
+      "voltage": "MISMATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "04.jpg",
+      "image_sha256": "12a76080cd528b4dac3ffb224a1b522b5d90db2f99d8d2289fdbbea053f9f1a5",
+      "scenario": "matching_sample",
+      "verdict": "PASS",
+      "confidence": 0.8931,
+      "reasons": [
+        "3 critical fields match the approved submittal",
+        "make CROWN TRITON is approved",
+        "right place"
+      ],
+      "match": "MATCHED",
+      "make": "APPROVED_MAKE",
+      "location": "RIGHT_PLACE",
+      "voltage": "MATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "04.jpg",
+      "image_sha256": "12a76080cd528b4dac3ffb224a1b522b5d90db2f99d8d2289fdbbea053f9f1a5",
+      "scenario": "wrong_sample_room",
+      "verdict": "FAIL",
+      "confidence": 0.85,
+      "reasons": [
+        "wrong place: planned ROOM-A, scanned ROOM-B"
+      ],
+      "match": "MATCHED",
+      "make": "APPROVED_MAKE",
+      "location": "WRONG_PLACE",
+      "voltage": "MATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "04.jpg",
+      "image_sha256": "12a76080cd528b4dac3ffb224a1b522b5d90db2f99d8d2289fdbbea053f9f1a5",
+      "scenario": "wrong_sample_voltage",
+      "verdict": "FAIL",
+      "confidence": 0.9982,
+      "reasons": [
+        "rated_voltage_v: label 460V vs approved 110",
+        "model not confirmed against the submittal"
+      ],
+      "match": "MATCHED",
+      "make": "APPROVED_MAKE",
+      "location": "RIGHT_PLACE",
+      "voltage": "MISMATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "080.jpg",
+      "image_sha256": "6f713a2c14431ccc595ed05ded39b1f1095a852b1b27d150272011bcb88ab3a0",
+      "scenario": "matching_sample",
+      "verdict": "NEEDS_REVIEW",
+      "confidence": 0.7239,
+      "reasons": [
+        "make: unsure (partly visible / unclear on the photo)",
+        "make check unsure: The make could not be read from the photo (or was not confirmed by OCR).",
+        "make not confirmed against the submittal",
+        "model not confirmed against the submittal"
+      ],
+      "match": "MATCHED",
+      "make": "UNSURE",
+      "location": "RIGHT_PLACE",
+      "voltage": "MATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "080.jpg",
+      "image_sha256": "6f713a2c14431ccc595ed05ded39b1f1095a852b1b27d150272011bcb88ab3a0",
+      "scenario": "wrong_sample_room",
+      "verdict": "FAIL",
+      "confidence": 0.85,
+      "reasons": [
+        "wrong place: planned ROOM-A, scanned ROOM-B",
+        "make: unsure (partly visible / unclear on the photo)",
+        "make check unsure: The make could not be read from the photo (or was not confirmed by OCR).",
+        "make not confirmed against the submittal",
+        "model not confirmed against the submittal"
+      ],
+      "match": "MATCHED",
+      "make": "UNSURE",
+      "location": "WRONG_PLACE",
+      "voltage": "MATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    },
+    {
+      "photo": "080.jpg",
+      "image_sha256": "6f713a2c14431ccc595ed05ded39b1f1095a852b1b27d150272011bcb88ab3a0",
+      "scenario": "wrong_sample_voltage",
+      "verdict": "FAIL",
+      "confidence": 0.8091,
+      "reasons": [
+        "rated_voltage_v: label 230/400 vs approved 110",
+        "make: unsure (partly visible / unclear on the photo)",
+        "make check unsure: The make could not be read from the photo (or was not confirmed by OCR).",
+        "make not confirmed against the submittal",
+        "model not confirmed against the submittal"
+      ],
+      "match": "MATCHED",
+      "make": "UNSURE",
+      "location": "RIGHT_PLACE",
+      "voltage": "MISMATCH",
+      "source_types": [
+        "document",
+        "photo"
+      ],
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ],
+      "cached": true
+    }
+  ]
+}

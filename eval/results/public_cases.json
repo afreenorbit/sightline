@@ -1,0 +1,230 @@
+{
+  "kind": "public_report_cases",
+  "rows": [
+    {
+      "case_id": "dc_roof",
+      "source_pdf": "dc_facility.pdf",
+      "pdf_page": 102,
+      "image": "extracted/dc_facility_p102_4_rgb.jpg",
+      "image_sha256": "10ebe0615aec7a2f17e4d893476ac539350153f50d5134a624b854fc9a4a42a3",
+      "reading_id": "rd_20261205_f7e6afc5",
+      "equipment_type": "ac_unit",
+      "fields": [
+        {
+          "name": "make",
+          "value": "MITSUBISHI ELECTRIC CORPORATION",
+          "raw_text": "MITSUBISHI ELECTRIC CORPORATION",
+          "unit": null,
+          "guarded": false
+        },
+        {
+          "name": "model",
+          "value": "PUY-A12NHA4",
+          "raw_text": "PUY-A12NHA4",
+          "unit": null,
+          "guarded": false
+        },
+        {
+          "name": "refrigerant",
+          "value": "R410A",
+          "raw_text": "REFRIGERANT R410A",
+          "unit": null,
+          "guarded": false
+        }
+      ],
+      "unclear_fields": [
+        "serial_no",
+        "rated_voltage_v",
+        "phases",
+        "frequency_hz",
+        "rated_current_a",
+        "refrigerant"
+      ],
+      "cost_usd": 0.004369,
+      "latency_ms": 10211,
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ]
+    },
+    {
+      "case_id": "dc_room",
+      "source_pdf": "dc_facility.pdf",
+      "pdf_page": 103,
+      "image": "extracted/dc_facility_p103_4_rgb.jpg",
+      "image_sha256": "8f5aca8adbf94a58028ba4ec981180ff57f3375d2e4d6ce76fc6815c0cd71e40",
+      "reading_id": "rd_20261205_513083ac",
+      "equipment_type": "ac_unit",
+      "fields": [
+        {
+          "name": "make",
+          "value": "MITSUBISHI ELECTRIC CORPORATION",
+          "raw_text": "MITSUBISHI ELECTRIC CORPORATION",
+          "unit": null,
+          "guarded": false
+        },
+        {
+          "name": "model",
+          "value": "PKA-A12HA4",
+          "raw_text": "MODEL PKA-A12HA4",
+          "unit": null,
+          "guarded": false
+        },
+        {
+          "name": "serial_no",
+          "value": "18A02367D",
+          "raw_text": "18A02367D",
+          "unit": null,
+          "guarded": false
+        },
+        {
+          "name": "rated_voltage_v",
+          "value": "208/230",
+          "raw_text": "UNIT SUPPLY 208/230 1 60",
+          "unit": "V",
+          "guarded": false
+        },
+        {
+          "name": "phases",
+          "value": "1",
+          "raw_text": "1",
+          "unit": null,
+          "guarded": false
+        },
+        {
+          "name": "frequency_hz",
+          "value": "60",
+          "raw_text": "60",
+          "unit": "Hz",
+          "guarded": false
+        },
+        {
+          "name": "refrigerant",
+          "value": "R410A",
+          "raw_text": "REFRIGERANT R410A DESIGN PRESSURE 550 PSIG",
+          "unit": null,
+          "guarded": false
+        }
+      ],
+      "unclear_fields": [
+        "rated_current_a"
+      ],
+      "cost_usd": 0.002968,
+      "latency_ms": 2913,
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ]
+    },
+    {
+      "case_id": "metro_switchgear",
+      "source_pdf": "metro_investigation.pdf",
+      "pdf_page": 59,
+      "image": "extracted/metro_switchgear_crop.jpg",
+      "image_sha256": "59a72ccada957f2fb7ef51d03d229f71a2d36a0fc805ab24d8b3c5e4dbe18c54",
+      "reading_id": "rd_20261205_72baeb25",
+      "equipment_type": "panel",
+      "fields": [
+        {
+          "name": "model",
+          "value": "SGP600/150AS/100RP",
+          "raw_text": "SGP600/150AS/100RP",
+          "unit": null,
+          "guarded": false
+        }
+      ],
+      "unclear_fields": [
+        "breaking_capacity_ka",
+        "rated_current_a"
+      ],
+      "cost_usd": 0.004723,
+      "latency_ms": 6731,
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ]
+    },
+    {
+      "case_id": "hos_plate_4404",
+      "source_pdf": "HOS listing 9743",
+      "pdf_page": null,
+      "image": "hos/4404.jpg",
+      "image_sha256": "9e6b03024fc018dd6d0611599adba2f4ed8c6c69ef1ef78b165fd06e51251c94",
+      "reading_id": "rd_20261205_4a183b1a",
+      "equipment_type": "chiller",
+      "fields": [
+        {
+          "name": "make",
+          "value": "GRAM REFRIGERATION",
+          "raw_text": "GRAM REFRIGERATION",
+          "unit": null,
+          "guarded": false
+        },
+        {
+          "name": "model",
+          "value": "SC 6100",
+          "raw_text": "SC 6100",
+          "unit": null,
+          "guarded": false
+        },
+        {
+          "name": "year_of_mfg",
+          "value": "1986",
+          "raw_text": "1986",
+          "unit": null,
+          "guarded": false
+        }
+      ],
+      "unclear_fields": [
+        "refrigerant",
+        "serial_no",
+        "model",
+        "year_of_mfg",
+        "make"
+      ],
+      "cost_usd": 0.010693,
+      "latency_ms": 6833,
+      "models_used": [
+        "amazon-textract",
+        "claude-sonnet-5-5"
+      ]
+    },
+    {
+      "case_id": "hos_plate_6714",
+      "source_pdf": "HOS listing 9743",
+      "pdf_page": null,
+      "image": "hos/6714.jpg",
+      "image_sha256": "73b77bb38573b1a5afd708ab3b4ed776341800856387ba93031599a578c2bf1d",
+      "reading_id": "rd_20261205_d8f26b6d",
+      "equipment_type": "chiller",
+      "fields": [
+        {
+          "name": "make",
+          "value": "GRAM REFRIGERATION",
+          "raw_text": "GRAM REFRIGERATION",
+          "unit": null,
+          "guarded": false
+        },
+        {
+          "name": "year_of_mfg",
+          "value": "1996",
+          "raw_text": "1996",
+          "unit": null,
+          "guarded": false
+        }
+      ],
+      "unclear_fields": [
+        "model",
+        "serial_no",
+        "speed_rpm",
+        "rated_voltage_v"
+      ],
+      "cost_usd": 0.010158,
+      "latency_ms": 6801,
+      "models_used": [
+        "amazon-textract",
+        "claude-sonnet-5-5"
+      ]
+    }
+  ]
+}

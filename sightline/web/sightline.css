@@ -706,7 +706,6 @@ select,input[type=text]{min-height:46px;font-size:16px;border:1px solid #9AAAB0;
 .verdict.v-NEEDS_REVIEW{border-left-color:var(--rev-ink);background:linear-gradient(110deg,#FFF8E8,#fff 65%)}
 .verdict-copy{min-width:0}
 .verdict .eyebrow{font-size:10px;color:var(--ink-2);margin-bottom:9px}
-.verdict .stamp{padding:0;border:0;border-radius:0;transform:none;animation:none;font-size:clamp(29px,3.3vw,42px);font-weight:700;line-height:1.12;letter-spacing:-.02em;mix-blend-mode:normal}
 .v-NEEDS_REVIEW .stamp{color:var(--rev-ink)}
 .verdict .meta{margin-top:12px;font-size:13px;line-height:1.5;overflow-wrap:anywhere}
 .decision-reason{grid-column:1/-1;margin:10px 0 0;font-size:14px;line-height:1.5;font-weight:500;overflow-wrap:anywhere}

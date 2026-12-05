@@ -1,0 +1,432 @@
+{
+  "source": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate-labels",
+  "method": "Manual visual transcription of four predefined fields on 2026-12-05 before opening the corresponding saved model outputs. Multi-rating plates accept either coherent printed rating row. Unclear or unprinted means the reader should abstain.",
+  "selection": "Seed 20261205 sampled ten previously unaudited rows from the 60 saved public reads; seed 20261206 sampled ten more from the remaining rows. Retained ten physical plate photographs and excluded ten diagrams or editorial graphics before looking at their reader outputs.",
+  "excluded_non_photos": [
+    "012.jpg",
+    "083.jpg",
+    "074.jpg",
+    "05.jpg",
+    "064.jpg",
+    "078.jpg",
+    "049.jpg",
+    "054.jpg",
+    "017.jpg",
+    "039.jpg"
+  ],
+  "counts": {
+    "correct_value": 34,
+    "missed_field": 2,
+    "wrong_value": 0,
+    "correct_abstention": 4,
+    "unsupported_value": 0
+  },
+  "rows": [
+    {
+      "file": "050.jpg",
+      "sha256": "e7e9bef586fc95f0de0db080bcd8de691cbb3cb6d111a19457f3230fa7716c33",
+      "fields": [
+        {
+          "field": "manufacturer",
+          "truth": [
+            "EMERSON"
+          ],
+          "read": "EMERSON",
+          "status": "correct_value"
+        },
+        {
+          "field": "voltage",
+          "truth": [
+            "208-230/460",
+            "190/380"
+          ],
+          "read": "208-230/460",
+          "status": "correct_value"
+        },
+        {
+          "field": "rpm",
+          "truth": [
+            "1740",
+            "1475"
+          ],
+          "read": "1740",
+          "status": "correct_value"
+        },
+        {
+          "field": "phase",
+          "truth": [
+            "3"
+          ],
+          "read": "3",
+          "status": "correct_value"
+        }
+      ],
+      "cost_usd": 0.003061,
+      "api_latency_ms": 5661
+    },
+    {
+      "file": "015.jpg",
+      "sha256": "34173815f60b270926bcf6dd84814840f97cc767a0441ebab82fe6293f3b6664",
+      "fields": [
+        {
+          "field": "manufacturer",
+          "truth": [
+            "MALMBERGS"
+          ],
+          "read": "MALMBERGS",
+          "status": "correct_value"
+        },
+        {
+          "field": "voltage",
+          "truth": [
+            "230/400"
+          ],
+          "read": "230/400",
+          "status": "correct_value"
+        },
+        {
+          "field": "rpm",
+          "truth": [
+            "2730"
+          ],
+          "read": "2730",
+          "status": "correct_value"
+        },
+        {
+          "field": "phase",
+          "truth": [
+            "3"
+          ],
+          "read": "THREE-PHASE",
+          "status": "correct_value"
+        }
+      ],
+      "cost_usd": 0.003014,
+      "api_latency_ms": 9095
+    },
+    {
+      "file": "079.jpg",
+      "sha256": "fa5c132da7e35a8b6513955b3131d23edbf47ac28a02c9e368789c1be6402346",
+      "fields": [
+        {
+          "field": "manufacturer",
+          "truth": [],
+          "read": null,
+          "status": "correct_abstention"
+        },
+        {
+          "field": "voltage",
+          "truth": [
+            "208-230/460",
+            "190/380"
+          ],
+          "read": "208-230/460",
+          "status": "correct_value"
+        },
+        {
+          "field": "rpm",
+          "truth": [
+            "1780",
+            "1470"
+          ],
+          "read": "1780",
+          "status": "correct_value"
+        },
+        {
+          "field": "phase",
+          "truth": [],
+          "read": null,
+          "status": "correct_abstention"
+        }
+      ],
+      "cost_usd": 0.013155,
+      "api_latency_ms": 10780
+    },
+    {
+      "file": "076.jpg",
+      "sha256": "ad943db5d0283f4031a82ab9b821c1acb2b88003e8ab297b294e90fb7048c8a0",
+      "fields": [
+        {
+          "field": "manufacturer",
+          "truth": [
+            "CHIN-CHO ELECTRICALS"
+          ],
+          "read": "Chin-Cho Electricals",
+          "status": "correct_value"
+        },
+        {
+          "field": "voltage",
+          "truth": [
+            "380/660"
+          ],
+          "read": "380/660",
+          "status": "correct_value"
+        },
+        {
+          "field": "rpm",
+          "truth": [
+            "1475"
+          ],
+          "read": "1475",
+          "status": "correct_value"
+        },
+        {
+          "field": "phase",
+          "truth": [
+            "3"
+          ],
+          "read": "3",
+          "status": "correct_value"
+        }
+      ],
+      "cost_usd": 0.003035,
+      "api_latency_ms": 4646
+    },
+    {
+      "file": "053.jpg",
+      "sha256": "82040c5a28cddc9ddbb3f44bd7fcd15b817411cefd895de8c7bb4360d5a6e31f",
+      "fields": [
+        {
+          "field": "manufacturer",
+          "truth": [
+            "HOYER"
+          ],
+          "read": "HOYER",
+          "status": "correct_value"
+        },
+        {
+          "field": "voltage",
+          "truth": [
+            "400/690",
+            "480/830"
+          ],
+          "read": "400/690",
+          "status": "correct_value"
+        },
+        {
+          "field": "rpm",
+          "truth": [
+            "1460",
+            "1750"
+          ],
+          "read": "1460",
+          "status": "correct_value"
+        },
+        {
+          "field": "phase",
+          "truth": [
+            "3"
+          ],
+          "read": null,
+          "status": "missed_field"
+        }
+      ],
+      "cost_usd": 0.003342,
+      "api_latency_ms": 8290
+    },
+    {
+      "file": "020.jpg",
+      "sha256": "16c705233f29d35716710ab7f0eb494d842f4e3463749a39aee61f0bb5a4201f",
+      "fields": [
+        {
+          "field": "manufacturer",
+          "truth": [
+            "CG POWER AND INDUSTRIAL SOLUTIONS LTD"
+          ],
+          "read": "CG Power and Industrial Solutions Ltd",
+          "status": "correct_value"
+        },
+        {
+          "field": "voltage",
+          "truth": [
+            "415±10%",
+            "415"
+          ],
+          "read": "415±10%",
+          "status": "correct_value"
+        },
+        {
+          "field": "rpm",
+          "truth": [
+            "1410"
+          ],
+          "read": "1410",
+          "status": "correct_value"
+        },
+        {
+          "field": "phase",
+          "truth": [
+            "3"
+          ],
+          "read": "3 PHASE",
+          "status": "correct_value"
+        }
+      ],
+      "cost_usd": 0.003534,
+      "api_latency_ms": 8258
+    },
+    {
+      "file": "042.jpg",
+      "sha256": "739cf3baec243b056efa715ecdc3455a02323177ef298bdb55045fe659c737df",
+      "fields": [
+        {
+          "field": "manufacturer",
+          "truth": [
+            "ALFRED IMHOF AG"
+          ],
+          "read": "ALFRED IMHOF AG",
+          "status": "correct_value"
+        },
+        {
+          "field": "voltage",
+          "truth": [
+            "220-240/380-415",
+            "240-266/415-460"
+          ],
+          "read": "220-240 / 380-415",
+          "status": "correct_value"
+        },
+        {
+          "field": "rpm",
+          "truth": [
+            "1420"
+          ],
+          "read": "1420",
+          "status": "correct_value"
+        },
+        {
+          "field": "phase",
+          "truth": [
+            "3"
+          ],
+          "read": "3",
+          "status": "correct_value"
+        }
+      ],
+      "cost_usd": 0.003126,
+      "api_latency_ms": 5067
+    },
+    {
+      "file": "047.jpg",
+      "sha256": "2c79a8da083828d44556a15c06a9b44d67ac75e6f4a58ea737400f46f581c663",
+      "fields": [
+        {
+          "field": "manufacturer",
+          "truth": [
+            "BALDOR RELIANCE"
+          ],
+          "read": null,
+          "status": "missed_field"
+        },
+        {
+          "field": "voltage",
+          "truth": [
+            "230/460"
+          ],
+          "read": "230/460",
+          "status": "correct_value"
+        },
+        {
+          "field": "rpm",
+          "truth": [
+            "1785"
+          ],
+          "read": "1785",
+          "status": "correct_value"
+        },
+        {
+          "field": "phase",
+          "truth": [
+            "3"
+          ],
+          "read": "3",
+          "status": "correct_value"
+        }
+      ],
+      "cost_usd": 0.003059,
+      "api_latency_ms": 4495
+    },
+    {
+      "file": "04.jpg",
+      "sha256": "b06d808be34a924023725cfa297ee7c8aa3b3cc7ca688adf026929c011446761",
+      "fields": [
+        {
+          "field": "manufacturer",
+          "truth": [
+            "CROWN TRITON",
+            "HYUNDAI"
+          ],
+          "read": "Crown Triton",
+          "status": "correct_value"
+        },
+        {
+          "field": "voltage",
+          "truth": [
+            "460",
+            "380"
+          ],
+          "read": "460",
+          "status": "correct_value"
+        },
+        {
+          "field": "rpm",
+          "truth": [
+            "1185",
+            "985"
+          ],
+          "read": "1185",
+          "status": "correct_value"
+        },
+        {
+          "field": "phase",
+          "truth": [
+            "3"
+          ],
+          "read": "3",
+          "status": "correct_value"
+        }
+      ],
+      "cost_usd": 0.003171,
+      "api_latency_ms": 6041
+    },
+    {
+      "file": "080.jpg",
+      "sha256": "22c4ad440fef83b9a350ede758986b3c298b5330efe90226ad33204438644c11",
+      "fields": [
+        {
+          "field": "manufacturer",
+          "truth": [],
+          "read": null,
+          "status": "correct_abstention"
+        },
+        {
+          "field": "voltage",
+          "truth": [
+            "230/400",
+            "240/415",
+            "280/480"
+          ],
+          "read": "230/400",
+          "status": "correct_value"
+        },
+        {
+          "field": "rpm",
+          "truth": [
+            "1430",
+            "1720"
+          ],
+          "read": "1430",
+          "status": "correct_value"
+        },
+        {
+          "field": "phase",
+          "truth": [],
+          "read": null,
+          "status": "correct_abstention"
+        }
+      ],
+      "cost_usd": 0.003501,
+      "api_latency_ms": 9233
+    }
+  ]
+}

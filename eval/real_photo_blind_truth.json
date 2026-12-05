@@ -1,0 +1,18 @@
+{
+  "source": "https://huggingface.co/datasets/sergiudanstan/motor-nameplate-labels",
+  "selection": "Seed 20261205 sampled ten previously unaudited rows from the 60 saved public reads; seed 20261206 sampled ten more from the remaining rows. Retained ten physical plate photographs and excluded ten diagrams or editorial graphics before looking at their reader outputs.",
+  "method": "Manual visual transcription of four predefined fields on 2026-12-05 before opening the corresponding saved model outputs. Multi-rating plates accept either coherent printed rating row. Unclear or unprinted means the reader should abstain.",
+  "excluded_non_photos": ["012.jpg", "083.jpg", "074.jpg", "05.jpg", "064.jpg", "078.jpg", "049.jpg", "054.jpg", "017.jpg", "039.jpg"],
+  "cases": [
+    {"file": "050.jpg", "manufacturer": ["EMERSON"], "voltage": ["208-230/460", "190/380"], "rpm": ["1740", "1475"], "phase": ["3"]},
+    {"file": "015.jpg", "manufacturer": ["MALMBERGS"], "voltage": ["230/400"], "rpm": ["2730"], "phase": ["3"]},
+    {"file": "079.jpg", "manufacturer": [], "voltage": ["208-230/460", "190/380"], "rpm": ["1780", "1470"], "phase": []},
+    {"file": "076.jpg", "manufacturer": ["CHIN-CHO ELECTRICALS"], "voltage": ["380/660"], "rpm": ["1475"], "phase": ["3"]},
+    {"file": "053.jpg", "manufacturer": ["HOYER"], "voltage": ["400/690", "480/830"], "rpm": ["1460", "1750"], "phase": ["3"]},
+    {"file": "020.jpg", "manufacturer": ["CG POWER AND INDUSTRIAL SOLUTIONS LTD"], "voltage": ["415±10%", "415"], "rpm": ["1410"], "phase": ["3"]},
+    {"file": "042.jpg", "manufacturer": ["ALFRED IMHOF AG"], "voltage": ["220-240/380-415", "240-266/415-460"], "rpm": ["1420"], "phase": ["3"]},
+    {"file": "047.jpg", "manufacturer": ["BALDOR RELIANCE"], "voltage": ["230/460"], "rpm": ["1785"], "phase": ["3"]},
+    {"file": "04.jpg", "manufacturer": ["CROWN TRITON", "HYUNDAI"], "voltage": ["460", "380"], "rpm": ["1185", "985"], "phase": ["3"]},
+    {"file": "080.jpg", "manufacturer": [], "voltage": ["230/400", "240/415", "280/480"], "rpm": ["1430", "1720"], "phase": []}
+  ]
+}

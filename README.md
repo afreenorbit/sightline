@@ -42,6 +42,7 @@ This synthetic chiller label matches the approved model, but its scanned site ta
 |---|---|
 | Install-time checks on 88 synthetic photos | **0 false PASS** observed across dev and held-out test |
 | Adversarial labels | **9/9** handled without a false PASS |
+| Pre-transcribed real equipment photos | **34/36** visible fields read correctly on ten previously unaudited physical plate photos; **2 misses, 0 wrong values, 4/4 correct abstentions**; [selection and per-photo evidence](eval/real_photo_blind_report.md) |
 | Three hand-audited real equipment photos | **14 correct values, 1 correct abstention, 2 misses, 3 wrong fields**; [see the errors and source photos](eval/commons_report.md) |
 | Pompax held-out subset | **60 images tested**; 27/30 labeled plates yielded fields, 27/30 labeled non-plates yielded none; [label caveats](eval/external_sources_report.md) |
 | STRAHLEN reviewed table | **1 licensed source image tested**; 7 correct fields, 2 correct abstentions, 1 unit error; [details](eval/external_sources_report.md) |
@@ -49,7 +50,7 @@ This synthetic chiller label matches the approved model, but its scanned site ta
 | Public real-record decision cases | **7/7 original valve plate-marking mismatches** reproduced from an NRC serial-level table; a signed AHU exception and unlinked DOE examples stay unresolved; **text records, not photo-to-PO product accuracy**; [source and replay](eval/real_record_report.md) |
 | Median check time | **5.6 s** in the recorded evaluation |
 
-The verification numbers are from a synthetic project, not a field deployment. The [four-source external evaluation](eval/external_sources_report.md) tests label reading and field emission. The [public asset-record cases](eval/public_cases_report.md) add real documents and locations; the [NRC/NEBB/DOE record cases](eval/real_record_report.md) add documented decisions and missing-evidence checks. None establishes real-photo, real-PO installation-site verdict accuracy. These tests exposed breaker and motor unit errors, an incorrect pole count, and a HOS model disagreement that need correction before relying on those fields.
+The verification numbers are from a synthetic project, not a field deployment. The [pre-transcribed photo check](eval/real_photo_blind_report.md) is reader-only and deliberately small. The [four-source external evaluation](eval/external_sources_report.md) tests label reading and field emission. The [public asset-record cases](eval/public_cases_report.md) add real documents and locations; the [NRC/NEBB/DOE record cases](eval/real_record_report.md) add documented decisions and missing-evidence checks. None establishes real-photo, real-PO installation-site verdict accuracy. These tests exposed breaker and motor unit errors, an incorrect pole count, and a HOS model disagreement that need correction before relying on those fields.
 
 ## Try the demo
 

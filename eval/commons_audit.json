@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-05",
+  "method": "Manual transcription of visible markings before comparing with the recorded live /v1/read outputs. A wrong value includes a number assigned to the wrong field or unit. Ambiguous generator serial text is not scored.",
+  "photos": [
+    {
+      "file": "Motor_Nameplate.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Motor_Nameplate.jpg",
+      "author": "tony_duell",
+      "license": "CC BY 2.0",
+      "fields": {
+        "make": {"truth": "ELECTROLUX", "outcome": "correct"},
+        "model": {"truth": "KER 4 (TYP = type)", "outcome": "correct"},
+        "rated_voltage_v": {"truth": "110", "outcome": "missed_abstain", "note": "Guard suppressed the model's 110 V read."},
+        "serial_no": {"truth": "2501202", "outcome": "correct"}
+      },
+      "equipment_type": "other",
+      "equipment_type_note": "Motor pictured, but reader classified it as other."
+    },
+    {
+      "file": "Circuit_breaker_10amps.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_breaker_10amps.jpg",
+      "author": "Nogo",
+      "license": "Public domain",
+      "fields": {
+        "make": {"truth": "ABL SURSUM", "outcome": "wrong", "note": "Read ABLOSURSUM; the logo between ABL and SURSUM was treated as a letter."},
+        "model": {"truth": "1B.10", "outcome": "missed_abstain", "note": "Printed on both breakers but not returned as a model."},
+        "trip_curve": {"truth": "B", "outcome": "correct"},
+        "rated_current_a": {"truth": "10", "outcome": "correct"},
+        "rated_voltage_v": {"truth": "240/415", "outcome": "correct"},
+        "breaking_capacity_ka": {"truth": "10 (10000 A)", "outcome": "wrong", "note": "Reported 10000 with unit kA, a factor-of-1000 unit error."},
+        "poles": {"truth": "not printed", "outcome": "wrong", "note": "Reported 3 from the printed 3 below 10000; two separate single-pole breakers are pictured."},
+        "is_standard": {"truth": "not printed", "outcome": "correct_abstain", "note": "VDE symbol is present; no IS standard number is printed."}
+      }
+    },
+    {
+      "file": "Generator_Nameplate_PF_Percent.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Generator_Nameplate_PF_Percent.JPG",
+      "author": "Wtshymanski",
+      "license": "CC BY-SA 3.0",
+      "fields": {
+        "make": {"truth": "Canadian Westinghouse", "outcome": "correct", "note": "Westinghouse is the distinctive make; Canadian is part of the company name."},
+        "rated_power_kva": {"truth": "62200", "outcome": "correct"},
+        "rated_voltage_v": {"truth": "14400", "outcome": "correct"},
+        "rated_current_a": {"truth": "2494", "outcome": "correct"},
+        "power_factor": {"truth": "90%", "outcome": "correct"},
+        "phases": {"truth": "3", "outcome": "correct"},
+        "frequency_hz": {"truth": "60", "outcome": "correct"},
+        "speed_rpm": {"truth": "128.6", "outcome": "correct"}
+      },
+      "excluded": ["serial_no: final characters are visually ambiguous"]
+    }
+  ]
+}

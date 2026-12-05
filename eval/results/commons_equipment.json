@@ -1,0 +1,187 @@
+{
+  "kind": "commons_equipment",
+  "rows": [
+    {
+      "file": "Motor_Nameplate.jpg",
+      "sha256": "3e1d9520af96ee9a9b7937a12e08e82a25297b8f305715ae708408a5dc108a4c",
+      "reading_id": "rd_20261205_326c9b66",
+      "equipment_type": "other",
+      "fields": [
+        {
+          "name": "make",
+          "value": "ELECTROLUX",
+          "raw_text": "ELECTROLUX",
+          "unit": null,
+          "guarded": false
+        },
+        {
+          "name": "model",
+          "value": "TYP KER 4",
+          "raw_text": "TYP KER 4",
+          "unit": null,
+          "guarded": false
+        },
+        {
+          "name": "rated_voltage_v",
+          "value": null,
+          "raw_text": "V 110",
+          "unit": "V",
+          "guarded": true
+        },
+        {
+          "name": "serial_no",
+          "value": "2501202",
+          "raw_text": "2501202",
+          "unit": null,
+          "guarded": false
+        }
+      ],
+      "cost_usd": 0.00327,
+      "latency_ms": 5869,
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ]
+    },
+    {
+      "file": "Circuit_breaker_10amps.jpg",
+      "sha256": "dee13d755021642b8aab854710975458dd3d0d905c2c8a9a5cd4ca34eb0ae588",
+      "reading_id": "rd_20261205_3f981fde",
+      "equipment_type": "mcb",
+      "fields": [
+        {
+          "name": "make",
+          "value": "ABLOSURSUM",
+          "raw_text": "ABLOSURSUM",
+          "unit": null,
+          "guarded": false
+        },
+        {
+          "name": "trip_curve",
+          "value": "B",
+          "raw_text": "B10",
+          "unit": null,
+          "guarded": false
+        },
+        {
+          "name": "rated_current_a",
+          "value": "10",
+          "raw_text": "B10",
+          "unit": "A",
+          "guarded": false
+        },
+        {
+          "name": "rated_voltage_v",
+          "value": "240/415",
+          "raw_text": "~240/415V",
+          "unit": "V",
+          "guarded": false
+        },
+        {
+          "name": "breaking_capacity_ka",
+          "value": "10000",
+          "raw_text": "10000",
+          "unit": "kA",
+          "guarded": false
+        },
+        {
+          "name": "poles",
+          "value": "3",
+          "raw_text": "3",
+          "unit": null,
+          "guarded": false
+        },
+        {
+          "name": "is_standard",
+          "value": null,
+          "raw_text": "1B.10",
+          "unit": null,
+          "guarded": false
+        }
+      ],
+      "cost_usd": 0.003159,
+      "latency_ms": 3784,
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ]
+    },
+    {
+      "file": "Generator_Nameplate_PF_Percent.JPG",
+      "sha256": "a2fd89f953d5d8d45e3907022810923e03926bd46cad3113ec721514f65e3c47",
+      "reading_id": "rd_20261205_41b27fde",
+      "equipment_type": "dg_set",
+      "fields": [
+        {
+          "name": "make",
+          "value": "Westinghouse",
+          "raw_text": "Westinghouse",
+          "unit": null,
+          "guarded": false
+        },
+        {
+          "name": "rated_power_kva",
+          "value": "62200",
+          "raw_text": "62200 KVA",
+          "unit": "KVA",
+          "guarded": false
+        },
+        {
+          "name": "rated_voltage_v",
+          "value": "14400",
+          "raw_text": "14400 VOLTS",
+          "unit": "VOLTS",
+          "guarded": false
+        },
+        {
+          "name": "rated_current_a",
+          "value": "2494",
+          "raw_text": "2494 AMPERES",
+          "unit": "AMPERES",
+          "guarded": false
+        },
+        {
+          "name": "power_factor",
+          "value": "90",
+          "raw_text": "90 % P.F.",
+          "unit": "% P.F.",
+          "guarded": false
+        },
+        {
+          "name": "phases",
+          "value": "3",
+          "raw_text": "3 PHASE",
+          "unit": "PHASE",
+          "guarded": false
+        },
+        {
+          "name": "frequency_hz",
+          "value": "60",
+          "raw_text": "60 CYCLES",
+          "unit": "CYCLES",
+          "guarded": false
+        },
+        {
+          "name": "speed_rpm",
+          "value": "128.6",
+          "raw_text": "128.6",
+          "unit": "R.P.M.",
+          "guarded": false
+        },
+        {
+          "name": "serial_no",
+          "value": "ISI084-I",
+          "raw_text": "ISI084-I",
+          "unit": null,
+          "guarded": false
+        }
+      ],
+      "cost_usd": 0.004716,
+      "latency_ms": 5689,
+      "models_used": [
+        "amazon-textract",
+        "claude-haiku-5-5"
+      ]
+    }
+  ]
+}

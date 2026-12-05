@@ -42,9 +42,10 @@ This synthetic chiller label matches the approved model, but its scanned site ta
 |---|---|
 | Install-time checks on 88 synthetic photos | **0 false PASS** observed across dev and held-out test |
 | Adversarial labels | **9/9** handled without a false PASS |
+| Three hand-audited real equipment photos | **14 correct values, 1 correct abstention, 2 misses, 3 wrong fields**; [see the errors and source photos](eval/commons_report.md) |
 | Median check time | **5.6 s** in the recorded evaluation |
 
-The verification numbers are from a synthetic project, not a field deployment. The separate real-photo set tests label reading only. [Full methods, results, and limitations](eval/report.md).
+The verification numbers are from a synthetic project, not a field deployment. Both the [60-photo motor set](eval/report.md) and the [three Commons photos](eval/commons_report.md) test label reading only; neither has real PO and site-location truth for verdict scoring. The Commons audit found a breaker unit error and an incorrect pole count, which need correction before relying on those fields.
 
 ## Try the demo
 

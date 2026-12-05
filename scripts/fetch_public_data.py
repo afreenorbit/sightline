@@ -31,6 +31,12 @@ SOURCES = {
         "https://huggingface.co/datasets/darjja/nameplate_sample2/resolve/main/data/test-00000-of-00001.parquet",
         "https://huggingface.co/datasets/darjja/nameplate_sample2/resolve/main/data/train-00000-of-00001.parquet",
     ],
+    # Individually licensed, hand-audited real equipment photos (reader eval).
+    "commons_equipment": [
+        "https://upload.wikimedia.org/wikipedia/commons/4/4c/Motor_Nameplate.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/e/eb/Circuit_breaker_10amps.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/2/24/Generator_Nameplate_PF_Percent.JPG",
+    ],
 }
 
 

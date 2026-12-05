@@ -16,6 +16,7 @@
 <div class="top" id="top">
   <a class="logo" href="#" aria-label="SiteParakh, back to top"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="9" fill="#172C43"/><path d="M10 22Q10 10 20 10Q30 10 30 22M8 23h24" fill="#F2C94C" stroke="#F2C94C" stroke-width="3" stroke-linecap="round"/><path d="M15 29l4 3 7-6" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"/></svg>SiteParakh</a>
   <nav aria-label="Sections">
+    <a href="#story" class="story-nav">Follow the story</a>
     <a href="#why">The problem</a>
     <a href="#how">How it works</a>
     <a href="#trust">Trust</a>
@@ -31,8 +32,8 @@
         <h1 class="display" id="h1">Check what’s installed against what’s approved.</h1>
         <p class="lede">Photograph the label. Check the item, make and location against approved records. See what matches, what needs attention, and the evidence behind every result.</p>
         <div class="btns">
-          <a class="btn" href="#app">Check equipment</a>
-          <a class="btn ghost" href="#how">How it works</a>
+          <a class="btn" href="#story">Follow the site story</a>
+          <a class="btn ghost" href="#app">Check equipment</a>
         </div>
         <div class="scen" role="group" aria-label="Example checks">
           <button type="button" data-s="0" aria-pressed="true" style="--c:var(--red)"><i></i>Chiller on the wrong floor</button>
@@ -64,6 +65,29 @@
     </div>
   </div>
 </header>
+
+<section class="blk story" id="story" aria-labelledby="story-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="story-kicker">ONE SITE STORY · SYNTHETIC DEMO</p><h2 class="big" id="story-title">A chiller on the wrong floor. Caught before installation.</h2></div>
+      <p class="sub">Follow the same item from its label photo to the order line, the hold instruction, a person's review, and the decision spoken on a site walk. Every step opens the working product below.</p>
+    </div>
+    <ol class="story-steps">
+      <li><span class="story-n">01 / SEE</span><h3>Photograph the nameplate</h3><p>Carrier 30XW-352, 100 TR. The sample photo is synthetic and marked as demo data.</p><span class="story-proof">Photo: L31 · scanned tag: L3-PLANT</span></li>
+      <li><span class="story-n">02 / COMPARE</span><h3>Read the approved records</h3><p>The item matches PO-1004 line 2 and approved submittal SUB-051. The order plans it for the Level 4 plant room.</p><span class="story-proof">PO row + submittal + location plan</span></li>
+      <li class="story-alert"><span class="story-n">03 / DECIDE</span><h3>Wrong floor → FAIL</h3><p>The scanned tag is Level 3. The location rule flags the difference, cites both places, and blocks installation.</p><span class="story-proof">L3-PLANT ≠ L4-PLANT</span></li>
+      <li><span class="story-n">04 / ACT</span><h3>Hold and move the unit</h3><p>The result names who should hold installation and where to move the chiller. A draft records the deviation.</p><span class="story-proof">Action from rules · draft awaits review</span></li>
+      <li><span class="story-n">05 / CONFIRM</span><h3>A person has the last word</h3><p>The FAIL enters the review queue. A site QA engineer can inspect its sources and record a decision.</p><span class="story-proof">Named human decision + action log</span></li>
+      <li><span class="story-n">06 / REMEMBER</span><h3>Hear what was decided</h3><p>At 0:13 in the synthetic site walk: <q>We move that chiller up to the level four plant room on Thursday.</q> The decision links back to the item and waits for confirmation.</p><span class="story-proof">Recording moment + verbatim quote</span></li>
+    </ol>
+    <div class="story-actions">
+      <button class="btn" id="story-run" type="button" disabled>Run the chiller check</button>
+      <button class="btn ghost" id="story-review" type="button">Open human review</button>
+      <button class="btn ghost" id="story-clip" type="button">Play the site-walk moment</button>
+    </div>
+    <p class="story-disclosure">The project, photo, and voices in this walkthrough are synthetic. Results and sources are produced by the same REST and MCP service as any other check.</p>
+  </div>
+</section>
 
 <section class="blk band" id="why">
   <div class="wrap">
@@ -501,15 +525,38 @@ const FIELD_NAMES = {make:"Make",model:"Model",serial_no:"Serial no.",rated_curr
   vector_group:"Vector group",impedance_pct:"Impedance",cooling:"Cooling",year_of_manufacture:"Year",year_of_mfg:"Year of mfg",fuel:"Fuel",engine_model:"Engine",alternator_make:"Alternator make",
   dg_set:"DG set",mcb:"MCB",rccb:"RCCB",mccb:"MCCB",ups:"UPS",chiller:"Chiller",transformer:"Transformer",motor_pump:"Pump motor",cable:"Cable",other:"Item"};
 const fname = f => FIELD_NAMES[f] || String(f).replaceAll("_"," ");
-let PROJECT = null, PID = null, SAMPLES = [], FILE = null;
+let PROJECT = null, PID = null, SAMPLES = [], FILE = null, STORY_RESULT = null;
 
 // ---------------------------------------------------------------- landing (motion lives in motion.js)
 $("#mcp-url").textContent = location.origin + "/mcp";
 
 // ---------------------------------------------------------------- tabs
-$$("#tabs button").forEach(b => b.onclick = () => { $$("#tabs button").forEach(x => x.classList.toggle("on", x === b));
-  $$(".tab").forEach(t => t.classList.toggle("on", t.id === "tab-" + b.dataset.tab));
-  ({review: loadQueue, register: loadRegister, delivery: loadDelivery, walk: loadWalk, about: loadHealth})[b.dataset.tab]?.(); });
+async function selectTab(name) {
+  const b = $(`#tabs button[data-tab="${name}"]`);
+  if (!b) return;
+  $$("#tabs button").forEach(x => x.classList.toggle("on", x === b));
+  $$(".tab").forEach(t => t.classList.toggle("on", t.id === "tab-" + name));
+  await ({review: loadQueue, register: loadRegister, delivery: loadDelivery, walk: loadWalk, about: loadHealth})[name]?.();
+}
+$$("#tabs button").forEach(b => b.onclick = () => selectTab(b.dataset.tab));
+$("#story-run").onclick = async () => {
+  const i = SAMPLES.findIndex(s => s.label_id === "L31" && s.variant === "clean");
+  if (i < 0) return;
+  await selectTab("check");
+  $("#sample").value = i; $("#sample").onchange();
+  $("#app").scrollIntoView({behavior: "smooth"});
+  $("#go").click();
+};
+$("#story-review").onclick = async () => {
+  if (STORY_RESULT?.review) { await openResult(STORY_RESULT.result_id); return; }
+  await selectTab("review"); $("#app").scrollIntoView({behavior: "smooth"});
+};
+$("#story-clip").onclick = async () => {
+  await selectTab("walk");
+  $("#app").scrollIntoView({behavior: "smooth"});
+  playSpan(13.28, 21.52);
+  if (!WLOG?.decisions.length) $("#wgo").click();
+};
 
 // ---------------------------------------------------------------- project + inputs
 async function init() {
@@ -526,10 +573,11 @@ async function init() {
   $("#quick").innerHTML = QUICK.map(([id, v, t]) => { const i = SAMPLES.findIndex(s => s.label_id === id && s.variant === v); return i < 0 ? "" : `<button data-s="${i}">${t}</button>`; }).join("");
   $$("#quick button").forEach(b => b.onclick = () => { $("#sample").value = b.dataset.s; $("#sample").onchange(); $("#go").click(); });
   await loadProject(ps[0].project_id);
+  $("#story-run").disabled = false;
   $("#reviewer").value = localStorage.getItem("sl_reviewer") || "";
   $("#reviewer").oninput = e => localStorage.setItem("sl_reviewer", e.target.value);
   refreshCount();
-  // deep links: ?result=<id> opens a stored check, ?sample=<n>, ?tab=review|register|delivery|about
+  // deep links: ?result=<id> opens a stored check, ?sample=<n>, ?tab=review|register|delivery|walk|about
   const qs = new URLSearchParams(location.search);
   if (qs.get("shot")) document.body.classList.add("shot");
   if (qs.get("sample")) { $("#sample").value = qs.get("sample"); $("#sample").onchange(); }
@@ -579,6 +627,7 @@ $("#go").onclick = async () => {
   steps.forEach(x => x.className = ""); let k = 0; steps[0].className = "run";
   const t = setInterval(() => { if (k < steps.length - 1) { steps[k].className = "done"; k++; steps[k].className = "run"; } }, 1400);
   try { const r = await api("/v1/verify", {method: "POST", body: fd}); steps.forEach(x => x.className = "done"); await sleep(250);
+    if (s?.label_id === "L31") { STORY_RESULT = r; $("#story-review").textContent = r.review ? "See the human decision" : "Open human review"; }
     renderResult(r, $("#result")); refreshCount();
     if (innerWidth < 980) $("#result").scrollIntoView({behavior: "smooth"}); }
   catch (e) { $("#result").innerHTML = `<div class="verdict v-NEEDS_REVIEW"><div><div class="stamp">NOT CHECKED</div><div class="meta">${esc(e.message)}</div></div></div>`; }
@@ -608,12 +657,18 @@ function renderResult(r, el) {
   fvs.forEach((f, i) => (f.evidence || []).filter(e => e.type === "photo" && e.bbox).forEach(e => boxes.push({i, f, b: e.bbox})));
   const verdictWord = {PASS: "PASS", FAIL: "FAIL", NEEDS_REVIEW: "NEEDS REVIEW"}[o.verdict];
   const human = r.review ? `<div class="banner">🧑‍⚖️ Human decision: ${pill(r.review.decision)} by <b>${esc(r.review.reviewer)}</b> · ${esc(r.review.decided_at.slice(0, 16).replace("T", " "))}${r.review.note ? " — " + esc(r.review.note) : ""}</div>` : "";
+  const steps = r.next_steps || [];
   el.innerHTML = `
   <div class="verdict v-${o.verdict}"><div><div class="stamp">${verdictWord}</div>
     <div class="meta">${esc(fname(r.equipment_type))} · ${m.po_id ? esc(m.po_id + " line " + m.line) : "no PO line"}${m.submittal_id ? " · " + esc(m.submittal_id) : ""} · ${(r.latency_ms / 1000).toFixed(1)} s · $${r.cost_usd.toFixed(4)}</div></div>
     ${gauge(o.confidence, o.verdict)}</div>
   ${human}
   <div class="next">${esc(o.next_action)}</div>
+  ${steps.length ? `<div class="card action-card"><h3>What should happen next</h3>
+    <ol class="action-list">${steps.map(s => `<li class="${s.blocks_install ? "blocking" : ""}"><b>${esc(s.action.replaceAll("_", " "))} · ${esc(s.owner)}</b>
+      <p>${esc(s.instruction)}</p>${s.because ? `<small>${esc(s.because)}</small>` : ""}</li>`).join("")}</ol>
+    <div class="actions">${o.needs_human_review && !r.review ? `<button class="btn ghost" type="button" data-review>Open human review</button>` : ""}
+      ${o.verdict === "FAIL" ? `<button class="btn ghost" type="button" data-ncr="${esc(r.result_id)}">View NCR draft</button>` : ""}</div></div>` : ""}
   <div class="checks">
     <div class="chk"><div class="t">Identity</div><div class="s">${pill(m.status)}</div><div class="e">${esc(m.explanation)}</div></div>
     <div class="chk"><div class="t">Make</div><div class="s">${pill(mk.status, mk.status === "APPROVED_MAKE" ? "APPROVED" : mk.status === "UNAPPROVED_MAKE" ? "NOT APPROVED" : null)}</div><div class="e">${esc(mk.explanation)}<div class="ev">${evHtml(mk.evidence)}</div></div></div>
@@ -650,6 +705,8 @@ function renderResult(r, el) {
     el.querySelectorAll("tr.f").forEach(t => t.classList.toggle("sel", on && t === tr));
     el.querySelectorAll(".box").forEach(b => b.classList.toggle("hl", on && b.dataset.i === i)); });
   el.querySelectorAll("a[data-doc]").forEach(a => a.onclick = ev => { ev.preventDefault(); openDoc(a.dataset.doc); });
+  el.querySelector("[data-review]")?.addEventListener("click", async () => { await selectTab("review"); $("#app").scrollIntoView({behavior: "smooth"}); });
+  el.querySelector("[data-ncr]")?.addEventListener("click", b => openNcr(b.currentTarget.dataset.ncr));
   el.querySelector("details").ontoggle = async e => { if (!e.target.open) return;
     const box = el.querySelector(".logbox");
     try { const L = await api("/v1/action-log?ref=" + encodeURIComponent(r.result_id));
@@ -660,9 +717,22 @@ function renderResult(r, el) {
 }
 
 async function openDoc(path) {
-  $("#dlg-t").textContent = path; $("#dlg-b").innerHTML = "loading…"; dlg.showModal();
+  $("#dlg-t").textContent = path; $("#dlg-b").innerHTML = "loading…"; if (!dlg.open) dlg.showModal();
   try { const t = await api(`/v1/projects/${encodeURIComponent(PID)}/docs/${path}`); $("#dlg-b").innerHTML = `<div class="doc">${esc(t)}</div>`; }
   catch (e) { $("#dlg-b").textContent = e.message; }
+}
+async function openNcr(id) {
+  $("#dlg-t").textContent = "Non-conformance draft"; $("#dlg-b").textContent = "Loading…"; if (!dlg.open) dlg.showModal();
+  try {
+    const n = await api(`/v1/results/${encodeURIComponent(id)}/ncr`);
+    $("#dlg-t").textContent = n.ncr_ref;
+    $("#dlg-b").innerHTML = `<p><b>${esc(n.status.replaceAll("_", " "))}</b> · ${esc(n.summary)}</p>
+      <table><tr><th>Check</th><th>Approved</th><th>Found</th><th>Evidence</th></tr>
+      ${n.non_conformances.map(x => `<tr><td>${esc(fname(x.check))}</td><td>${esc(x.approved || "—")}</td><td>${esc(x.found || "—")}</td><td>${evHtml(x.evidence)}</td></tr>`).join("")}</table>
+      <h3>Possible dispositions</h3><ul>${n.disposition_options.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+      <p class="hint">${esc(n.confirmed_by ? `Confirmed by ${n.confirmed_by}. Issuing this draft remains a human action.` : "A QA/QC engineer must confirm the FAIL before this draft can be issued.")}</p>`;
+    $$("#dlg-b a[data-doc]").forEach(a => a.onclick = ev => { ev.preventDefault(); openDoc(a.dataset.doc); });
+  } catch (e) { $("#dlg-b").textContent = e.message; }
 }
 
 // ---------------------------------------------------------------- review queue

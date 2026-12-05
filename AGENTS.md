@@ -20,7 +20,7 @@ Guide for coding agents (and people) working in this repo. Read this first; [REA
 
 ```bash
 pip install -r requirements.txt -r requirements-dev.txt
-OFFLINE=1 python -m pytest -q                     # 198 tests, ~35 s, no keys, no cost
+OFFLINE=1 python -m pytest -q                     # 199 tests, ~35 s, no keys, no cost
 OFFLINE=1 PRIVACY_PROVIDER=opencv uvicorn sightline.api:app --port 8000   # app at /, API docs at /docs, MCP at /mcp
 python -m sightline.mcp_server                    # MCP over stdio
 python -m eval.run_eval --regrade && python -m eval.report   # re-score saved results, rewrite eval/report.md (no API calls)
@@ -65,7 +65,7 @@ python deploy/aws/deploy.py                       # idempotent AWS deploy (needs
 | Track 02: next steps, NCR draft, room status, decision log from a site-walk recording (live Haiku run: 6 of 6 decisions) | ✅ done |
 | Synthetic data (88 photos), adversarial (9), public real photos (60) | ✅ done |
 | Evaluation: 0 false PASS dev+test, 9/9 adversarial, hand audit 0 invented | ✅ done (`eval/report.md`) |
-| 198 offline tests, JSON Schemas | ✅ done |
+| 199 offline tests, JSON Schemas | ✅ done |
 | Web UI (dark cinematic redesign, hero video, `ui-refresh.css` polish) | ✅ done; UI work continues in parallel |
 | Lambda container image (tested in the runtime emulator) | ✅ done |
 | README, architecture diagram, build plan, build log, data notes, deploy guide | ✅ done |

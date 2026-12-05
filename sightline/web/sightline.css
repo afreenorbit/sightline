@@ -605,5 +605,28 @@ section.blk{padding-top:clamp(72px,7.5vw,108px);padding-bottom:clamp(72px,7.5vw,
 .dropped summary{cursor:pointer;font-weight:650;color:var(--ink-2)}.dropped ul{margin:10px 0 0;padding-left:18px;font-size:14px;line-height:1.6}
 @media(max-width:900px){.walk{grid-template-columns:minmax(0,1fr)}.walk-rec{position:static}.tx{max-height:340px}.walk-bar{grid-template-columns:minmax(0,1fr)}.walk-bar .btn{width:100%}}
 
+/* A complete, clickable Track 02 site story. */
+#story{scroll-margin-top:78px;background:#E9F0F5;border-block:1.5px solid var(--ink)}
+.story-kicker{margin:0 0 10px;color:var(--blue);font:700 12px var(--mono);letter-spacing:.12em}
+.story-steps{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.story-steps li{background:var(--paper);border:1.5px solid var(--rule-2);border-radius:6px;padding:20px;min-height:230px;display:flex;flex-direction:column}
+.story-steps li.story-alert{border-color:var(--red);box-shadow:inset 5px 0 0 var(--red)}
+.story-n{font:700 12px var(--mono);letter-spacing:.08em;color:var(--blue)}
+.story-alert .story-n{color:var(--red-ink)}
+.story-steps h3{margin:18px 0 6px;font:750 22px/1.2 var(--disp)}
+.story-steps p{margin:0;color:var(--ink-2);line-height:1.5}
+.story-steps q{font-weight:650;color:var(--ink)}
+.story-proof{display:block;margin-top:auto;padding-top:16px;font:600 12px var(--mono);color:var(--blue)}
+.story-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.story-actions button{cursor:pointer}
+.story-disclosure{font-size:13px;color:var(--mute);margin:14px 0 0}
+.action-list{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
+.action-list li{border-left:3px solid var(--blue);background:#F2F6FA;padding:10px 14px}
+.action-list li.blocking{border-color:var(--red);background:#FDF0EF}
+.action-list b{display:block;font-size:14px}.action-list p{margin:3px 0 0;color:var(--ink-2)}
+.action-list small{display:block;color:var(--mute);margin-top:4px}
+@media(max-width:920px){.story-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.story-steps{grid-template-columns:1fr}.story-steps li{min-height:0}.story-actions .btn{width:100%}.top nav a.story-nav{display:inline-flex;padding:8px 6px;font-size:12px}.top nav a.cta{margin-left:0}}
+
 /* phones: late so it wins over the section rules above */
 @media(max-width:560px){.legend{grid-template-columns:minmax(0,1fr)}.legend div:nth-child(odd){padding-right:0}h2.big{font-size:clamp(30px,8.4vw,40px)}.code pre{font-size:12px}}

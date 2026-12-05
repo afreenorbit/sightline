@@ -101,7 +101,7 @@ See [data/README.md](../data/README.md). In short:
 | Live AWS | https://dzmiyttaowyci.cloudfront.net: health, UI, hero video from S3, verify PASS (L07) and FAIL (L25 unapproved make), MCP `tools/list` + `verify_item` (L31 wrong place → FAIL), review queue, a never-seen photo checked live (Textract + Haiku, PASS, $0.003, 8.4 s), direct Lambda URL refused (403) | ✅ 3 Dec |
 | Manual QA | phone upload, camera capture, review flow, CSV export | ✅ locally (browser pane) |
 
-`OFFLINE=1 pytest -q tests` → **198 passed** (5 Dec: real-label-format, next-step / NCR / room, decision-log, and REST / MCP integration checks).
+`OFFLINE=1 pytest -q tests` → **199 passed** (5 Dec: real-label-format, next-step / NCR / room, decision-log, and REST / MCP integration checks).
 
 ## 8. Results (from `eval/report.md`)
 
@@ -125,7 +125,7 @@ See [data/README.md](../data/README.md). In short:
 | 8b | Record the one live Claude response for `walk_01` so the demo and offline mode replay it (< $0.01) and check the real reading against `data/recordings/truth/walk_01.json` | owner's OK | ⏳ |
 | 9 | **What should happen next?** `next_steps` + NCR draft; **room status** from a scanned tag | Claude | ✅ 5 Dec |
 | 10 | Flaw hunt on real label formats: HP read as kW, look-alike makes, rating out of frame, 240/415 V, thousands separators, injection false alarms, privacy fail-closed | Claude | ✅ 5 Dec |
-| 11 | UI: show next steps as the main action on a result, NCR draft view, "scan a room tag" view, decision log with the recording player (`/v1/recordings/walk_01/audio`, jump to each decision's `start_s`); tool count 10 → 15 | Codex (UI) | ⏳ |
+| 11 | UI: show next steps as the main action on a result, NCR draft view, "scan a room tag" view, decision log with the recording player (`/v1/recordings/walk_01/audio`, jump to each decision's `start_s`); tool count 10 → 15 | Codex (UI) | ◐ next steps, NCR and recording done; room tag view pending |
 | 12 | Product name: Sightline / Mistry both rejected; pick one of Codex's proposals, then rename UI, README, deck | owner | ⏳ |
 | 13 | Re-run the live eval so `eval/report.md` reflects the 5 Dec rules (a few dollars) | owner's OK | ⏳ |
 | 14 | Update tool and test counts in README and AGENTS.md | Claude, after #8 | ⏳ |

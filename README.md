@@ -48,7 +48,7 @@ The verification numbers are from a synthetic project, not a field deployment. T
 
 ## Try the demo
 
-Open **[SiteParakh](https://dzmiyttaowyci.cloudfront.net/)** and select **Check equipment**. Choose a project and location, then take or upload a label photo. To explore without a photo, choose one of the synthetic examples: an approved DG set, a chiller on the wrong floor, an unapproved make, or suspicious text printed on a label. Open **Review queue** to see how a person confirms a flagged item.
+Open **[SiteParakh](https://dzmiyttaowyci.cloudfront.net/#story)** and select **Follow the story** for a guided wrong-floor chiller check. Run the check to see the photo, PO and submittal evidence, FAIL, next actions and NCR draft; open human review, then play the chiller decision from the synthetic site-walk recording. The walkthrough uses the working product, and a person must confirm any decision. You can also select **Check equipment** to take or upload your own label photo or try the other synthetic examples.
 
 The demo labels and BIS licence snapshot are clearly marked as synthetic. The snapshot is not a live BIS lookup and the app does not claim an item is genuine.
 

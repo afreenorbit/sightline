@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Guide for coding agents (and people) working in this repo. Read this first; [README.md](README.md) is the public-facing description and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) the technical guide. Local team plans and history are in ignored `docs/BUILD_PLAN.md` and `docs/BUILD_LOG.md`.
+Guide for coding agents (and people) working in this repo. Read this first; [README.md](README.md) is the public-facing description and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) the technical guide. Submission material (pitch deck, Devpost draft, demo video, team plans and build log) lives outside the repo, in `../SiteParakh-submission/`.
 
 ## What this is
 
@@ -52,11 +52,11 @@ python deploy/aws/deploy.py                       # idempotent AWS deploy (needs
 - **Privacy (Track 02):** no real people in any data. The only face is a public-domain painting used by the adversarial tests.
 - **BIS:** the licence portal is behind a CAPTCHA. Do not automate it. Snapshot wording must never claim "verified with BIS".
 - **Synthetic data stays labelled** (`SYNTHETIC TEST LABEL`, `demo_fixture`, "(DEMO)").
-- **Git:** commit in small logical pieces with clear messages. The owner has asked for work to be pushed as each piece is completed. Never commit `.env`, `var/`, `data/external/`, `eval/var/` or `deploy/aws/state.json`. The pitch deck, Devpost drafts and demo-video work (`docs/deck/`, `docs/DEVPOST_PROJECT_STORY.md`, `video/`, `thumbnail_options/`, root `*.pdf`) stay local and are git-ignored. Commit messages carry no AI co-author lines.
+- **Git:** commit in small logical pieces with clear messages. The owner has asked for work to be pushed as each piece is completed. Never commit `.env`, `var/`, `data/external/`, `eval/var/` or `deploy/aws/state.json`. The pitch deck, Devpost drafts and demo-video work belong in `../SiteParakh-submission/`, not the repo; `.gitignore` still blocks the old in-repo paths (`docs/deck/`, `docs/BUILD_*.md`, `video/`, root `*.pdf`) in case something lands there. Commit messages carry no AI co-author lines.
 - **Concurrent sessions:** more than one agent session may work in this folder. Don't commit or revert files you didn't change, and stage paths explicitly (no `git add -A`).
 - **Pushing to `main` deploys to the live site** (`.github/workflows/deploy.yml`) once the offline tests pass. Only push working code to `main`; use a branch for experiments.
 - **Outward-facing actions** (AWS changes, pushing, posting anywhere) need the owner's go-ahead.
 
 ## Current progress
 
-See the [README test summary](README.md#all-tests-at-a-glance) and [evaluation reports](eval/report.md). Team tasks, submission plans, video script and deck outline stay in the ignored local `docs/BUILD_PLAN.md`.
+See the [README test summary](README.md#all-tests-at-a-glance) and [evaluation reports](eval/report.md). Team tasks, submission plans, video script and deck outline are in `../SiteParakh-submission/` (`team-notes/BUILD_PLAN.md`, `devpost.md`, `video/`).

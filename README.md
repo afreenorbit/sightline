@@ -1,18 +1,44 @@
+<div align="center">
+
+<img src="sightline/web/assets/siteparakh-mark.svg" alt="SiteParakh mark" width="84">
+
 # SiteParakh
 
 ### Know what is actually installed.
 
-SiteParakh checks an equipment label against what a project approved, at the moment of installation. One photo becomes a clear **PASS**, **FAIL** or **NEEDS REVIEW**, with a source for every finding, a confidence, and the next thing someone on site should do.
+**One photo of an equipment label → PASS, FAIL or NEEDS REVIEW.**<br>
+Checked against the purchase order, approved submittal, approved-makes list, ISI licence rule and location plan, at the moment of installation.
 
-*Parakh* is Hindi for a test or an assay. The repository and Python package are still called `sightline`, the project's earlier working name.
+[![Live demo](https://img.shields.io/badge/live_demo-open_SiteParakh-172C43?style=for-the-badge)](https://dzmiyttaowyci.cloudfront.net/#story)
+[![MCP server](https://img.shields.io/badge/MCP-15_tools-F2C94C?style=for-the-badge&labelColor=172C43)](#for-other-agents)
+[![Offline tests](https://img.shields.io/badge/offline_tests-212_passed-2E7D32?style=for-the-badge)](#run-it-yourself)
+[![Deploy](https://github.com/afreenorbit/sightline/actions/workflows/deploy.yml/badge.svg)](https://github.com/afreenorbit/sightline/actions/workflows/deploy.yml)
 
-Built for the [Kaya AI Grand Challenge](https://kaya-ai-grand-challenge.devpost.com/), **Track 02: Contextual Intelligence**, Students division. **The model reads the label; plain code decides; a person has the last word.**
+![Track 02](https://img.shields.io/badge/Kaya_AI_Grand_Challenge-Track_02_%C2%B7_Contextual_Intelligence-555?style=flat-square)
+![Claude](https://img.shields.io/badge/Claude-Haiku_5.5_%C2%B7_Sonnet_5.5-D97757?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS-Lambda_%C2%B7_Textract_%C2%B7_Rekognition_%C2%B7_DynamoDB-FF9900?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3.12_%C2%B7_FastAPI_%C2%B7_Pydantic-3776AB?style=flat-square)
 
-**Team:** Afreen Hossain and Abhishek M. S., Dr. Ambedkar Institute of Technology ([more](#team)).
+[**Try it live**](https://dzmiyttaowyci.cloudfront.net/#story) · [For judges](#for-judges-the-short-version) · [Results](#results-honest-numbers) · [How it works](#how-it-works) · [For agents](#for-other-agents) · [Run it yourself](#run-it-yourself) · [Devpost](https://kaya-ai-iit-hackathon-2026.devpost.com/)
+
+</div>
 
 ![SiteParakh landing page](docs/img/ui_hero.jpg)
 
-**Live:** [dzmiyttaowyci.cloudfront.net](https://dzmiyttaowyci.cloudfront.net/#story) · **Short on time?** Jump to [for judges: the short version](#for-judges-the-short-version).
+<table>
+<tr>
+<td align="center" width="25%"><h2>0 / 88</h2>false PASS on synthetic photos, including a held-out test set run once</td>
+<td align="center" width="25%"><h2>34 / 36</h2>fields read right on hand-transcribed real nameplates, <b>0 wrong</b></td>
+<td align="center" width="25%"><h2>0 / 30</h2>false PASS or false FAIL in real-photo decisions</td>
+<td align="center" width="25%"><h2>$0.004 · 6 s</h2>per check: $0.0039 mean, 5.6 s median</td>
+</tr>
+</table>
+
+> **The model reads the label. Plain code decides. A person has the last word.**
+
+SiteParakh checks an equipment label against what a project approved, at the moment of installation. Every result carries a source for each finding, a confidence, and the next thing someone on site should do. Built for the [Kaya AI Grand Challenge](https://kaya-ai-iit-hackathon-2026.devpost.com/), **Track 02: Contextual Intelligence**, Students division, by **Afreen Hossain** and **Abhishek M. S.** (Dr. Ambedkar Institute of Technology).
+
+<sub>*Parakh* is Hindi for a test or an assay. The repository and Python package are still called `sightline`, the project's earlier working name.</sub>
 
 ## The problem
 
@@ -94,6 +120,31 @@ The example above is a breaker label from the demo project. Each field read from
 4. **Double-check the reading.** Every value Claude gives must also be in the words Textract found on the photo. If it is not, the value is dropped. So the AI cannot make up a value or copy the expected one from the order.
 5. **Compare with what was approved.** Ordinary code, not AI, compares each field with the purchase order and approved datasheet, checks the make against the approved list, checks whether an ISI licence is needed, and checks the room. It gives **PASS**, **FAIL** or **NEEDS REVIEW**, with the source of every finding.
 6. **A person confirms.** Every FAIL and every unsure result waits for a named reviewer. Each step is logged with what it cost and how long it took: about $0.004 and 6 seconds per check.
+
+```mermaid
+flowchart LR
+    P["📷 Label photo<br/>+ scanned room tag"] --> B
+
+    subgraph READ["The model reads"]
+        B["Privacy blur<br/>Rekognition"] --> T["Textract<br/>words + positions"]
+        T --> H["Claude Haiku 5.5<br/>typed fields<br/><i>Sonnet 5.5 on weak reads</i>"]
+    end
+
+    H --> G{"OCR guard:<br/>is the value<br/>on the photo?"}
+    G -- no --> D["value dropped"]
+    G -- yes --> R
+
+    subgraph DECIDE["Plain code decides"]
+        R["Match PO line + submittal"] --> C["Field rules · approved makes<br/>ISI licence · location"]
+        C --> V(["PASS · FAIL · NEEDS REVIEW<br/>+ evidence + confidence + next steps"])
+    end
+
+    V --> U
+
+    subgraph PERSON["A person has the last word"]
+        U["Review queue · NCR confirm<br/>decision confirm · action log"]
+    end
+```
 
 Architecture, contracts and interfaces: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 

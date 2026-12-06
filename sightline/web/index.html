@@ -81,7 +81,7 @@
     <ol class="story-steps">
       <li><span class="story-n">01 / SEE</span><h3>Photograph the nameplate</h3><p>Carrier 30XW-352, 100 TR. The sample photo is synthetic and marked as demo data.</p><span class="story-proof">Photo: L31 · scanned tag: L3-PLANT</span></li>
       <li><span class="story-n">02 / COMPARE</span><h3>Read the approved records</h3><p>The item matches PO-1004 line 2 and approved submittal SUB-051. The order plans it for the Level 4 plant room.</p><span class="story-proof">PO row + submittal + location plan</span></li>
-      <li class="story-alert"><span class="story-n">03 / DECIDE</span><h3>Wrong floor → FAIL</h3><p>The scanned tag is Level 3. The location rule flags the difference, cites both places, and blocks installation.</p><span class="story-proof">L3-PLANT ≠ L4-PLANT</span></li>
+      <li class="story-alert"><span class="story-n">03 / DECIDE</span><h3>Wrong floor -&gt; FAIL</h3><p>The scanned tag is Level 3. The location rule flags the difference, cites both places, and blocks installation.</p><span class="story-proof">L3-PLANT ≠ L4-PLANT</span></li>
       <li><span class="story-n">04 / ACT</span><h3>Hold and move the unit</h3><p>The result names who should hold installation and where to move the chiller. A draft records the deviation.</p><span class="story-proof">Action from rules · draft awaits review</span></li>
       <li><span class="story-n">05 / CONFIRM</span><h3>A person has the last word</h3><p>The FAIL enters the review queue. A site QA engineer can inspect its sources and record a decision.</p><span class="story-proof">Named human decision + action log</span></li>
       <li><span class="story-n">06 / REMEMBER</span><h3>Hear what was decided</h3><p>At 0:13 in the synthetic site walk: <q>We move that chiller up to the level four plant room on Thursday.</q> The decision links back to the item and waits for confirmation.</p><span class="story-proof">Recording moment + verbatim quote</span></li>
@@ -519,7 +519,7 @@ claude mcp add --transport http siteparakh \
       <span class="k">"image_b64"</span>: <span class="s">"…"</span>,
       <span class="k">"location_id"</span>: <span class="s">"L3-PLANT"</span> } } }
 
-<span class="c"># → { "overall": { "verdict": "FAIL",</span>
+<span class="c"># -&gt; { "overall": { "verdict": "FAIL",</span>
 <span class="c">#   "reasons": ["wrong place: planned L4-PLANT,</span>
 <span class="c">#                scanned L3-PLANT"] },</span>
 <span class="c">#   "field_verdicts": [ …each with evidence… ] }</span></pre>
@@ -756,7 +756,7 @@ function renderResult(r, el) {
   </div></div>
   ${m.candidates && m.candidates.length > 1 ? `<div class="card"><h3>PO line candidates</h3><table><tr><th>PO</th><th>Line</th><th>Make / model</th><th>Score</th></tr>${m.candidates.slice(0, 5).map(x => `<tr><td>${esc(x.po_id)}</td><td>${x.line}</td><td>${esc(x.make || "")} ${esc(x.model || "")}</td><td class="mono">${x.score.toFixed(2)}</td></tr>`).join("")}</table></div>` : ""}
   <div class="card"><h3>Run details</h3>
-    <div class="kv"><div>Result</div><div class="mono">${esc(r.result_id)}</div><div>Models</div><div class="mono">${r.models_used.map(esc).join(" → ")}</div>
+    <div class="kv"><div>Result</div><div class="mono">${esc(r.result_id)}</div><div>Models</div><div class="mono">${r.models_used.map(esc).join(" -> ")}</div>
     <div>Cost</div><div>$${r.cost_usd.toFixed(4)} (live-equivalent)</div><div>Time</div><div>${(r.latency_ms / 1000).toFixed(1)} s</div>
     <div>Thresholds</div><div class="mono">PASS ≥ ${r.thresholds.T_PASS} · FAIL ≥ ${r.thresholds.T_FAIL}</div></div>
     <details><summary>Action log (every step)</summary><div class="ev logbox">loading…</div></details>

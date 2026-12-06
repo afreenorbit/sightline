@@ -19,7 +19,7 @@ Checked against the purchase order, approved submittal, approved-makes list, ISI
 ![AWS](https://img.shields.io/badge/AWS-Lambda_%C2%B7_Textract_%C2%B7_Rekognition_%C2%B7_DynamoDB-FF9900?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3.12_%C2%B7_FastAPI_%C2%B7_Pydantic-3776AB?style=flat-square)
 
-[**Try it live**](https://dzmiyttaowyci.cloudfront.net/#story) · [For judges](#for-judges-the-short-version) · [Results](#results-honest-numbers) · [How it works](#how-it-works) · [For agents](#for-other-agents) · [Run it yourself](#run-it-yourself) · [Devpost](https://kaya-ai-iit-hackathon-2026.devpost.com/)
+[**Try it live**](https://dzmiyttaowyci.cloudfront.net/#story) · [For judges](#for-judges-the-short-version) · [Results](#results-honest-numbers) · [How it works](#how-it-works) · [For agents](#for-other-agents) · [Run it yourself](#run-it-yourself) · [Devpost](https://kaya-ai-grand-challenge.devpost.com/)
 
 </div>
 
@@ -36,7 +36,7 @@ Checked against the purchase order, approved submittal, approved-makes list, ISI
 
 > **The model reads the label. Plain code decides. A person has the last word.**
 
-SiteParakh checks an equipment label against what a project approved, at the moment of installation. Every result carries a source for each finding, a confidence, and the next thing someone on site should do. Built for the [Kaya AI Grand Challenge](https://kaya-ai-iit-hackathon-2026.devpost.com/), **Track 02: Contextual Intelligence**, Students division, by **Afreen Hossain** and **Abhishek M. S.** (Dr. Ambedkar Institute of Technology).
+SiteParakh checks an equipment label against what a project approved, at the moment of installation. Every result carries a source for each finding, a confidence, and the next thing someone on site should do. Built for the [Kaya AI Grand Challenge](https://kaya-ai-grand-challenge.devpost.com/), **Track 02: Contextual Intelligence**, Students division, by **Afreen Hossain** and **Abhishek M. S.** (Dr. Ambedkar Institute of Technology).
 
 <sub>*Parakh* is Hindi for a test or an assay. The repository and Python package are still called `sightline`, the project's earlier working name.</sub>
 

@@ -1,4 +1,4 @@
-"""Evaluation harness (BUILD_PLAN 8.5).
+"""Evaluation harness.
 
   python -m eval.run_eval --split dev            # tune on this only
   python -m eval.run_eval --split test           # the single final run

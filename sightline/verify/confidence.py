@@ -1,4 +1,4 @@
-"""Confidence scoring (BUILD_PLAN 7.7). Monotone: worse evidence never raises confidence."""
+"""Confidence scoring. Monotone: worse evidence never raises confidence."""
 from __future__ import annotations
 
 from ..schemas import ExtractedField, ImageQuality

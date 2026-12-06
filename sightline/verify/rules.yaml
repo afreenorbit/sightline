@@ -1,4 +1,4 @@
-# Per-field comparison rules (BUILD_PLAN 7.4). critical: a mismatch here can fail the item.
+# Per-field comparison rules. critical: a mismatch here can fail the item.
 fields:
   make:                 {rule: alias_equal,       critical: true}
   model:                {rule: model_exact,       critical: true}

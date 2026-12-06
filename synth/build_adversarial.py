@@ -1,4 +1,4 @@
-"""Adversarial test images (BUILD_PLAN 8.4). Run after synth.build_demo.
+"""Adversarial test images. Run after synth.build_demo.
 
   python -m synth.build_adversarial
 """

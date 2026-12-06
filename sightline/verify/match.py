@@ -1,4 +1,4 @@
-"""Find the PO line + submittal a label belongs to (BUILD_PLAN 7.3). Never auto-picks when unsure."""
+"""Find the PO line + submittal a label belongs to. Never auto-picks when unsure."""
 from __future__ import annotations
 
 from typing import Optional

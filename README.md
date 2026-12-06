@@ -216,23 +216,19 @@ Across all ten photos: **0/20 false PASS** on the wrong-room and wrong-voltage c
 | **Trustworthiness** | Each finding cites the photo region, PO row, submittal page, approved-makes row, licence record or recording moment. An OCR guard drops any value it cannot find on the photo. Uncertain or ambiguous items go to a person, who confirms every FAIL. Prompt injection on a label cannot produce a PASS (9/9 adversarial cases). |
 | **Build quality** | 212 offline tests with recorded model responses; every push to `main` runs them and then deploys to AWS. Models are named on every result: Claude Haiku 5.5 reads, Sonnet 5.5 retries weak reads. **$0.0039** and **5.6 s** median per check ([cost and latency](eval/report.md#cost-and-latency-per-check-live-equivalent)). |
 
-### What every entry must do: all seven, with proof
+### At a glance
 
-The challenge lists seven things every entry must do. Each one is built, tested and visible in the output.
+- **Structured output:** JSON, with published [schemas](schemas/)
+- **MCP server:** 15 tools at `/mcp`, plus a REST API
+- **Sources:** each finding cites the photo, order line, document page or recording moment
+- **Confidence:** on every answer; unsure ones go to a person
+- **No invented values:** anything not found on the photo is dropped
+- **Easy to run:** [two commands, no keys](#run-it-yourself), or the live site
+- **Models, cost, time:** Claude Haiku 5.5 and Sonnet 5.5; about $0.004 and 6 s per check
 
-| # | Requirement | How SiteParakh does it | Proof |
-|---|---|---|---|
-| 1 | **Structured output (JSON)** | Every answer is a Pydantic model, exported as a [JSON Schema](schemas/) (`VerificationResult`, `RoomStatus`, `DecisionLog`, `NcrDraft` and 10 more). REST and MCP return the same objects. | Screenshot below; [`test_result_matches_published_schema`](tests/test_end_to_end_offline.py) validates live responses against the schema |
-| 2 | **Callable by another agent (MCP)** | MCP server with **15 tools**, over streamable HTTP at [`/mcp`](https://dzmiyttaowyci.cloudfront.net/mcp) and over stdio (`python -m sightline.mcp_server`). | [An orchestrator calling the live endpoint](#an-agent-calling-siteparakh); [`test_mcp_tools_and_call`](tests/test_end_to_end_offline.py) |
-| 3 | **Sources for every answer** | `evidence[]` on every field, make, licence, location and next step: photo region with the OCR text, PO row, submittal page, approved-makes page and row, location tag and drawing, or the second in a recording. | Screenshot below; [FAIL with its sources](docs/img/ui_check_fail.jpg); [site-walk decisions quoting the recording](docs/img/ui_site_walk.jpg) |
-| 4 | **Confidence, and a person when unsure** | Confidence per field and overall. Anything unsure, ambiguous or unmatched is **NEEDS REVIEW**; a person confirms every FAIL, NCR and spoken decision. | [Glare photo sent to review at 55%](docs/img/ui_review_hard_photo.jpg); [review queue](docs/img/ui_review_queue.jpg) |
-| 5 | **Never make things up** | Every value Claude reads must match words Textract found on the photo, or the guard drops it (`guarded: true`). Approved records are never copied into what was seen, and a decision is kept only if its quote is in the transcript. | **0 wrong** fields on [hand-checked real plates](eval/real_photo_blind_report.md); [prompt injection still FAILs](docs/img/ui_injection.jpg); [`test_guard_drops_unconfirmed_critical_value`](tests/test_confidence_guard.py) |
-| 6 | **Easy to run (README, simple setup)** | Two commands with no keys and no cost: `OFFLINE=1` replays recorded Textract and Claude responses. Or use the [live site](https://dzmiyttaowyci.cloudfront.net/#story). | [Run it yourself](#run-it-yourself); [212 tests passing](docs/img/tests_offline.png) |
-| 7 | **Models named, with cost and time per run** | Every result carries `models_used`, `cost_usd` and `latency_ms`. Claude Haiku 5.5 reads; Claude Sonnet 5.5 retries weak reads. Live: **$0.0039** mean and **5.6 s** median per check. | Screenshot below; [cost and latency report](eval/report.md#cost-and-latency-per-check-live-equivalent) |
+One real response, the wrong-floor chiller, with each point marked ([script](scripts/render_json_output.py)):
 
-One real response shows most of them at once: the wrong-floor chiller, returned by `POST /v1/verify` in offline mode (the MCP tool `verify_item` returns the same object). Nulls and long lists are trimmed; the numbers in the margin match the table above. [`scripts/render_json_output.py`](scripts/render_json_output.py) makes this image from the live code.
-
-![The JSON returned for the wrong-floor chiller, with the seven requirements marked](docs/img/json_output.png)
+![The JSON returned for the wrong-floor chiller, with each point marked](docs/img/json_output.png)
 
 ## Run it yourself
 

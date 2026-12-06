@@ -1,5 +1,5 @@
 """Render docs/img/json_output.png: the real JSON SiteParakh returns for the wrong-floor chiller (L31),
-trimmed for reading, with the seven "what every entry must do" checks marked on it.
+trimmed for reading, with seven points marked on it.
 
     OFFLINE=1 PRIVACY_PROVIDER=opencv python -m scripts.render_json_output
 
@@ -126,7 +126,7 @@ li code{{background:rgba(42,79,134,.08);padding:0 4px;border-radius:4px;font-siz
 {code}
 </div>
 <div class=side>
-<h1>One real response, all seven requirements</h1>
+<h1>One real response</h1>
 <p class=sub>The wrong-floor chiller from the demo: right model, approved make, but scanned on Level 3 when the order plans Level 4. Numbers in the margin match the list.</p>
 <ul>{leg}</ul>
 </div>

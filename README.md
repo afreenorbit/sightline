@@ -80,16 +80,18 @@ All demo labels and project records are synthetic and labelled as such; the appr
 
 ## How it works
 
-![The seven steps of one check: read, decide, review](docs/img/ui_how_it_works.jpg)
+Every check follows the same three ideas: **AI reads the label, ordinary code makes the decision, and a person has the last word.**
 
-| Stage | What runs | Why |
-|---|---|---|
-| Privacy | Amazon Rekognition face detection → blur; a photo filled by a person is refused | Runs before anything is stored or sent to a model |
-| OCR | Amazon Textract, with a contrast-enhanced retry on weak reads | Word boxes become photo evidence and an independent check on the model |
-| Read | Claude Haiku 5.5 with structured output; Sonnet 5.5 when many critical fields are weak | Haiku is accurate on clean labels at about $0.0006 a read |
-| Guard | Each value must align with Textract's text (fuzzy, look-alike-aware), or it is dropped | The model cannot invent a value or copy one from the order |
-| Decide | Match → field rules → approved makes → BIS licence → location → confidence → verdict, in plain Python and YAML | Deterministic, unit-tested, and no model output can flip a verdict |
-| Review | Review queue, NCR confirmation, decision confirmation; every step in an action log with model, cost and latency | A person has the last word |
+![One real check: the breaker label on the left, each field it read, and how each compares with the approved record](docs/img/ui_how_it_works.jpg)
+
+The example above is a breaker label from the demo project. Each field read from the photo is lined up with the approved record: the make (Havells instead of the approved Siemens), the model and the rated voltage do not match, so the result is FAIL.
+
+1. **Protect privacy.** If a face is in the photo, it is blurred before the photo is saved or read. A photo that is mostly a person is refused.
+2. **Find the words.** Amazon Textract finds every word on the label and where it sits on the photo.
+3. **Read the label.** Claude Haiku 5.5 turns the label into named fields, such as make, model and rated current. If important fields are hard to read, Claude Sonnet 5.5 tries again.
+4. **Double-check the reading.** Every value Claude gives must also be in the words Textract found on the photo. If it is not, the value is dropped. So the AI cannot make up a value or copy the expected one from the order.
+5. **Compare with what was approved.** Ordinary code, not AI, compares each field with the purchase order and approved datasheet, checks the make against the approved list, checks whether an ISI licence is needed, and checks the room. It gives **PASS**, **FAIL** or **NEEDS REVIEW**, with the source of every finding.
+6. **A person confirms.** Every FAIL and every unsure result waits for a named reviewer. Each step is logged with what it cost and how long it took: about $0.004 and 6 seconds per check.
 
 Architecture, contracts and interfaces: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 

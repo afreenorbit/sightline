@@ -26,10 +26,15 @@ def shot(page: Page, name: str, **kw) -> None:
 
 
 def el(page: Page, sel: str, name: str) -> None:
+    """Screenshot one page section. The sticky header and skip link are hidden so they never overlap it."""
+    page.evaluate("""() => { const s = document.createElement('style'); s.id = 'shot-hide';
+        s.textContent = '#top, .skip-link { display: none !important; }'; document.head.appendChild(s);
+        if (document.activeElement) document.activeElement.blur(); }""")
     loc = page.locator(sel).first
     loc.scroll_into_view_if_needed()
     page.wait_for_timeout(900)
     loc.screenshot(path=str(OUT / name), type="jpeg", quality=Q)
+    page.evaluate("() => document.getElementById('shot-hide')?.remove()")
     print(f"{name:34s} {(OUT / name).stat().st_size // 1024:5d} KB")
 
 
